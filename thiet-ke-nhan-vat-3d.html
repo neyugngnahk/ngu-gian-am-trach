@@ -1,0 +1,1369 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ngũ Gian Âm Trạch — Trình Duyệt Kiểm Tra 14 Nhân Vật 3D</title>
+  <style>
+    :root {
+      --bg: #0c0a09;
+      --panel: #151210;
+      --card: #1d1815;
+      --border: #352b24;
+      --text: #eee7db;
+      --muted: #a99d8d;
+      --crimson: #b82924;
+      --crimson-soft: rgba(184, 41, 36, 0.18);
+      --gold: #d2a452;
+      --moon: #7da6bd;
+      --green: #699e72;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at 18% 0%, #19242b 0%, var(--bg) 44%);
+      color: var(--text);
+      line-height: 1.56;
+    }
+
+    nav {
+      position: sticky; top: 0; z-index: 70;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 13px 28px;
+      background: rgba(12, 10, 9, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      gap: 16px; flex-wrap: wrap;
+    }
+    .brand { font-weight: 700; letter-spacing: 1.2px; font-size: 14px; color: var(--gold); text-transform: uppercase; }
+    .brand span { color: var(--crimson); }
+    .nav-links { display: flex; gap: 18px; flex-wrap: wrap; align-items: center; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 13px; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--text); }
+    .nav-links .ext-link {
+      padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border);
+      color: var(--gold); background: var(--card); font-size: 12px;
+    }
+    .nav-links .ext-link:hover { border-color: var(--gold); }
+
+    .container { max-width: 1380px; margin: 0 auto; padding: 26px 22px 84px; }
+
+    /* Hero */
+    .hero {
+      display: grid; grid-template-columns: 1.05fr 1.15fr; gap: 26px; align-items: center;
+      background: linear-gradient(135deg, rgba(26, 20, 17, 0.95), rgba(18, 25, 30, 0.92));
+      border: 1px solid var(--border); border-radius: 16px; padding: 26px;
+      margin-bottom: 34px; box-shadow: 0 24px 60px rgba(0,0,0,0.55);
+    }
+    .badge {
+      display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 11.5px;
+      letter-spacing: 0.7px; text-transform: uppercase; margin-bottom: 10px;
+      background: var(--crimson-soft); border: 1px solid rgba(184,41,36,0.55); color: #f28a85;
+    }
+    .hero h1 { font-size: clamp(23px, 2.8vw, 34px); line-height: 1.18; margin-bottom: 10px; color: #f7f0e6; }
+    .hero p { font-size: 14px; color: var(--muted); margin-bottom: 16px; }
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+    .stat { background: rgba(12,10,9,0.72); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; }
+    .stat strong { display: block; font-size: 16px; color: var(--gold); }
+    .stat span { font-size: 11px; color: var(--muted); }
+    .hero-img { position: relative; border-radius: 12px; overflow: hidden; border: 1px solid var(--border); cursor: zoom-in; background: #14171a; }
+    .hero-img img { width: 100%; display: block; transition: transform 0.35s; }
+    .hero-img:hover img { transform: scale(1.02); }
+    .img-cap {
+      position: absolute; bottom: 0; left: 0; right: 0; padding: 9px 14px;
+      font-size: 12px; color: #f4eee4; background: linear-gradient(transparent, rgba(0,0,0,0.88));
+    }
+
+    section { margin-bottom: 50px; }
+    .sec-head {
+      display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+      border-bottom: 1px solid var(--border); padding-bottom: 10px; margin-bottom: 18px;
+    }
+    .sec-head h2 { font-size: 20px; color: #f7f0e6; }
+    .sec-head small { color: var(--muted); font-size: 12.8px; }
+
+    /* Filter & Character selector strip */
+    .filter-row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; align-items: center; }
+    .filter-btn {
+      background: var(--card); color: var(--muted); border: 1px solid var(--border);
+      padding: 5px 12px; border-radius: 999px; cursor: pointer; font-size: 12px; font-weight: 600;
+      transition: all 0.16s;
+    }
+    .filter-btn:hover { border-color: var(--gold); color: var(--text); }
+    .filter-btn.active { background: rgba(210, 164, 82, 0.18); border-color: var(--gold); color: var(--gold); }
+
+    .char-selector {
+      display: flex; gap: 7px; flex-wrap: wrap; margin-bottom: 16px;
+    }
+    .char-pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      background: var(--panel); color: var(--muted); border: 1px solid var(--border);
+      padding: 7px 12px; border-radius: 9px; cursor: pointer; font-size: 12.5px; font-weight: 600;
+      transition: all 0.16s;
+    }
+    .char-pill .dot { width: 10px; height: 10px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.28); flex-shrink: 0; }
+    .char-pill .h-tag { font-size: 11px; opacity: 0.72; font-weight: 500; }
+    .char-pill:hover { border-color: var(--gold); color: var(--text); transform: translateY(-1px); }
+    .char-pill.active {
+      background: var(--crimson); color: #fff; border-color: #de4d47;
+      box-shadow: 0 0 16px rgba(184,41,36,0.4);
+    }
+    .char-pill.lineup-pill { border-style: dashed; border-color: var(--gold); color: var(--gold); }
+    .char-pill.lineup-pill.active { background: #8c6623; color: #fff; border-style: solid; border-color: var(--gold); }
+
+    /* Main Interactive 3D Inspector Layout */
+    .studio-grid {
+      display: grid; grid-template-columns: 1.38fr 1fr; gap: 20px; align-items: stretch;
+    }
+    .viewport-card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 14px;
+      overflow: hidden; display: flex; flex-direction: column;
+      box-shadow: 0 18px 46px rgba(0,0,0,0.45);
+    }
+    .vp-toolbar {
+      display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 12px;
+      background: #110f0d; border-bottom: 1px solid var(--border); align-items: center; justify-content: space-between;
+    }
+    .vp-group { display: flex; gap: 5px; flex-wrap: wrap; align-items: center; }
+    .vp-btn {
+      background: var(--card); color: var(--muted); border: 1px solid var(--border);
+      padding: 5px 10px; border-radius: 6px; font-size: 11.8px; cursor: pointer; font-weight: 600;
+      transition: all 0.15s;
+    }
+    .vp-btn:hover { color: var(--text); border-color: var(--gold); }
+    .vp-btn.active { background: rgba(184,41,36,0.28); border-color: #e05a54; color: #ffd9d6; }
+    .vp-btn.gold-active { background: rgba(210,164,82,0.22); border-color: var(--gold); color: var(--gold); }
+
+    .canvas-wrap {
+      position: relative; width: 100%; height: 590px; background: #14181d; overflow: hidden;
+    }
+    #three-canvas { width: 100%; height: 100%; display: block; cursor: grab; }
+    #three-canvas:active { cursor: grabbing; }
+    .vp-overlay {
+      position: absolute; left: 12px; bottom: 12px; z-index: 10; pointer-events: none;
+      background: rgba(10, 9, 8, 0.78); border: 1px solid var(--border); border-radius: 8px;
+      padding: 6px 11px; font-size: 11.5px; color: var(--muted); backdrop-filter: blur(4px);
+    }
+    .vp-overlay strong { color: var(--gold); }
+    .vp-status {
+      position: absolute; inset: 0; z-index: 15; display: flex; align-items: center; justify-content: center;
+      flex-direction: column; gap: 10px; background: rgba(14, 16, 20, 0.85); color: var(--text);
+      font-size: 13.5px; text-align: center; padding: 24px;
+    }
+    .vp-status.hidden { display: none; }
+    .spinner {
+      width: 34px; height: 34px; border: 3px solid rgba(210,164,82,0.25); border-top-color: var(--gold);
+      border-radius: 50%; animation: spin 0.85s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .vp-fallback {
+      position: absolute; inset: 0; z-index: 12; display: none; background: #16191e;
+      align-items: center; justify-content: center; flex-direction: column; padding: 14px;
+    }
+    .vp-fallback.show { display: flex; }
+    .vp-fallback img { max-height: 490px; max-width: 100%; border-radius: 10px; border: 1px solid var(--border); cursor: zoom-in; }
+    .vp-fallback .fb-note { margin-top: 10px; font-size: 12px; color: var(--muted); text-align: center; }
+
+    /* Character Dossier Panel */
+    .dossier-card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 14px;
+      padding: 20px; display: flex; flex-direction: column; gap: 14px;
+      max-height: 690px; overflow-y: auto;
+    }
+    .dossier-card::-webkit-scrollbar { width: 7px; }
+    .dossier-card::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+    .dos-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; flex-wrap: wrap; }
+    .dos-kicker { font-size: 11px; text-transform: uppercase; letter-spacing: 0.9px; color: #f0847f; font-weight: 700; }
+    .dos-name { font-size: 22px; color: #faf4ea; line-height: 1.2; margin-top: 2px; }
+    .dos-badges { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+    .pill { font-size: 11.2px; padding: 3px 9px; border-radius: 6px; background: var(--card); border: 1px solid var(--border); color: var(--gold); font-weight: 600; }
+    .pill.red { background: rgba(184,41,36,0.22); border-color: rgba(220,75,70,0.6); color: #ff9c97; }
+    .pill.green { background: rgba(63,143,99,0.2); border-color: rgba(105,158,114,0.55); color: #9be0ab; }
+
+    .palette-row { display: flex; gap: 8px; flex-wrap: wrap; }
+    .swatch {
+      display: flex; align-items: center; gap: 7px; background: var(--card);
+      border: 1px solid var(--border); border-radius: 8px; padding: 5px 8px; font-size: 11.5px;
+    }
+    .swatch-box { width: 18px; height: 18px; border-radius: 4px; border: 1px solid rgba(255,255,255,0.22); flex-shrink: 0; }
+    .swatch small { display: block; color: var(--muted); font-size: 10px; font-family: monospace; }
+
+    .dos-grid { display: grid; gap: 9px; font-size: 13px; }
+    .dos-item { background: rgba(12,10,9,0.55); border: 1px solid #2b231d; border-radius: 9px; padding: 9px 12px; }
+    .dos-item strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.7px; color: var(--gold); margin-bottom: 3px; }
+    .dos-item.avoid strong { color: #f0847f; }
+    .dos-item p { color: #d8cfc2; font-size: 12.8px; }
+
+    .dos-thumbs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 2px; }
+    .thumb-box {
+      position: relative; border-radius: 9px; overflow: hidden; border: 1px solid var(--border);
+      cursor: zoom-in; background: #14171c;
+    }
+    .thumb-box img { width: 100%; height: 150px; object-fit: cover; object-position: top; display: block; transition: transform 0.25s; }
+    .thumb-box:hover img { transform: scale(1.04); }
+    .thumb-box span {
+      position: absolute; bottom: 0; left: 0; right: 0; padding: 4px 8px;
+      font-size: 11px; background: linear-gradient(transparent, rgba(0,0,0,0.88)); color: #f3ece1;
+    }
+
+    /* Comparison Stage */
+    .compare-box {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 18px;
+    }
+    .compare-img-wrap {
+      border-radius: 10px; overflow: hidden; border: 1px solid var(--border); cursor: zoom-in; background: #13161b;
+    }
+    .compare-img-wrap img { width: 100%; display: block; }
+    .compare-caption { margin-top: 10px; font-size: 13px; color: var(--muted); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+    /* 14-Character Card Gallery */
+    .roster-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(225px, 1fr)); gap: 15px;
+    }
+    .roster-card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 12px; overflow: hidden;
+      display: flex; flex-direction: column; transition: transform 0.18s, border-color 0.18s;
+    }
+    .roster-card:hover { transform: translateY(-3px); border-color: var(--gold); }
+    .roster-img { position: relative; background: #181c21; cursor: pointer; overflow: hidden; }
+    .roster-img img { width: 100%; aspect-ratio: 3/4; object-fit: cover; object-position: top; display: block; transition: transform 0.3s; }
+    .roster-card:hover .roster-img img { transform: scale(1.03); }
+    .roster-h {
+      position: absolute; top: 8px; right: 8px; background: rgba(12,10,9,0.85); color: var(--gold);
+      border: 1px solid var(--border); border-radius: 6px; padding: 2px 7px; font-size: 11px; font-weight: 700;
+    }
+    .roster-mark {
+      position: absolute; top: 8px; left: 8px; background: rgba(184,41,36,0.9); color: #fff;
+      border-radius: 6px; padding: 2px 7px; font-size: 10.5px; font-weight: 700;
+    }
+    .roster-body { padding: 12px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+    .roster-era { font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.7px; color: var(--muted); }
+    .roster-body h3 { font-size: 15px; color: #f7f0e6; }
+    .roster-body p { font-size: 12px; color: var(--muted); flex: 1; }
+    .roster-dots { display: flex; gap: 5px; margin: 3px 0 4px; }
+    .roster-dots i { width: 14px; height: 14px; border-radius: 4px; border: 1px solid rgba(255,255,255,0.2); display: inline-block; }
+    .roster-actions { display: flex; gap: 6px; margin-top: 4px; }
+    .roster-actions button {
+      flex: 1; padding: 6px 8px; border-radius: 7px; font-size: 11.8px; font-weight: 600;
+      cursor: pointer; border: 1px solid var(--border); background: var(--card); color: var(--text);
+      transition: all 0.15s;
+    }
+    .roster-actions button.primary { background: var(--crimson); border-color: #de4d47; color: #fff; }
+    .roster-actions button:hover { border-color: var(--gold); }
+
+    /* Audit Checklist */
+    .audit-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    .audit-card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 16px;
+    }
+    .audit-pass { display: inline-block; font-size: 11px; font-weight: 700; color: #9be0ab; background: rgba(63,143,99,0.2); border: 1px solid rgba(105,158,114,0.5); padding: 2px 8px; border-radius: 999px; margin-bottom: 8px; }
+    .audit-card h3 { font-size: 15px; color: #f6efe4; margin-bottom: 5px; }
+    .audit-card p { font-size: 12.6px; color: var(--muted); }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed; inset: 0; z-index: 150; background: rgba(5,4,4,0.95);
+      display: none; align-items: center; justify-content: center; flex-direction: column; padding: 20px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-width: 94vw; max-height: 82vh; border-radius: 10px; border: 1px solid var(--border); }
+    .lightbox-cap { margin-top: 12px; color: var(--text); font-size: 13.5px; text-align: center; max-width: 920px; }
+    .lightbox-close {
+      position: fixed; top: 18px; right: 24px; background: var(--card); color: var(--text);
+      border: 1px solid var(--border); border-radius: 8px; padding: 8px 14px; cursor: pointer; font-weight: 600;
+    }
+
+    footer { text-align: center; color: var(--muted); font-size: 12px; padding-top: 24px; border-top: 1px solid var(--border); }
+
+    @media (max-width: 1020px) {
+      .hero, .studio-grid { grid-template-columns: 1fr; }
+      .stats { grid-template-columns: repeat(2, 1fr); }
+      .canvas-wrap { height: 470px; }
+      .dossier-card { max-height: none; }
+    }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <nav>
+    <div class="brand">NGŨ GIAN <span>ÂM TRẠCH</span> · 14 Nhân Vật 3D</div>
+    <div class="nav-links">
+      <a href="#inspector-3d">Xoay 3D &amp; Hồ Sơ</a>
+      <a href="#compare-stage">Đội Hình &amp; Bóng Đen</a>
+      <a href="#roster-grid">Danh Sách 14 Nhân Vật</a>
+      <a href="#audit">Kiểm Toán Quy Tắc</a>
+      <a class="ext-link" href="thiet-ke-ngugian-3d.html">↔ Xem Kiến Trúc 3D</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <!-- HERO -->
+    <header class="hero">
+      <div>
+        <span class="badge">Blender 5.3.1 · 14 Mô Hình glTF 2.0 (GLB) · Xoay 360° Trực Tiếp</span>
+        <h1>Trình Kiểm Duyệt 3D — 14 Nhân Vật Ngũ Gian Âm Trạch</h1>
+        <p>
+          Toàn bộ 13 nhân vật (14 hình thái gồm cả <strong>Đặng Công Hào người</strong> và <strong>Quỷ Trùng 2,30 m</strong>)
+          được dựng theo đúng <strong>Hồ sơ Concept nhân vật</strong> &amp; <strong>Thiết kế nhân vật bản chốt</strong>:
+          chuẩn tỉ lệ chiều cao <strong>1,22 m → 2,30 m</strong>, đúng bảng màu HEX, cấu trúc mặt cặp song sinh
+          (<em>Hào – Tín</em>) và cha con (<em>Hưng – Minh</em>), dấu bớt giọt nước đỏ sau gáy lệch trái và đầy đủ đạo cụ nhận diện.
+        </p>
+        <div class="stats">
+          <div class="stat"><strong>14 Mô Hình</strong><span>13 nhân vật + 2 dạng Hào</span></div>
+          <div class="stat"><strong>1,22 → 2,30 m</strong><span>Đúng tỉ lệ từng cm</span></div>
+          <div class="stat"><strong>4 Bớt Đỏ</strong><span>Tín · Hưng · Minh · Thảo</span></div>
+          <div class="stat"><strong>1 Áo Huyết Dụ</strong><span>Chỉ trên Quỷ Trùng</span></div>
+        </div>
+      </div>
+      <div class="hero-img" onclick="openLightbox('renders_characters/00_Full_Cast_Height_Lineup.png', 'Đội hình 14 nhân vật chuẩn chiều cao Orthographic (từ trái sang phải: Nhật Minh → Lão Quản Gia, thước 0,5 m – 2,3 m)')">
+        <img src="renders_characters/00_Full_Cast_Height_Lineup.png" alt="Đội hình 14 nhân vật Ngũ Gian Âm Trạch" />
+        <div class="img-cap">Đội hình 14 nhân vật chuẩn tỉ lệ chiều cao (Nhấp để phóng to)</div>
+      </div>
+    </header>
+
+    <!-- INTERACTIVE 3D CHARACTER INSPECTOR -->
+    <section id="inspector-3d">
+      <div class="sec-head">
+        <h2>1. Trình Xem 3D Tương Tác 360° &amp; Hồ Sơ Từng Nhân Vật</h2>
+        <small>Kéo chuột để xoay 360° · Cuộn để phóng to · Chuột phải để dịch chuyển · Bấm "Sau gáy / Bớt đỏ" hoặc "Bóng Đen" để kiểm tra nhanh</small>
+      </div>
+
+      <div class="filter-row" id="filter-row">
+        <button class="filter-btn active" data-filter="all">Tất cả (14)</button>
+        <button class="filter-btn" data-filter="batch1">Đợt 1 · Song sinh &amp; Ch.1 (5)</button>
+        <button class="filter-btn" data-filter="batch2">Đợt 2 · Bản chơi thử (4)</button>
+        <button class="filter-btn" data-filter="batch3">Đợt 3 · Chương sau (5)</button>
+        <button class="filter-btn" data-filter="modern">Hiện tại &amp; 1996 (5)</button>
+        <button class="filter-btn" data-filter="1906">Năm 1906 (9)</button>
+        <button class="filter-btn" data-filter="birthmark">Chỉ người có Bớt Đỏ (4)</button>
+      </div>
+
+      <div class="char-selector" id="char-selector"></div>
+
+      <div class="studio-grid">
+        <!-- 3D Viewport -->
+        <div class="viewport-card">
+          <div class="vp-toolbar">
+            <div class="vp-group">
+              <button class="vp-btn gold-active" data-cam="full">Toàn thân</button>
+              <button class="vp-btn" data-cam="face">Cận mặt</button>
+              <button class="vp-btn" data-cam="nape">Sau gáy / Bớt đỏ</button>
+              <button class="vp-btn" data-cam="front">Chính diện</button>
+              <button class="vp-btn" data-cam="side">Nghiêng</button>
+              <button class="vp-btn" data-cam="back">Mặt sau</button>
+            </div>
+            <div class="vp-group">
+              <button class="vp-btn" id="btn-silhouette" title="Tô đen toàn bộ để kiểm tra hình khối nhận diện">Bóng Đen</button>
+              <button class="vp-btn gold-active" id="btn-light" title="Đổi ánh sáng Studio / Trăng 2026 / Đèn dầu 1906">Ánh sáng: Studio</button>
+              <button class="vp-btn gold-active" id="btn-gauge" title="Hiện/ẩn thước đo chiều cao 0,5m–2,3m">Thước đo</button>
+              <button class="vp-btn" id="btn-rotate">Tự xoay</button>
+              <button class="vp-btn" id="btn-wire">Lưới</button>
+            </div>
+          </div>
+
+          <div class="canvas-wrap">
+            <canvas id="three-canvas"></canvas>
+            <div class="vp-status" id="vp-status">
+              <div class="spinner"></div>
+              <div id="vp-status-text">Đang tải mô hình 3D (.glb)...</div>
+            </div>
+            <div class="vp-fallback" id="vp-fallback">
+              <img id="fb-img" src="" alt="Preview nhân vật" />
+              <div class="fb-note" id="fb-note"></div>
+            </div>
+            <div class="vp-overlay" id="vp-overlay">
+              <strong>Đặng Nhật Minh</strong> · 1,72 m · Kéo xoay 360° / Cuộn phóng to
+            </div>
+          </div>
+        </div>
+
+        <!-- Character Dossier Sidebar -->
+        <aside class="dossier-card" id="dossier-panel"></aside>
+      </div>
+    </section>
+
+    <!-- LINEUP / SILHOUETTE / TWINS COMPARISON -->
+    <section id="compare-stage">
+      <div class="sec-head">
+        <h2>2. Đối Chiếu Đội Hình, Bóng Đen &amp; Cặp Song Sinh (Render Blender EEVEE)</h2>
+        <small>Chuyển nhanh giữa các tấm render kiểm duyệt chính thức xuất trực tiếp từ Blender 5.3.1</small>
+      </div>
+      <div class="filter-row" id="compare-tabs">
+        <button class="filter-btn active" onclick="showCompare('lineup', this)">Đội hình chuẩn chiều cao (14 người)</button>
+        <button class="filter-btn" onclick="showCompare('silhouette', this)">Kiểm tra Bóng Đen toàn bộ</button>
+        <button class="filter-btn" onclick="showCompare('twins', this)">Cặp song sinh: Hào · Quỷ Trùng · Tín</button>
+        <button class="filter-btn" onclick="showCompare('batch1', this)">Đợt 1 (5 nhân vật)</button>
+        <button class="filter-btn" onclick="showCompare('batch2', this)">Đợt 2 (Minh · Khải · Hưng)</button>
+        <button class="filter-btn" onclick="showCompare('batch3a', this)">Đợt 3A (Thọ · Hưng · Thảo · Tước)</button>
+        <button class="filter-btn" onclick="showCompare('batch3b', this)">Đợt 3B (Đồ Cẩn · Thầy Bày · Quản Gia)</button>
+      </div>
+      <div class="compare-box">
+        <div class="compare-img-wrap" id="compare-click">
+          <img id="compare-img" src="renders_characters/00_Full_Cast_Height_Lineup.png" alt="So sánh đội hình" />
+        </div>
+        <div class="compare-caption">
+          <span id="compare-cap-text">Đội hình 14 nhân vật dựng theo góc chiếu Orthographic chống méo phối cảnh, đúng thứ tự biểu đồ chiều cao trang 1 (1,22 m → 2,30 m).</span>
+          <strong style="color: var(--gold);">Nhấp vào ảnh để phóng to toàn màn hình</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- ALL 14 ROSTER GRID -->
+    <section id="roster-grid">
+      <div class="sec-head">
+        <h2>3. Toàn Bộ 14 Nhân Vật (Bấm để nạp vào khung 3D hoặc phóng to)</h2>
+        <small>Mỗi thẻ hiển thị chiều cao chuẩn, bảng màu HEX, dấu bớt đỏ và ảnh render 3/4 cập nhật mới nhất</small>
+      </div>
+      <div class="roster-grid" id="roster-cards"></div>
+    </section>
+
+    <!-- AUDIT RULES -->
+    <section id="audit">
+      <div class="sec-head">
+        <h2>4. Kết Quả Kiểm Toán 5 Quy Tắc Trước Khi Duyệt</h2>
+        <small>Đối chiếu tự động bằng script trên file Blender NguGianAmTrach_Characters.blend</small>
+      </div>
+      <div class="audit-grid">
+        <div class="audit-card">
+          <span class="audit-pass">✓ ĐẠT CHUẨN</span>
+          <h3>1. Bóng đen (Silhouette) nhận diện từng người</h3>
+          <p>Cả 14 nhân vật giữ silhouette tách biệt rõ rệt: Quỷ Trùng 2,30 m gù rễ lim + xích, Quản Gia thấp chân vòng kiềng + đèn lồng, Thầy Bày cao gầy đầu trọc + mõ/chuông, Lụa giọt dài tóc chạm đất, Tước tam giác gậy mun, Mận cài trâm + rá gạo.</p>
+        </div>
+        <div class="audit-card">
+          <span class="audit-pass">✓ ĐẠT CHUẨN</span>
+          <h3>2. Hào &amp; Tín: Cùng khuôn mặt, khác hẳn con người</h3>
+          <p>Dùng chung cấu trúc xương mặt <code>twin_hao_tin</code> nhưng khác hoàn toàn dáng đứng, độ đầy má, sắc da (<code>#D8A98A</code> vs <code>#B9B7A8</code>), tóc búi vuốt sáp vs tóc xõa, áo lụa mỡ gà vs áo vải trắng rộng và xích chân.</p>
+        </div>
+        <div class="audit-card">
+          <span class="audit-pass">✓ ĐẠT CHUẨN</span>
+          <h3>3. Chỉ 4 người có bớt đỏ sau gáy lệch trái</h3>
+          <p>Kiểm toán mesh xác nhận chỉ đúng <strong>Đặng Công Tín, Đặng Quốc Hưng, Đặng Nhật Minh, Đặng Thu Thảo</strong> có mesh bớt giọt nước đỏ sau gáy lệch trái (không xuất hiện trên Hào hay Khải).</p>
+        </div>
+        <div class="audit-card">
+          <span class="audit-pass">✓ ĐẠT CHUẨN</span>
+          <h3>4. Sắc đỏ huyết dụ độc quyền &amp; an toàn trẻ em</h3>
+          <p>Sắc đỏ huyết dụ <code>#5E1017</code> chỉ dùng duy nhất cho áo rách mục của <strong>Quỷ Trùng (Hào)</strong>. <strong>Thu Thảo</strong> (8 tuổi) &amp; <strong>Mận</strong> (16 tuổi) hoàn toàn không có máu me hay thương tích.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      Ngũ Gian Âm Trạch · Hệ thống 14 nhân vật 3D dựng trên Blender 5.3.1 · File gốc: <code>NguGianAmTrach_Characters.blend</code> · Xuất glTF 2.0: <code>exports/characters/*.glb</code>
+    </footer>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" onclick="if(event.target===this) closeLightbox()">
+    <button class="lightbox-close" onclick="closeLightbox()">✕ Đóng (ESC)</button>
+    <img id="lb-img" src="" alt="Phóng to" />
+    <div class="lightbox-cap" id="lb-cap"></div>
+  </div>
+
+  <script>
+    const CHARACTERS = [
+      {
+        id: "01_DangNhatMinh",
+        name: "Đặng Nhật Minh",
+        era: "Hiện tại (2026) · 29 tuổi",
+        eraGroup: "modern",
+        batch: "batch2",
+        batchLabel: "Đợt 2",
+        height: 1.72,
+        role: "Nhân vật chính; con trai Hưng, hậu duệ Tín. Người phải chọn giữa mạng mình, Thảo và sự thật.",
+        shape: "Chữ nhật đứng, gầy, vai hơi khum vì ngồi máy tính nhiều, một khối túi lệch hông.",
+        face: "Mặt xương cùng cấu trúc & lông mày rậm giống hệt Hưng; quầng mắt, tóc đen ngắn dính mưa, ánh nhìn lý trí hay nghi.",
+        gesture: "Tay trái cầm đèn bão, tay phải tương tác; chạm vào đồ dè dặt ở đầu game, dứt khoát dần về cuối.",
+        mustHave: "Bớt giọt nước đỏ sau gáy lệch trái; Túi vải thổ cẩm (#7A2A2A) mẹ khâu; Đèn bão tay trái; Giày thể thao lấm bùn.",
+        avoid: "Không vẽ dáng anh hùng, cơ bắp.",
+        storyDetail: "Vân tay đường chỉ trên túi giống hoa văn khăn Thảo đang đội: hai anh em cùng một họ, cùng một bớt.",
+        hasBirthmark: true,
+        hasHuyetDu: false,
+        glb: "exports/characters/01_DangNhatMinh.glb",
+        soloImg: "renders_characters/Solo_01_DangNhatMinh.png",
+        faceImg: "renders_characters/Face_NhatMinh_v2.png",
+        colors: [
+          { label: "Áo khoác rêu", hex: "#4A5A45" },
+          { label: "Áo thun xám", hex: "#8C8C88" },
+          { label: "Kaki sẫm", hex: "#4B4436" },
+          { label: "Túi thổ cẩm", hex: "#7A2A2A" },
+          { label: "Da", hex: "#C8A27E" }
+        ]
+      },
+      {
+        id: "02_DangVanKhai",
+        name: "Đặng Văn Khải",
+        era: "Hiện tại (2026) · 54 tuổi",
+        eraGroup: "modern",
+        batch: "batch2",
+        batchLabel: "Đợt 2",
+        height: 1.70,
+        role: "Chú ruột của Minh, phản diện có lý do — từng ra tay với anh năm 1996, nay lặp lại để cứu con gái Thu Thảo.",
+        shape: "Khối vuông đặc, đậm người từng khỏe, đứng quá thẳng nhưng lưng trên hơi còng, cổ cài kín.",
+        face: "Mặt vuông, tóc muối tiêu rẽ ngôi gọn, mắt đỏ vằn vì mất ngủ; biểu cảm nghiêm nghị đè nén.",
+        gesture: "Đứng quá thẳng, tay xoay chùm chìa khóa đồng khi nói dối.",
+        mustHave: "Chùm chìa khóa đồng (#A07A2C); Giọt sáp đỏ dính ở mép áo the đen; Sơ mi ngà cài kín cổ; Mắt đỏ mất ngủ.",
+        avoid: "Không vẽ nụ cười gian, mặt ác lộ liễu.",
+        storyDetail: "Mép áo the dính sáp đỏ mới chứng tỏ ông đã tự tay chuẩn bị đàn nến trước khi Minh tới.",
+        hasBirthmark: false,
+        hasHuyetDu: false,
+        glb: "exports/characters/02_DangVanKhai.glb",
+        soloImg: "renders_characters/Solo_02_DangVanKhai.png",
+        faceImg: "renders_characters/Face_VanKhai_v2.png",
+        colors: [
+          { label: "Áo the đen", hex: "#141414" },
+          { label: "Sơ mi ngà", hex: "#E8E2D0" },
+          { label: "Tóc muối tiêu", hex: "#8D8D92" },
+          { label: "Chìa đồng", hex: "#A07A2C" }
+        ]
+      },
+      {
+        id: "03_DangVanTho_OngNoi",
+        name: "Đặng Văn Thọ (Ông Nội)",
+        era: "Hiện tại (đã mất) · 88 tuổi",
+        eraGroup: "modern",
+        batch: "batch3",
+        batchLabel: "Đợt 3",
+        height: 1.55,
+        role: "Gia chủ đời thứ tư. Im lặng khi con trai bị tế năm 1996; cuối đời đặt 5 cuộn băng dẫn đường cho cháu.",
+        shape: "Hình khối dấu hỏi: nhỏ, gầy, còng gập lưng.",
+        face: "Tóc bạc cắt cua, râu thưa, một mắt đục; nét mặt căng thẳng day dứt, tránh ánh nhìn trực diện.",
+        gesture: "Hai tay ôm chặt hộp bánh sắt đựng 5 cuộn băng; luôn đứng lệch mép khung.",
+        mustHave: "Kính tròn gọng buộc chỉ (#54504A); Bộ bà ba nâu & khăn vắt vai; Hộp sắt (#8A8F94); Búa đinh giắt hông.",
+        avoid: "Không vẽ thành cụ già hiền từ, thanh thản.",
+        storyDetail: "Chiếc búa đinh giắt hông cùng loại với đinh đóng nắp chum — manh mối người đặt băng trước khi thư nói.",
+        hasBirthmark: false,
+        hasHuyetDu: false,
+        glb: "exports/characters/03_DangVanTho_OngNoi.glb",
+        soloImg: "renders_characters/Solo_03_DangVanTho_OngNoi.png",
+        faceImg: "renders_characters/Face_VanTho.png",
+        colors: [
+          { label: "Bà ba nâu", hex: "#6B4A32" },
+          { label: "Tóc bạc", hex: "#CFCAC0" },
+          { label: "Kính buộc chỉ", hex: "#54504A" },
+          { label: "Hộp sắt", hex: "#8A8F94" }
+        ]
+      },
+      {
+        id: "04_DangQuocHung",
+        name: "Đặng Quốc Hưng",
+        era: "Quá khứ gần (1996) · 28 tuổi",
+        eraGroup: "modern",
+        batch: "batch2",
+        batchLabel: "Đợt 2",
+        height: 1.73,
+        role: "Cha ruột của Minh, vật tế chu kỳ 1996 — dẫn đường cho con qua 5 cuộn băng cassette.",
+        shape: "Cùng khung xương với Minh, gầy rắn, dáng nghiêng rõ do chân trái gãy/lết.",
+        face: "Giống Minh đến mức dễ nhận nhầm (cùng template xương mặt & lông mày rậm), thêm ria mỏng & tóc rẽ ngôi 90, mỉm cười ấm áp.",
+        gesture: "Lết chân trái, cầm máy ghi âm cassette ngang ngực.",
+        mustHave: "Ria mỏng; Tóc rẽ ngôi kiểu 90; Máy ghi âm cassette; Sơ mi kẻ xanh (#9DB7CC); Quần kaki & thắt lưng to; Bớt đỏ sau gáy lệch trái.",
+        avoid: "Không cho giống Minh đến mức không còn khác biệt nào.",
+        storyDetail: "Bóng người mặc áo hiện đại ở Ch.4 thực chất mặc sơ mi kẻ xanh của Hưng năm 1996.",
+        hasBirthmark: true,
+        hasHuyetDu: false,
+        glb: "exports/characters/04_DangQuocHung.glb",
+        soloImg: "renders_characters/Solo_04_DangQuocHung.png",
+        faceImg: "renders_characters/Face_QuocHung_v2.png",
+        colors: [
+          { label: "Sơ mi kẻ xanh", hex: "#9DB7CC" },
+          { label: "Kaki", hex: "#8A7D5A" },
+          { label: "Thắt lưng", hex: "#2F2A26" },
+          { label: "Da", hex: "#C8A27E" }
+        ]
+      },
+      {
+        id: "05_DangThuThao",
+        name: "Đặng Thu Thảo",
+        era: "Hiện tại (2026) · 8 tuổi",
+        eraGroup: "modern",
+        batch: "batch3",
+        batchLabel: "Đợt 3",
+        height: 1.22,
+        role: "Con gái Khải, mang bớt đỏ và đang phát bệnh trùng — cái giá sống còn của lựa chọn cuối.",
+        shape: "Tròn nhỏ, mảnh gầy vì ốm; sắc cam ấm duy nhất giữa bảng màu lạnh hiện tại.",
+        face: "Mặt tròn hơi nhợt, mắt hiền nhạy cảm, tóc ngắn ngang vai cài kẹp tóc quả cam.",
+        gesture: "Hai tay nâng niu bức vẽ ngôi nhà 5 gian, cổ tay đeo vòng bạc có chuông.",
+        mustHave: "Vòng bạc có chuông (#D7DDE0); Kẹp tóc quả cam (#E9A75A); Khăn thêu che gáy; Bớt đỏ sau gáy lệch trái; Bức vẽ nhà 5 gian.",
+        avoid: "Trẻ em: tuyệt đối không máu, không thương tích, không cảnh nguy hiểm.",
+        storyDetail: "Trong bức tranh Thảo vẽ có hai bóng người giống hệt nhau đứng cạnh cột — manh mối cặp song sinh.",
+        hasBirthmark: true,
+        hasHuyetDu: false,
+        glb: "exports/characters/05_DangThuThao.glb",
+        soloImg: "renders_characters/Solo_05_DangThuThao.png",
+        faceImg: "renders_characters/Face_ThuThao.png",
+        colors: [
+          { label: "Cam ấm", hex: "#E9A75A" },
+          { label: "Áo len", hex: "#F3D9B1" },
+          { label: "Vòng bạc", hex: "#D7DDE0" },
+          { label: "Tóc", hex: "#3A2B22" }
+        ]
+      },
+      {
+        id: "06_DangCongTuoc",
+        name: "Đặng Công Tước",
+        era: "Phong kiến (1906) · 52 tuổi",
+        eraGroup: "1906",
+        batch: "batch3",
+        batchLabel: "Đợt 3",
+        height: 1.68,
+        role: "Cụ tổ gia chủ đời thứ nhất khởi dựng nhà 5 gian, chôn nhầm đích tôn rồi ra lệnh bịt miệng nhân chứng.",
+        shape: "Hình khối tam giác đáy rộng vững như cột, bề ngang lớn, bụng nở.",
+        face: "Mặt chữ điền uy nghiêm, mắt híp gia trưởng, cằm ngẩng không cúi đầu, râu ba chòm (#BFB8A8).",
+        gesture: "Tay phải chống gậy gỗ mun xuống sàn, tay trái ôm quyển gia phả.",
+        mustHave: "Áo dài gấm chàm (#1F2A4D); Khăn xếp đen (#111111); Râu ba chòm; Gậy gỗ mun (#3A2618); Gia phả.",
+        avoid: "Không dùng hoa văn cung đình (giữ đúng điền chủ Bắc Bộ 1906).",
+        storyDetail: "Gia chủ đầy uy quyền đứng trên tất cả — đến khi phát hiện tự tay đóng đinh quan tài chôn nhầm con quý.",
+        hasBirthmark: false,
+        hasHuyetDu: false,
+        glb: "exports/characters/06_DangCongTuoc.glb",
+        soloImg: "renders_characters/Solo_06_DangCongTuoc.png",
+        faceImg: "renders_characters/Face_CongTuoc.png",
+        colors: [
+          { label: "Gấm chàm", hex: "#1F2A4D" },
+          { label: "Khăn xếp", hex: "#111111" },
+          { label: "Gậy mun", hex: "#3A2618" },
+          { label: "Râu", hex: "#BFB8A8" }
+        ]
+      },
+      {
+        id: "07_DangCongHao",
+        name: "Đặng Công Hào (người)",
+        era: "Phong kiến (1906) · 22 tuổi",
+        eraGroup: "1906",
+        batch: "batch1",
+        batchLabel: "Đợt 1",
+        height: 1.71,
+        role: "Anh sinh đôi, đích tôn kiêu ngạo độc vợ, bị Thị Lụa tráo áo chôn sống thay Công Tín.",
+        shape: "Thẳng, đầy đặn, ngực ưỡn, cằm hếch kiêu căng.",
+        face: "Cùng xương mặt với Tín nhưng da hồng hào (#D8A98A), má đầy, cười mỉa, tóc búi vuốt sáp bóng (#141414).",
+        gesture: "Thuận tay phải — tay trái chắp sau lưng, tay phải nâng nhẹ khoe nhẫn ngọc & móng út dài.",
+        mustHave: "Cùng khuôn mặt với Tín; Áo the lụa mỡ gà (#E6D7A8); Nhẫn ngọc (#5F9E7D); Móng tay út dài; KHÔNG có bớt đỏ.",
+        avoid: "Không vẽ xấu xí: phải đẹp trai nhưng khó chịu.",
+        storyDetail: "Nhẫn ngọc và móng út dài trở thành chữ ký nối liền hình thái người với Quỷ Trùng sau này.",
+        hasBirthmark: false,
+        hasHuyetDu: false,
+        glb: "exports/characters/07_DangCongHao_Nguoi.glb",
+        soloImg: "renders_characters/Solo_07_DangCongHao.png",
+        faceImg: "renders_characters/B1_CongHao_v2_face.png",
+        colors: [
+          { label: "Lụa mỡ gà", hex: "#E6D7A8" },
+          { label: "Da hồng", hex: "#D8A98A" },
+          { label: "Tóc sáp", hex: "#141414" },
+          { label: "Nhẫn ngọc", hex: "#5F9E7D" }
+        ]
+      },
+      {
+        id: "08_QuyTrung_Hao",
+        name: "Quỷ Trùng (Hào)",
+        era: "Boss Chính (Ch.4–Ch.5)",
+        eraGroup: "1906",
+        batch: "batch1",
+        batchLabel: "Đợt 1",
+        height: 2.30,
+        role: "Hình thái oán quỷ của Đặng Công Hào dung hợp với rễ gỗ lim & oán khí dưới Cột Trấn.",
+        shape: "Cao 2,30 m, lưng gù chạm xà, tay kéo dài quá gối, rễ gỗ lim tỏa ra từ lồng ngực.",
+        face: "Cùng khung xương mặt Hào bị kéo hốc hác, da nứt dọc như vỏ gỗ lim (#4A3526), mắt đỏ rực (#C4141B), miệng đầy đất (#2B1D14).",
+        gesture: "Cánh tay dài quá gối buông thõng như vuốt, kéo lê xích sắt của Tín.",
+        mustHave: "Áo huyết dụ mục rách (#5E1017 — duy nhất trong game); Vẫn còn nhẫn ngọc (#5F9E7D) & móng út dài; Rễ gỗ lim từ ngực; Kéo xích sắt của Tín (#55585C).",
+        avoid: "Tuyệt đối không sừng, không cánh hay kiểu quỷ phương Tây.",
+        storyDetail: "Xích của em trai quấn trên người anh: hai số phận đổi chỗ suốt 120 năm.",
+        hasBirthmark: false,
+        hasHuyetDu: true,
+        glb: "exports/characters/08_QuyTrung_Hao.glb",
+        soloImg: "renders_characters/Solo_08_QuyTrung_Hao.png",
+        faceImg: "renders_characters/B1_QuyTrung_face.png",
+        colors: [
+          { label: "Huyết dụ (độc quyền)", hex: "#5E1017" },
+          { label: "Da vỏ gỗ", hex: "#4A3526" },
+          { label: "Đất", hex: "#2B1D14" },
+          { label: "Mắt đỏ", hex: "#C4141B" },
+          { label: "Xích sắt", hex: "#55585C" }
+        ]
+      },
+      {
+        id: "09_DangCongTin",
+        name: "Đặng Công Tín",
+        era: "Phong kiến (1906) · 22 tuổi",
+        eraGroup: "1906",
+        batch: "batch1",
+        batchLabel: "Đợt 1",
+        height: 1.70,
+        role: "Em sinh đôi, tổ trực hệ của Minh; bị chọn chết nhưng được cứu và bị xích sống 30 năm dưới tên anh trai.",
+        shape: "Đường mảnh, rất gầy, vai lệch rủ, chân co nhẹ theo tầm xích.",
+        face: "Cùng xương mặt với Hào nhưng hóp gầy, da xanh tái (#B9B7A8), môi nhợt, tóc xõa rũ.",
+        gesture: "Thuận tay trái cầm đinh sắt khắc chữ; tay phải co giữ tay áo như đang ho.",
+        mustHave: "Bớt giọt nước đỏ sau gáy lệch trái; Cùng mặt Hào; Áo vải trắng cũ rộng thùng thình (#D9D8D2); Xích sắt cổ chân (#55585C); Đinh khắc tay trái.",
+        avoid: "Không đổi cấu trúc mặt so với Hào.",
+        storyDetail: "Nét khắc nghiêng tay trái và vết bớt đỏ sau gáy là bằng chứng Minh là hậu duệ trực hệ của Tín.",
+        hasBirthmark: true,
+        hasHuyetDu: false,
+        glb: "exports/characters/09_DangCongTin.glb",
+        soloImg: "renders_characters/Solo_09_DangCongTin.png",
+        faceImg: "renders_characters/B1_CongTin_nape.png",
+        colors: [
+          { label: "Vải trắng cũ", hex: "#D9D8D2" },
+          { label: "Da xanh", hex: "#B9B7A8" },
+          { label: "Xích sắt", hex: "#55585C" },
+          { label: "Tóc xõa", hex: "#141414" }
+        ]
+      },
+      {
+        id: "10_ThiLua_MoHai",
+        name: "Thị Lụa (Mợ Hai)",
+        era: "Phong kiến (1906) · 20 tuổi",
+        eraGroup: "1906",
+        batch: "batch1",
+        batchLabel: "Đợt 1",
+        height: 1.58,
+        role: "Vợ Đặng Công Hào — bị đầu độc nhưng quyết đoán tráo áo cứu Tín trước khi bị treo cổ giả.",
+        shape: "Hình khối giọt dài: tóc đen dài xõa chạm đất & quần lĩnh đen (#0D0D0F) đổ suôn xuống sàn.",
+        face: "Mặt trái xoan thanh tú, da hồn ma trắng bệch (#E8EBE6), ánh nhìn u uất trầm tĩnh.",
+        gesture: "Hai tay buông nhẹ lộ rõ đầu ngón tay nhuộm đỏ & móng tay còn nguyên lành; tay trái cầm gương đồng.",
+        mustHave: "Yếm sen (#E9B4A8); Áo tứ thân nâu non (#9A7355); Quần lĩnh đen (#0D0D0F); Vết dây mờ ở cổ; Đầu ngón tay nhuộm đỏ (#8E1C24), móng lành; Chân trần.",
+        avoid: "Không mặc váy trắng kiểu ma phương Đông rập khuôn.",
+        storyDetail: "Móng tay lành không gãy chứng minh cô không tự treo cổ; đầu ngón nhuộm đỏ do dệt tấm áo huyết dụ đã tráo.",
+        hasBirthmark: false,
+        hasHuyetDu: false,
+        glb: "exports/characters/10_ThiLua_MoHai.glb",
+        soloImg: "renders_characters/Solo_10_ThiLua_MoHai.png",
+        faceImg: "renders_characters/B1_ThiLua_face.png",
+        colors: [
+          { label: "Yếm sen", hex: "#E9B4A8" },
+          { label: "Tứ thân nâu", hex: "#9A7355" },
+          { label: "Lĩnh đen", hex: "#0D0D0F" },
+          { label: "Da hồn ma", hex: "#E8EBE6" },
+          { label: "Ngón nhuộm đỏ", hex: "#8E1C24" }
+        ]
+      },
+      {
+        id: "11_Man",
+        name: "Mận",
+        era: "Phong kiến (1906) · 16 tuổi",
+        eraGroup: "1906",
+        batch: "batch1",
+        batchLabel: "Đợt 1",
+        height: 1.50,
+        role: "Cô hầu bếp chứng kiến cảnh tráo áo, bị Lão Quản Gia truy đuổi và nhốt trong chum gạo.",
+        shape: "Nhỏ, gọn, nhanh nhẹn, dáng khép nép sát vách.",
+        face: "Mặt tròn hiền lành tò mò, tóc vấn gọn cài trâm gỗ hoa mận (#C89B6A).",
+        gesture: "Hai tay ôm rá vo gạo trắng (#E6DCC4) trước bụng, chân trần.",
+        mustHave: "Trâm gỗ khắc hoa mận (#C89B6A); Áo cánh nâu (#8A5A3B) có miếng vá vai; Váy đen (#1A1A1A); Chân đất; Rá gạo.",
+        avoid: "Trẻ vị thành niên: tuyệt đối không máu me, không vẽ thi thể.",
+        storyDetail: "Bàn tay Mận ở Ch.1 kéo cổ tay Minh về phía cây trâm để trao manh mối, không chỉ hại người.",
+        hasBirthmark: false,
+        hasHuyetDu: false,
+        glb: "exports/characters/11_Man.glb",
+        soloImg: "renders_characters/Solo_11_Man.png",
+        faceImg: "renders_characters/B1_Man_v2_face.png",
+        colors: [
+          { label: "Áo cánh nâu", hex: "#8A5A3B" },
+          { label: "Váy đen", hex: "#1A1A1A" },
+          { label: "Trâm gỗ", hex: "#C89B6A" },
+          { label: "Gạo", hex: "#E6DCC4" }
+        ]
+      },
+      {
+        id: "12_OngDoCan",
+        name: "Ông Đồ Cẩn",
+        era: "Phong kiến (1906) · 61 tuổi",
+        eraGroup: "1906",
+        batch: "batch3",
+        batchLabel: "Đợt 3",
+        height: 1.65,
+        role: "Lang y đức độ phát hiện âm mưu, bị ép sắc thuốc mê rồi bị Thầy Bày khâu miệng bịt đầu mối.",
+        shape: "Đường thẳng đứng, gầy, lưng thẳng, râu bạc dài (#DEDBD2).",
+        face: "Trán cao, kính tròn, râu bạc dài, da hồn tái nhẹ với đường chỉ đỏ tinh tế trên môi (#B3202A).",
+        gesture: "Tay phải đưa ra cử chỉ bắt mạch ba ngón đặc trưng; tay trái xách hòm thuốc có dải xanh lá thuốc.",
+        mustHave: "Kính tròn; Áo dài thâm bạc màu (#2E2B33) xắn tay & khăn đóng; Hòm thuốc (#4F7A52); Tay bắt mạch ba ngón; Chỉ đỏ ở môi.",
+        avoid: "Không cận cảnh vết khâu máu me quá tả thực.",
+        storyDetail: "Ngay cả khi thành hồn bị khâu miệng, ngón tay ông vẫn luôn chỉ về ngăn thuốc đúng để phá trận.",
+        hasBirthmark: false,
+        hasHuyetDu: false,
+        glb: "exports/characters/12_OngDoCan.glb",
+        soloImg: "renders_characters/Solo_12_OngDoCan.png",
+        faceImg: "renders_characters/Face_DoCan.png",
+        colors: [
+          { label: "Áo thâm", hex: "#2E2B33" },
+          { label: "Râu bạc", hex: "#DEDBD2" },
+          { label: "Xanh thuốc", hex: "#4F7A52" },
+          { label: "Chỉ đỏ", hex: "#B3202A" }
+        ]
+      },
+      {
+        id: "13_ThayBay",
+        name: "Thầy Bày",
+        era: "Phong kiến (1906) · 55 tuổi",
+        eraGroup: "1906",
+        batch: "batch3",
+        batchLabel: "Đợt 3",
+        height: 1.78,
+        role: "Tà sư kiến trúc sư của Ngũ Gian Âm Trạch, kẻ săn đuổi trong ký ức Ch.3.",
+        shape: "Cột cao gầy nhất nhóm người thường (1,78 m), đầu trọc, tà áo tràng thẳng dài.",
+        face: "Má hóp sâu, mắt trũng mở to lạnh lùng không chớp, râu thưa, vô cảm tỉ mỉ.",
+        gesture: "Tay trái cầm mõ gỗ, tay phải nâng chuông đồng rạn, cuộn chỉ đỏ giắt bên hông.",
+        mustHave: "Áo tràng đen (#101012) bạc màu (#9A9C9F); Dây ngũ sắc thắt lưng THIẾU MÀU ĐỎ (có sắc lục ma #3F8F63); Mõ & chuông đồng rạn; Mắt không chớp.",
+        avoid: "Không vẽ biếm họa theo sắc tộc.",
+        storyDetail: "Sợi chỉ đỏ thiếu trên dây ngũ sắc chính là sợi đang buộc quanh Cột Trấn giữa nhà.",
+        hasBirthmark: false,
+        hasHuyetDu: false,
+        glb: "exports/characters/13_ThayBay.glb",
+        soloImg: "renders_characters/Solo_13_ThayBay.png",
+        faceImg: "renders_characters/Face_ThayBay_v2.png",
+        colors: [
+          { label: "Áo tràng đen", hex: "#101012" },
+          { label: "Bạc màu", hex: "#9A9C9F" },
+          { label: "Lục ma", hex: "#3F8F63" },
+          { label: "Chỉ đỏ", hex: "#B3202A" }
+        ]
+      },
+      {
+        id: "14_LaoQuanGia",
+        name: "Lão Quản Gia",
+        era: "Phong kiến (1906) · 58 tuổi",
+        eraGroup: "1906",
+        batch: "batch2",
+        batchLabel: "Đợt 2",
+        height: 1.62,
+        role: "Kẻ truy đuổi đầu tiên ở ký ức Ch.1 — trung thành mù quáng với cụ Tước, nhốt Mận vào chum.",
+        shape: "Thấp đậm, chân vòng kiềng rõ, khối đèn lồng giấy chìa ra ngang mặt.",
+        face: "Mặt bì, một mắt sụp mí, búi tó nhỏ, đầu nghiêng lắng nghe bằng tai phải (điếc tai trái), cười gằn.",
+        gesture: "Tay trái giơ cao cần đèn lồng giấy ngang mặt soi tìm trong bóng tối; đi guốc mộc.",
+        mustHave: "Áo nâu ngắn (#6E4B30); Quần ống què (#2A2420); Guốc mộc (#A9773F); Đèn lồng giấy vàng (#D99A35); Một mắt sụp.",
+        avoid: "Không vẽ to khỏe vạm vỡ như đô tể.",
+        storyDetail: "Tiếng guốc mộc và vệt sáng đèn lồng báo trước vị trí; điếc một bên tai là kẽ hở stealth cho người chơi.",
+        hasBirthmark: false,
+        hasHuyetDu: false,
+        glb: "exports/characters/14_LaoQuanGia.glb",
+        soloImg: "renders_characters/Solo_14_LaoQuanGia.png",
+        faceImg: "renders_characters/B2_QuanGia_face.png",
+        colors: [
+          { label: "Áo nâu ngắn", hex: "#6E4B30" },
+          { label: "Đèn lồng", hex: "#D99A35" },
+          { label: "Quần", hex: "#2A2420" },
+          { label: "Guốc mộc", hex: "#A9773F" }
+        ]
+      }
+    ];
+
+    const COMPARE_VIEWS = {
+      lineup: {
+        img: "renders_characters/00_Full_Cast_Height_Lineup.png",
+        cap: "Đội hình 14 nhân vật chuẩn tỉ lệ chiều cao Orthographic (1,22 m Thu Thảo → 2,30 m Quỷ Trùng) đúng thứ tự biểu đồ trang 1."
+      },
+      silhouette: {
+        img: "renders_characters/00_Full_Cast_Silhouette_Check.png",
+        cap: "Kiểm tra Bóng Đen toàn bộ (Silhouette Test): tô đen 100% vẫn nhận diện tức thì từng nhân vật qua dáng đứng, chiều cao & đạo cụ."
+      },
+      twins: {
+        img: "renders_characters/00_Twins_Hao_QuyTrung_Tin_Compare.png",
+        cap: "Cặp song sinh đặt cạnh nhau: Đặng Công Hào (1,71 m, lụa mỡ gà, nhẫn ngọc) — Quỷ Trùng (2,30 m, áo huyết dụ, rễ lim, vẫn còn nhẫn ngọc & kéo xích Tín) — Đặng Công Tín (1,70 m, gầy, vai lệch, xích chân)."
+      },
+      batch1: {
+        img: "renders_characters/Batch1_Group_Overview.png",
+        cap: "Đợt 1 (5 nhân vật định hình phong cách & Chương 1): Công Hào · Quỷ Trùng · Công Tín · Thị Lụa · Mận."
+      },
+      batch2: {
+        img: "renders_characters/Batch2_Modern_Trio.png",
+        cap: "Đợt 2 (Nhóm hiện đại & 1996): Đặng Nhật Minh (đèn bão, túi thổ cẩm) · Đặng Văn Khải (áo the sáp đỏ, chìa đồng) · Đặng Quốc Hưng (sơ mi kẻ xanh, máy cassette)."
+      },
+      batch3a: {
+        img: "renders_characters/Batch3_Left_Tho_Thao_Tuoc.png",
+        cap: "Đợt 3A: Đặng Văn Thọ (dấu hỏi ôm hộp sắt) · Đặng Quốc Hưng · Đặng Thu Thảo (1,22 m cầm tranh vẽ) · Đặng Công Tước (tam giác gậy mun & gia phả)."
+      },
+      batch3b: {
+        img: "renders_characters/Batch3_Right_DoCan_ThayBay_QuanGia.png",
+        cap: "Đợt 3B: Ông Đồ Cẩn (bắt mạch 3 ngón, hòm thuốc) · Thầy Bày (dây ngũ sắc thiếu đỏ, mõ & chuông rạn) · Lão Quản Gia (guốc mộc, đèn lồng)."
+      }
+    };
+
+    function openLightbox(src, cap) {
+      document.getElementById("lb-img").src = src;
+      document.getElementById("lb-cap").textContent = cap || "";
+      document.getElementById("lightbox").classList.add("open");
+    }
+    function closeLightbox() {
+      document.getElementById("lightbox").classList.remove("open");
+    }
+    window.openLightbox = openLightbox;
+    window.closeLightbox = closeLightbox;
+    window.addEventListener("keydown", e => { if (e.key === "Escape") closeLightbox(); });
+
+    function showCompare(key, btn) {
+      const v = COMPARE_VIEWS[key];
+      if (!v) return;
+      document.getElementById("compare-img").src = v.img;
+      document.getElementById("compare-cap-text").textContent = v.cap;
+      document.getElementById("compare-click").onclick = () => openLightbox(v.img, v.cap);
+      document.querySelectorAll("#compare-tabs .filter-btn").forEach(b => b.classList.remove("active"));
+      if (btn) btn.classList.add("active");
+    }
+    window.showCompare = showCompare;
+    document.getElementById("compare-click").onclick = () => openLightbox(COMPARE_VIEWS.lineup.img, COMPARE_VIEWS.lineup.cap);
+  </script>
+
+  <script type="module">
+    import * as THREE from "three";
+    import { OrbitControls } from "three/addons/controls/OrbitControls.js";
+    import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+
+    const canvas = document.getElementById("three-canvas");
+    const statusBox = document.getElementById("vp-status");
+    const statusText = document.getElementById("vp-status-text");
+    const fallbackBox = document.getElementById("vp-fallback");
+    const fbImg = document.getElementById("fb-img");
+    const fbNote = document.getElementById("fb-note");
+    const overlay = document.getElementById("vp-overlay");
+    const dossierPanel = document.getElementById("dossier-panel");
+
+    // --- Three.js Scene Setup ---
+    const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: "high-performance" });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.08;
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x161a20);
+
+    const camera = new THREE.PerspectiveCamera(42, 1.3, 0.05, 80);
+    camera.position.set(-1.05, 1.15, 2.75);
+
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.07;
+    controls.target.set(0, 0.88, 0);
+    controls.minDistance = 0.35;
+    controls.maxDistance = 24;
+
+    // --- Studio Floor & Height Gauge ---
+    const floor = new THREE.Mesh(
+      new THREE.CircleGeometry(14, 64),
+      new THREE.MeshStandardMaterial({ color: 0x1a1d22, roughness: 0.88, metalness: 0.05 })
+    );
+    floor.rotation.x = -Math.PI / 2;
+    floor.receiveShadow = true;
+    scene.add(floor);
+
+    const gaugeGroup = new THREE.Group();
+    const gaugeHeights = [0.5, 1.0, 1.5, 2.0, 2.3];
+    gaugeHeights.forEach(h => {
+      const mat = new THREE.LineBasicMaterial({ color: h >= 2.0 ? 0xb56552 : 0x5c6775, transparent: true, opacity: 0.65 });
+      const geo = new THREE.BufferGeometry().setFromPoints([
+        new THREE.Vector3(-8.5, h, -0.85),
+        new THREE.Vector3(8.5, h, -0.85)
+      ]);
+      gaugeGroup.add(new THREE.Line(geo, mat));
+    });
+    scene.add(gaugeGroup);
+
+    // --- 3 Lighting Presets (Studio / Moonlight 2026 / Oil Lamp 1906) ---
+    const hemiLight = new THREE.HemisphereLight(0xdce8f5, 0x26201a, 0.65);
+    scene.add(hemiLight);
+
+    const keyLight = new THREE.DirectionalLight(0xfff1dd, 2.1);
+    keyLight.position.set(-2.8, 4.2, 3.8);
+    keyLight.castShadow = true;
+    keyLight.shadow.mapSize.set(1024, 1024);
+    scene.add(keyLight);
+
+    const fillLight = new THREE.DirectionalLight(0xb2cde6, 0.95);
+    fillLight.position.set(3.4, 2.6, 2.5);
+    scene.add(fillLight);
+
+    const rimLight = new THREE.DirectionalLight(0xdce9fa, 1.35);
+    rimLight.position.set(0.2, 3.4, -3.5);
+    scene.add(rimLight);
+
+    const LIGHT_PRESETS = [
+      {
+        name: "Studio",
+        bg: 0x161a20, hemi: [0xdce8f5, 0x26201a, 0.68],
+        key: [0xfff1dd, 2.15], fill: [0xb2cde6, 0.95], rim: [0xdce9fa, 1.35]
+      },
+      {
+        name: "Trăng 2026",
+        bg: 0x0b1116, hemi: [0x7aa4be, 0x11171a, 0.55],
+        key: [0x9fc4de, 1.85], fill: [0x4c6e7a, 0.72], rim: [0xc4e3f7, 2.0]
+      },
+      {
+        name: "Đèn Dầu 1906",
+        bg: 0x140d0a, hemi: [0xd89d58, 0x1a0e0a, 0.45],
+        key: [0xffb45c, 2.45], fill: [0x7a3426, 0.75], rim: [0xffd08c, 1.45]
+      }
+    ];
+    let lightIdx = 0;
+    let silhouetteMode = false;
+    let wireMode = false;
+    let isLineupMode = false;
+    let currentChar = CHARACTERS[0];
+    let currentModel = null;
+    const savedMaterials = new Map();
+    const glbCache = new Map();
+    const silhouetteBlackMat = new THREE.MeshBasicMaterial({ color: 0x050506 });
+
+    function applyLighting() {
+      if (silhouetteMode) {
+        scene.background = new THREE.Color(0xeae6dc);
+        floor.visible = false;
+      } else {
+        const p = LIGHT_PRESETS[lightIdx];
+        scene.background = new THREE.Color(p.bg);
+        floor.visible = true;
+        hemiLight.color.setHex(p.hemi[0]);
+        hemiLight.groundColor.setHex(p.hemi[1]);
+        hemiLight.intensity = p.hemi[2];
+        keyLight.color.setHex(p.key[0]); keyLight.intensity = p.key[1];
+        fillLight.color.setHex(p.fill[0]); fillLight.intensity = p.fill[1];
+        rimLight.color.setHex(p.rim[0]); rimLight.intensity = p.rim[1];
+      }
+    }
+
+    function applyMaterialModes() {
+      if (!currentModel) return;
+      currentModel.traverse(obj => {
+        if (!obj.isMesh) return;
+        if (!savedMaterials.has(obj.uuid)) savedMaterials.set(obj.uuid, obj.material);
+        if (silhouetteMode) {
+          obj.material = silhouetteBlackMat;
+        } else {
+          const orig = savedMaterials.get(obj.uuid);
+          obj.material = orig;
+          if (Array.isArray(orig)) orig.forEach(m => { if (m) m.wireframe = wireMode; });
+          else if (orig) orig.wireframe = wireMode;
+        }
+      });
+      applyLighting();
+    }
+
+    // Camera transition
+    let camAnim = null;
+    function setCameraPreset(preset) {
+      document.querySelectorAll('[data-cam]').forEach(b => b.classList.toggle("gold-active", b.dataset.cam === preset));
+      if (isLineupMode) {
+        const dstPos = preset === "back" ? new THREE.Vector3(0.25, 1.8, -14.5) : new THREE.Vector3(0.25, 1.55, 14.5);
+        const dstTgt = new THREE.Vector3(0.25, 1.05, 0);
+        camAnim = { p0: camera.position.clone(), p1: dstPos, t0: controls.target.clone(), t1: dstTgt, start: performance.now(), dur: 450 };
+        return;
+      }
+      const H = currentChar.height;
+      // Note: Blender -Y front exports as +Z front in glTF (Y-up)!
+      // Character LEFT = Blender +X = glTF +X; Character BACK = Blender +Y = glTF -Z!
+      const midY = H * 0.50;
+      const headY = H * (currentChar.id === "05_DangThuThao" ? 0.855 : 0.875);
+      const neckY = H * 0.815;
+      const dFull = Math.max(2.15, H * 1.62);
+      let p1, t1;
+      switch (preset) {
+        case "face":
+          p1 = new THREE.Vector3(-0.14, headY + 0.02, Math.max(0.58, H * 0.40));
+          t1 = new THREE.Vector3(0, headY - 0.02, 0);
+          break;
+        case "nape":
+          // Back-left nape (+X, -Z in glTF!) right onto the red teardrop birthmark!
+          p1 = new THREE.Vector3(0.32, neckY + 0.05, -0.58);
+          t1 = new THREE.Vector3(0.02, neckY + 0.01, -0.02);
+          break;
+        case "front":
+          p1 = new THREE.Vector3(0, midY + 0.08, dFull);
+          t1 = new THREE.Vector3(0, midY, 0);
+          break;
+        case "side":
+          p1 = new THREE.Vector3(dFull * 0.95, midY + 0.06, dFull * 0.25);
+          t1 = new THREE.Vector3(0, midY, 0);
+          break;
+        case "back":
+          p1 = new THREE.Vector3(0.15, midY + 0.08, -dFull);
+          t1 = new THREE.Vector3(0, midY, 0);
+          break;
+        default: // full 3/4
+          p1 = new THREE.Vector3(-dFull * 0.36, midY + 0.12, dFull * 0.94);
+          t1 = new THREE.Vector3(0, midY + 0.02, 0);
+      }
+      camAnim = { p0: camera.position.clone(), p1, t0: controls.target.clone(), t1, start: performance.now(), dur: 420 };
+    }
+
+    const loader = new GLTFLoader();
+
+    async function loadGLBModel(url, labelText, fallbackSrc, isLineup = false) {
+      isLineupMode = isLineup;
+      fallbackBox.classList.remove("show");
+      statusBox.classList.remove("hidden");
+      statusText.textContent = `Đang tải mô hình 3D: ${labelText}...`;
+
+      if (currentModel) {
+        scene.remove(currentModel);
+        currentModel = null;
+      }
+
+      try {
+        let root;
+        if (glbCache.has(url)) {
+          root = glbCache.get(url);
+        } else {
+          const gltf = await loader.loadAsync(url);
+          root = gltf.scene;
+          // Auto-ground at Y=0 and enable shadows
+          const box = new THREE.Box3().setFromObject(root);
+          if (isFinite(box.min.y)) root.position.y -= box.min.y;
+          root.traverse(o => {
+            if (o.isMesh) {
+              o.castShadow = true;
+              o.receiveShadow = true;
+            }
+          });
+          glbCache.set(url, root);
+        }
+        currentModel = root;
+        scene.add(currentModel);
+        applyMaterialModes();
+        statusBox.classList.add("hidden");
+        setCameraPreset("full");
+      } catch (err) {
+        console.warn("GLB load fallback:", err);
+        statusBox.classList.add("hidden");
+        fbImg.src = fallbackSrc;
+        fbImg.onclick = () => window.openLightbox(fallbackSrc, labelText);
+        fbNote.innerHTML =
+          `Không nạp được trực tiếp <code>${url}</code> (trình duyệt chặn đọc file cục bộ qua <code>file://</code>).<br>` +
+          `Mở qua <strong>http://localhost:8765/thiet-ke-nhan-vat-3d.html</strong> để xoay 3D trực tiếp!`;
+        fallbackBox.classList.add("show");
+      }
+    }
+
+    function renderDossier(ch) {
+      if (!ch) {
+        dossierPanel.innerHTML = `
+          <div>
+            <div class="dos-kicker">ĐỘI HÌNH TỔNG THỂ · 14 NHÂN VẬT 3D</div>
+            <h3 class="dos-name">Đội Hình Ngũ Gian Âm Trạch</h3>
+            <div class="dos-badges">
+              <span class="pill">14 Mô hình (1,22 m → 2,30 m)</span>
+              <span class="pill red">4 Bớt đỏ: Tín · Hưng · Minh · Thảo</span>
+              <span class="pill red">1 Áo huyết dụ: Quỷ Trùng</span>
+            </div>
+          </div>
+          <div class="dos-grid">
+            <div class="dos-item"><strong>Thứ tự từ trái sang phải</strong><p>Nhật Minh (1,72 m) → Văn Khải (1,70 m) → Văn Thọ (1,55 m) → Quốc Hưng (1,73 m) → Thu Thảo (1,22 m) → Công Tước (1,68 m) → Công Hào (1,71 m) → Quỷ Trùng (2,30 m) → Công Tín (1,70 m) → Thị Lụa (1,58 m) → Mận (1,50 m) → Đồ Cẩn (1,65 m) → Thầy Bày (1,78 m) → Lão Quản Gia (1,62 m).</p></div>
+            <div class="dos-item"><strong>Cách kiểm tra nhanh</strong><p>Bấm nút <strong>Bóng Đen</strong> trên thanh công cụ để kiểm nghiệm silhouette trực tiếp trong không gian 3D, hoặc bấm nút <strong>Ánh sáng</strong> để xem đội hình dưới <em>Trăng 2026</em> và <em>Đèn Dầu 1906</em>.</p></div>
+          </div>
+          <div class="dos-thumbs">
+            <div class="thumb-box" onclick="openLightbox('renders_characters/00_Full_Cast_Height_Lineup.png','Đội hình chuẩn chiều cao 14 nhân vật')">
+              <img src="renders_characters/00_Full_Cast_Height_Lineup.png" alt="Lineup" /><span>Render Đội Hình</span>
+            </div>
+            <div class="thumb-box" onclick="openLightbox('renders_characters/00_Full_Cast_Silhouette_Check.png','Kiểm tra Bóng Đen toàn bộ 14 nhân vật')">
+              <img src="renders_characters/00_Full_Cast_Silhouette_Check.png" alt="Silhouette" /><span>Kiểm tra Bóng Đen</span>
+            </div>
+          </div>`;
+        return;
+      }
+
+      const swatches = ch.colors.map(c =>
+        `<div class="swatch"><span class="swatch-box" style="background:${c.hex}"></span><div>${c.label}<small>${c.hex}</small></div></div>`
+      ).join("");
+
+      const faceLabel = ch.id === "09_DangCongTin" ? "Cận cảnh Bớt Đỏ sau gáy" : "Cận cảnh Sắc Mặt (EEVEE)";
+
+      dossierPanel.innerHTML = `
+        <div class="dos-top">
+          <div>
+            <div class="dos-kicker">${ch.era} · ${ch.batchLabel}</div>
+            <h3 class="dos-name">${ch.name}</h3>
+            <div class="dos-badges">
+              <span class="pill">Chiều cao: ${ch.height.toFixed(2).replace(".", ",")} m</span>
+              ${ch.hasBirthmark ? `<span class="pill red">● Có bớt đỏ sau gáy lệch trái</span>` : `<span class="pill">Không có bớt đỏ</span>`}
+              ${ch.hasHuyetDu ? `<span class="pill red">★ Duy nhất mặc áo Huyết Dụ #5E1017</span>` : ""}
+            </div>
+          </div>
+        </div>
+
+        <div class="palette-row">${swatches}</div>
+
+        <div class="dos-grid">
+          <div class="dos-item"><strong>Vai trò cốt truyện</strong><p>${ch.role}</p></div>
+          <div class="dos-item"><strong>Hình khối &amp; Vóc dáng</strong><p>${ch.shape}</p></div>
+          <div class="dos-item"><strong>Gương mặt &amp; Sắc mặt</strong><p>${ch.face}</p></div>
+          <div class="dos-item"><strong>Cử chỉ đặc trưng</strong><p>${ch.gesture}</p></div>
+          <div class="dos-item"><strong>Chi tiết &amp; Đạo cụ bắt buộc</strong><p>${ch.mustHave}</p></div>
+          <div class="dos-item avoid"><strong>Cần tránh</strong><p>${ch.avoid}</p></div>
+          <div class="dos-item"><strong>Chi tiết thiết kế kể chuyện</strong><p>${ch.storyDetail}</p></div>
+        </div>
+
+        <div class="dos-thumbs">
+          <div class="thumb-box" onclick="openLightbox('${ch.soloImg}','${ch.name} (${ch.height.toFixed(2)} m) — Toàn thân 3/4')">
+            <img src="${ch.soloImg}" alt="${ch.name}" /><span>Toàn thân 3/4 (EEVEE)</span>
+          </div>
+          <div class="thumb-box" onclick="openLightbox('${ch.faceImg}','${ch.name} — ${faceLabel}')">
+            <img src="${ch.faceImg}" alt="${ch.name} close-up" /><span>${faceLabel}</span>
+          </div>
+        </div>`;
+    }
+
+    function selectCharacter(id) {
+      if (id === "__LINEUP__") {
+        document.querySelectorAll(".char-pill").forEach(p => p.classList.toggle("active", p.dataset.id === "__LINEUP__"));
+        overlay.innerHTML = `<strong>Đội hình 14 nhân vật (3D)</strong> · 1,22 m → 2,30 m · Kéo xoay 360° / Cuộn phóng to`;
+        renderDossier(null);
+        loadGLBModel("exports/characters/00_NguGianAmTrach_All14Characters_Lineup.glb", "Đội hình 14 nhân vật", "renders_characters/00_Full_Cast_Height_Lineup.png", true);
+        return;
+      }
+      const ch = CHARACTERS.find(c => c.id === id) || CHARACTERS[0];
+      currentChar = ch;
+      document.querySelectorAll(".char-pill").forEach(p => p.classList.toggle("active", p.dataset.id === ch.id));
+      overlay.innerHTML = `<strong>${ch.name}</strong> · ${ch.height.toFixed(2).replace(".", ",")} m · ${ch.era} · Kéo xoay 360°`;
+      renderDossier(ch);
+      loadGLBModel(ch.glb, ch.name, ch.soloImg, false);
+    }
+    window.selectCharacter = selectCharacter;
+
+    // --- Populate Character Selector Pills ---
+    const selectorEl = document.getElementById("char-selector");
+    function renderSelector(filter = "all") {
+      selectorEl.innerHTML = "";
+      const list = CHARACTERS.filter(c => {
+        if (filter === "all") return true;
+        if (filter === "modern") return c.eraGroup === "modern";
+        if (filter === "1906") return c.eraGroup === "1906";
+        if (filter === "birthmark") return c.hasBirthmark;
+        return c.batch === filter;
+      });
+      list.forEach(c => {
+        const btn = document.createElement("button");
+        btn.className = "char-pill" + (!isLineupMode && currentChar.id === c.id ? " active" : "");
+        btn.dataset.id = c.id;
+        btn.innerHTML = `<span class="dot" style="background:${c.colors[0].hex}"></span>${c.name}<span class="h-tag">${c.height.toFixed(2).replace(".", ",")}m</span>`;
+        btn.onclick = () => selectCharacter(c.id);
+        selectorEl.appendChild(btn);
+      });
+      const lp = document.createElement("button");
+      lp.className = "char-pill lineup-pill" + (isLineupMode ? " active" : "");
+      lp.dataset.id = "__LINEUP__";
+      lp.textContent = "⊞ Đội hình cả 14 nhân vật (3D)";
+      lp.onclick = () => selectCharacter("__LINEUP__");
+      selectorEl.appendChild(lp);
+    }
+
+    document.querySelectorAll("#filter-row .filter-btn").forEach(btn => {
+      btn.onclick = () => {
+        document.querySelectorAll("#filter-row .filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderSelector(btn.dataset.filter);
+      };
+    });
+
+    // --- Populate 14 Roster Cards ---
+    const rosterEl = document.getElementById("roster-cards");
+    CHARACTERS.forEach(ch => {
+      const card = document.createElement("article");
+      card.className = "roster-card";
+      const dots = ch.colors.map(c => `<i title="${c.label} (${c.hex})" style="background:${c.hex}"></i>`).join("");
+      card.innerHTML = `
+        <div class="roster-img">
+          <img src="${ch.soloImg}" alt="${ch.name}" loading="lazy" />
+          <span class="roster-h">${ch.height.toFixed(2).replace(".", ",")} m</span>
+          ${ch.hasBirthmark ? `<span class="roster-mark">Bớt đỏ</span>` : ""}
+          ${ch.hasHuyetDu ? `<span class="roster-mark">Huyết dụ</span>` : ""}
+        </div>
+        <div class="roster-body">
+          <div class="roster-era">${ch.era} · ${ch.batchLabel}</div>
+          <h3>${ch.name}</h3>
+          <p>${ch.role}</p>
+          <div class="roster-dots">${dots}</div>
+          <div class="roster-actions">
+            <button class="primary btn-3d">Xoay 3D</button>
+            <button class="btn-face">Cận mặt</button>
+          </div>
+        </div>`;
+      card.querySelector(".roster-img").onclick = () => {
+        selectCharacter(ch.id);
+        document.getElementById("inspector-3d").scrollIntoView({ behavior: "smooth" });
+      };
+      card.querySelector(".btn-3d").onclick = () => {
+        selectCharacter(ch.id);
+        document.getElementById("inspector-3d").scrollIntoView({ behavior: "smooth" });
+      };
+      card.querySelector(".btn-face").onclick = () => window.openLightbox(ch.faceImg, `${ch.name} — Cận cảnh sắc mặt & đặc điểm`);
+      rosterEl.appendChild(card);
+    });
+
+    // --- Toolbar Bindings ---
+    document.querySelectorAll("[data-cam]").forEach(btn => {
+      btn.onclick = () => setCameraPreset(btn.dataset.cam);
+    });
+
+    const btnSil = document.getElementById("btn-silhouette");
+    btnSil.onclick = () => {
+      silhouetteMode = !silhouetteMode;
+      btnSil.classList.toggle("active", silhouetteMode);
+      applyMaterialModes();
+    };
+
+    const btnLight = document.getElementById("btn-light");
+    btnLight.onclick = () => {
+      lightIdx = (lightIdx + 1) % LIGHT_PRESETS.length;
+      btnLight.textContent = `Ánh sáng: ${LIGHT_PRESETS[lightIdx].name}`;
+      applyLighting();
+    };
+
+    const btnGauge = document.getElementById("btn-gauge");
+    btnGauge.onclick = () => {
+      gaugeGroup.visible = !gaugeGroup.visible;
+      btnGauge.classList.toggle("gold-active", gaugeGroup.visible);
+    };
+
+    const btnRotate = document.getElementById("btn-rotate");
+    btnRotate.onclick = () => {
+      controls.autoRotate = !controls.autoRotate;
+      controls.autoRotateSpeed = 2.2;
+      btnRotate.classList.toggle("gold-active", controls.autoRotate);
+    };
+
+    const btnWire = document.getElementById("btn-wire");
+    btnWire.onclick = () => {
+      wireMode = !wireMode;
+      btnWire.classList.toggle("active", wireMode);
+      applyMaterialModes();
+    };
+
+    // --- Resize & Render Loop ---
+    function resize() {
+      const wrap = canvas.parentElement;
+      const w = wrap.clientWidth;
+      const h = wrap.clientHeight;
+      if (w === 0 || h === 0) return;
+      camera.aspect = w / h;
+      camera.updateProjectionMatrix();
+      renderer.setSize(w, h, false);
+    }
+    window.addEventListener("resize", resize);
+    resize();
+
+    function animate(now) {
+      requestAnimationFrame(animate);
+      if (camAnim) {
+        const t = Math.min(1, (now - camAnim.start) / camAnim.dur);
+        const e = 1 - Math.pow(1 - t, 3);
+        camera.position.lerpVectors(camAnim.p0, camAnim.p1, e);
+        controls.target.lerpVectors(camAnim.t0, camAnim.t1, e);
+        if (t >= 1) camAnim = null;
+      }
+      controls.update();
+      renderer.render(scene, camera);
+    }
+    requestAnimationFrame(animate);
+
+    // Boot with Quỷ Trùng or Đặng Nhật Minh (let's open Đặng Nhật Minh first as protagonist!)
+    renderSelector("all");
+    selectCharacter("01_DangNhatMinh");
+  </script>
+</body>
+</html>
