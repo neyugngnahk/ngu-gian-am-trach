@@ -1,0 +1,15 @@
+# Blender backups & temp files
+*.blend1
+*.blend2
+*.blend@
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*.docx
+
+# Python / local cache
+__pycache__/
+*.pyc
+.venv/

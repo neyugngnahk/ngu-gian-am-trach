@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ngũ Gian Âm Trạch — Phác Thảo Kiến Trúc 3D &amp; Góc Nhìn Thứ Nhất (FPS)</title>
+  <style>
+    :root {
+      --bg: #0c0a09;
+      --panel: #151210;
+      --card: #1d1815;
+      --border: #352b24;
+      --text: #eee7db;
+      --muted: #a99d8d;
+      --crimson: #b82924;
+      --crimson-soft: rgba(184, 41, 36, 0.18);
+      --gold: #d2a452;
+      --moon: #7da6bd;
+      --green: #699e72;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at 18% 0%, #19242b 0%, var(--bg) 44%);
+      color: var(--text);
+      line-height: 1.58;
+    }
+
+    nav {
+      position: sticky; top: 0; z-index: 60;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 13px 28px;
+      background: rgba(12, 10, 9, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      gap: 16px; flex-wrap: wrap;
+    }
+    .brand { font-weight: 700; letter-spacing: 1.2px; font-size: 14px; color: var(--gold); text-transform: uppercase; }
+    .brand span { color: var(--crimson); }
+    .nav-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 13px; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--text); }
+
+    .container { max-width: 1320px; margin: 0 auto; padding: 28px 22px 84px; }
+
+    /* Hero */
+    .hero {
+      display: grid; grid-template-columns: 1.1fr 1fr; gap: 28px; align-items: center;
+      background: linear-gradient(135deg, rgba(26, 20, 17, 0.94), rgba(18, 25, 30, 0.9));
+      border: 1px solid var(--border); border-radius: 16px; padding: 28px;
+      margin-bottom: 42px; box-shadow: 0 24px 60px rgba(0,0,0,0.55);
+    }
+    .badge {
+      display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 11.5px;
+      letter-spacing: 0.7px; text-transform: uppercase; margin-bottom: 12px;
+      background: var(--crimson-soft); border: 1px solid rgba(184,41,36,0.55); color: #f28a85;
+    }
+    .hero h1 { font-size: clamp(24px, 3vw, 36px); line-height: 1.18; margin-bottom: 12px; color: #f7f0e6; }
+    .hero p { font-size: 14.5px; color: var(--muted); margin-bottom: 18px; }
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+    .stat { background: rgba(12,10,9,0.72); border: 1px solid var(--border); border-radius: 10px; padding: 11px; }
+    .stat strong { display: block; font-size: 16.5px; color: var(--gold); }
+    .stat span { font-size: 11px; color: var(--muted); }
+    .hero-img { position: relative; border-radius: 12px; overflow: hidden; border: 1px solid var(--border); cursor: zoom-in; }
+    .hero-img img { width: 100%; display: block; transition: transform 0.35s; }
+    .hero-img:hover img { transform: scale(1.03); }
+    .img-cap {
+      position: absolute; bottom: 0; left: 0; right: 0; padding: 10px 14px;
+      font-size: 12px; color: #f4eee4; background: linear-gradient(transparent, rgba(0,0,0,0.88));
+    }
+
+    /* Section Header */
+    section { margin-bottom: 54px; }
+    .sec-head {
+      display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+      border-bottom: 1px solid var(--border); padding-bottom: 10px; margin-bottom: 22px;
+    }
+    .sec-head h2 { font-size: 21px; color: #f7f0e6; }
+    .sec-head small { color: var(--muted); font-size: 13px; }
+
+    /* Story Pillars */
+    .story-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .story-card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 18px;
+    }
+    .story-card .year { font-size: 11.5px; font-weight: 700; letter-spacing: 0.8px; color: var(--gold); text-transform: uppercase; }
+    .story-card h3 { font-size: 16px; margin: 6px 0 8px; color: #f6efe4; }
+    .story-card p { font-size: 13px; color: var(--muted); }
+
+    /* FPS Walkthrough Tabs */
+    .tab-bar { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
+    .tab-btn {
+      background: var(--panel); color: var(--muted); border: 1px solid var(--border);
+      padding: 8px 14px; border-radius: 8px; cursor: pointer; font-size: 13px; font-weight: 600;
+      transition: all 0.18s;
+    }
+    .tab-btn:hover { border-color: var(--gold); color: var(--text); }
+    .tab-btn.active { background: var(--crimson); color: #fff; border-color: #de4d47; box-shadow: 0 0 16px rgba(184,41,36,0.35); }
+
+    .fps-stage {
+      display: grid; grid-template-columns: 1.45fr 1fr; gap: 22px; align-items: start;
+      background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    }
+    .fps-viewer { position: relative; border-radius: 10px; overflow: hidden; border: 1px solid var(--border); cursor: zoom-in; }
+    .fps-viewer img { width: 100%; display: block; aspect-ratio: 16/9; object-fit: cover; }
+    .fps-meta { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0 14px; }
+    .pill { font-size: 11.5px; padding: 3px 10px; border-radius: 6px; background: var(--card); border: 1px solid var(--border); color: var(--gold); }
+    .fps-info h3 { font-size: 20px; color: #faf4ea; }
+    .fps-info .kicker { font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.9px; color: #f0847f; }
+    .fps-info p { font-size: 13.5px; color: var(--muted); margin-bottom: 12px; }
+    .fps-info h4 { font-size: 12px; text-transform: uppercase; letter-spacing: 0.7px; color: var(--text); margin: 12px 0 6px; }
+    .fps-info ul { padding-left: 18px; font-size: 13px; color: var(--muted); }
+    .fps-info li { margin-bottom: 5px; }
+
+    /* Attic Dedicated Showcase */
+    .attic-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 20px; margin-bottom: 20px; }
+    .attic-stack { display: grid; gap: 16px; }
+    .render-card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 12px; overflow: hidden;
+      cursor: zoom-in; transition: transform 0.2s, border-color 0.2s;
+    }
+    .render-card:hover { transform: translateY(-3px); border-color: var(--gold); }
+    .render-card img { width: 100%; display: block; aspect-ratio: 16/9; object-fit: cover; }
+    .render-body { padding: 14px 16px; }
+    .render-tag { font-size: 11px; text-transform: uppercase; letter-spacing: 0.7px; color: var(--gold); display: block; margin-bottom: 4px; }
+    .render-body h3 { font-size: 15.5px; color: #f6efe4; margin-bottom: 5px; }
+    .render-body p { font-size: 12.8px; color: var(--muted); }
+
+    /* Interactive 3-Level Blueprint */
+    .bp-layout { display: grid; grid-template-columns: 1.45fr 1fr; gap: 20px; align-items: start; }
+    .bp-box { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
+    .bp-box svg { width: 100%; height: auto; display: block; }
+    .zone { cursor: pointer; transition: opacity 0.2s, stroke 0.2s; }
+    .zone:hover { opacity: 0.9; stroke: var(--gold); stroke-width: 3; }
+    .zone.selected { stroke: #ff6e66; stroke-width: 3.5; }
+    .marker-dot { cursor: pointer; }
+    .marker-dot:hover circle { fill: var(--gold); }
+
+    /* Tables & 2-col */
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
+    .card h3 { font-size: 16px; color: var(--gold); margin-bottom: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 12.8px; }
+    th, td { text-align: left; padding: 8px 9px; border-bottom: 1px solid var(--border); }
+    th { color: var(--gold); font-size: 11.5px; text-transform: uppercase; }
+    td { color: var(--muted); }
+    td strong { color: var(--text); }
+    .st-open { color: #8ad198; font-weight: 600; }
+    .st-lock { color: #e88984; }
+    .st-seal { color: #d8a956; font-weight: 600; }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed; inset: 0; z-index: 120; background: rgba(5,4,4,0.95);
+      display: none; align-items: center; justify-content: center; flex-direction: column; padding: 20px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-width: 94vw; max-height: 82vh; border-radius: 10px; border: 1px solid var(--border); }
+    .lightbox-cap { margin-top: 12px; color: var(--text); font-size: 14px; text-align: center; max-width: 900px; }
+    .lightbox-close {
+      position: fixed; top: 18px; right: 24px; background: var(--card); color: var(--text);
+      border: 1px solid var(--border); border-radius: 8px; padding: 8px 14px; cursor: pointer;
+    }
+
+    footer { text-align: center; color: var(--muted); font-size: 12px; padding-top: 24px; border-top: 1px solid var(--border); }
+
+    @media (max-width: 980px) {
+      .hero, .story-grid, .fps-stage, .attic-grid, .bp-layout, .two-col { grid-template-columns: 1fr; }
+      .stats { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="brand">NGŨ GIAN <span>ÂM TRẠCH</span> · FPS Architecture v2</div>
+    <div class="nav-links">
+      <a href="#story">Cốt Truyện &amp; Vai Nhà</a>
+      <a href="#fps-tour">Trải Nghiệm FPS Từng Gian</a>
+      <a href="#attic">Phác Thảo Gác Mái &amp; Gác Xép</a>
+      <a href="#blueprint">Mặt Bằng 3 Cao Độ</a>
+      <a href="#progression">Mở Cửa &amp; Modular Kit</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <!-- HERO -->
+    <header class="hero">
+      <div>
+        <span class="badge">Phiên Bản Mở Rộng Cho Góc Nhìn Thứ Nhất (FPS Greybox+)</span>
+        <h1>Phác Thảo Kiến Trúc 3D — Ngũ Gian Âm Trạch</h1>
+        <p>
+          Thiết kế lại toàn bộ tỷ lệ rộng rãi hơn (<strong>20,0 m × 7,5 m</strong> lòng nhà, hiên <strong>2,0 m</strong>,
+          sân giếng <strong>10,0 m</strong>, đỉnh nóc <strong>+5,85 m</strong>, tầng ngầm <strong>-2,8 m</strong>) để người chơi
+          di chuyển, rượt đuổi và ẩn nấp thoải mái ở góc nhìn thứ nhất — đồng thời giữ nguyên cấu trúc <strong>5 gian,
+          Gác Mái Gỗ Lim, Gác Xép và 2 hầm tách biệt</strong> xoay quanh <strong>Cột Trấn đứng lệch</strong>.
+        </p>
+        <div class="stats">
+          <div class="stat"><strong>20,0 × 19,5 m</strong><span>Khuôn viên FPS rộng</span></div>
+          <div class="stat"><strong>12 Góc Render</strong><span>Đủ 5 gian, Gác Mái &amp; Hầm</span></div>
+          <div class="stat"><strong>3 Cao Độ</strong><span>-2,8 m · 0,0 m · +3,6 m</span></div>
+          <div class="stat"><strong>1.056 Meshes</strong><span>8 Collections Blender</span></div>
+        </div>
+      </div>
+      <div class="hero-img" onclick="openLightbox('renders_v2/01_Exterior_SanGieng.png', 'Phối cảnh ngoại thất 20 m × 19,5 m: nhà gỗ 5 gian Bắc Bộ, khe ngói vỡ lọt trăng, hiên 2 m &amp; Sân Giếng 10 m')">
+        <img src="renders_v2/01_Exterior_SanGieng.png" alt="Ngoại thất Ngũ Gian Âm Trạch v2" />
+        <div class="img-cap">Phối cảnh tổng thể ngoại thất &amp; Sân Giếng (Nhấp để phóng to)</div>
+      </div>
+    </header>
+
+    <!-- STORY ROLE OF THE HOUSE -->
+    <section id="story">
+      <div class="sec-head">
+        <h2>1. Cốt Truyện Bản 2 &amp; Vai Trò "Cỗ Máy Phong Ấn" Của Căn Nhà</h2>
+        <small>Mọi gian, cột, gác mái và tầng hầm đều phục vụ 3 tầng sự thật (1906 → 1996 → 2026)</small>
+      </div>
+      <div class="story-grid">
+        <div class="story-card">
+          <div class="year">1906 · Bi Kịch Tráo Áo</div>
+          <h3>Đất Nhận Nhầm Công Hào Thay Công Tín</h3>
+          <p>Thầy Bảy dựng ngôi nhà theo trận phong ấn chôn sống Công Tín (mang bớt đỏ) dưới Cột Trấn. Thị Lụa tráo bát thuốc mê và áo huyết dụ khiến đích tôn <strong>Đặng Công Hào</strong> bị chôn sống. Cụ Tước bịt đầu mối: nhốt Mận vào chum gạo (Chái Tây), treo giả xác Lụa (Chái Đông), khâu miệng Đồ Cẩn (Gian Tả), xích Tín mang tên Hào (Gian Hữu).</p>
+        </div>
+        <div class="story-card">
+          <div class="year">1996 · Dấu Vết Trên Gác Mái</div>
+          <h3>Đặng Quốc Hưng &amp; 5 Cuộn Băng</h3>
+          <p>Cứ 30 năm (1936, 1966, 1996, 2026), chốt phong ấn mục đi buộc dòng họ nộp người mang bớt đỏ. Năm 1996, cha Minh bị Khải khóa cửa, gãy chân trên <strong>Gác Mái Gỗ Lim</strong> và ghi lại 5 cuộn băng trước khi bị kéo xuống Huyết Huyệt — để lại vết máu khô, manh áo và máy Walkman trên xà gỗ.</p>
+        </div>
+        <div class="story-card">
+          <div class="year">2026 · 5 Gian = 5 Chốt Khóa</div>
+          <h3>Mỗi Vòng Nến Mở Một Chốt Huyết Huyệt</h3>
+          <p>Khải gọi Minh về thắp 25 nến (5 vòng × 5 gian) để cứu con gái Thu Thảo (mang bớt đỏ). Minh đi từ <strong>Hiên chung</strong> mở dần Chái Tây → Chái Đông &amp; Gác Xép → Gian Tả → Gian Hữu &amp; Gác Mái → Gian Giữa &amp; Huyết Huyệt để quyết định 1 trong 4 kết thúc tại hương án.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FIRST-PERSON WALKTHROUGH ROOM BY ROOM -->
+    <section id="fps-tour">
+      <div class="sec-head">
+        <h2>2. Khám Phá Góc Nhìn Thứ Nhất (FPS Cao 1,65 m) Từng Không Gian</h2>
+        <small>Chọn từng khu vực theo đúng tiến trình 5 chương để kiểm tra độ rộng lối đi, cửa thông &amp; điểm ẩn nấp</small>
+      </div>
+
+      <div class="tab-bar" id="fps-tabs">
+        <button class="tab-btn active" onclick="showFps('chaitay', this)">Ch.1 · Chái Tây (Bếp)</button>
+        <button class="tab-btn" onclick="showFps('chaidong', this)">Ch.2 · Chái Đông (Buồng Thêu)</button>
+        <button class="tab-btn" onclick="showFps('gacxep', this)">Ch.2 · Gác Xép (+3,6 m)</button>
+        <button class="tab-btn" onclick="showFps('gianta', this)">Ch.3 · Gian Tả (Phòng Thuốc)</button>
+        <button class="tab-btn" onclick="showFps('gianhuu', this)">Ch.4 · Gian Hữu (Buồng Giam)</button>
+        <button class="tab-btn" onclick="showFps('gacmai', this)">Ch.4 · Gác Mái Gỗ Lim</button>
+        <button class="tab-btn" onclick="showFps('giangiua', this)">Ch.5 · Gian Giữa &amp; Cột Trấn</button>
+        <button class="tab-btn" onclick="showFps('basements', this)">2 Tầng Hầm (-2,8 m)</button>
+      </div>
+
+      <div class="fps-stage" id="fps-stage">
+        <div class="fps-viewer" onclick="openLightbox(currentFps.img, currentFps.title)">
+          <img id="fps-img" src="renders_v2/05_FPS_ChaiTay_Bep.png" alt="FPS View" />
+          <div class="img-cap" id="fps-cap">Nhấp để phóng to góc nhìn thứ nhất</div>
+        </div>
+        <div class="fps-info" id="fps-info"></div>
+      </div>
+    </section>
+
+    <!-- DEDICATED ATTIC & GÁC XÉP SECTION -->
+    <section id="attic">
+      <div class="sec-head">
+        <h2>3. Phác Thảo Chi Tiết Tầng Mái (+3,6 m): Gác Mái Gỗ Lim &amp; Gác Xép</h2>
+        <small>Tuyến Backtracking trên cao đi trên 2 thanh xà dọc rộng 34 cm, đầy đủ 9 điểm đánh dấu a → i và dấu vết năm 1996</small>
+      </div>
+
+      <div class="attic-grid">
+        <div class="render-card" onclick="openLightbox('renders_v2/03_Attic_GacMai_GacXep_Top.png', 'Mặt cắt 3D Tầng Mái (+3,6 m): Gác Mái Gỗ Lim (trái → giữa) nối sang Gác Xép (phải) với đầy đủ điểm a–i')">
+          <img src="renders_v2/03_Attic_GacMai_GacXep_Top.png" alt="Mặt cắt 3D Gác Mái & Gác Xép" />
+          <div class="render-body">
+            <span class="render-tag">Mặt Cắt 3D Tầng Mái (Bỏ Mái Ngói &amp; Rui Mè)</span>
+            <h3>Toàn Cảnh Hệ Xà Gác Mái Gỗ Lim &amp; Sàn Gác Xép</h3>
+            <p>Thấy rõ hai thanh xà dọc chạy xuyên suốt từ Chái Tây sang Gác Xép, nhánh xà phụ (e) có Trang sổ 2, cuộn thang dây (d), khe ván nhìn xuống Gian Tả (c), vết máu &amp; Walkman 1996 của Hưng, Cột Trấn xuyên qua giữa gác, sàn thang Gian Hữu (a) và Gác Xép có hòm hồi môn đỏ (h).</p>
+          </div>
+        </div>
+
+        <div class="attic-stack">
+          <div class="render-card" onclick="openLightbox('renders_v2/04_FPS_Attic_GacMai.png', 'Góc nhìn thứ nhất đứng trên xà Gác Mái Gỗ Lim nhìn dọc qua các vì kèo chồng rường &amp; Cột Trấn')">
+            <img src="renders_v2/04_FPS_Attic_GacMai.png" alt="FPS Gác Mái Gỗ Lim" />
+            <div class="render-body">
+              <span class="render-tag">FPS · Gác Mái Gỗ Lim (Độ Cao +4,65 m)</span>
+              <h3>Đi Thăng Bằng Trên Xà Gỗ Lim Giữa Khoảng Không</h3>
+              <p>Người chơi đứng dưới đỉnh nóc +5,85 m nhìn xuyên qua 5 gian vì kèo, phía dưới là khoảng trống rơi xuống các gian phòng, chính giữa có thân Cột Trấn sẫm màu và vết máu khô của Hưng trên xà Bắc.</p>
+            </div>
+          </div>
+
+          <div class="render-card" onclick="openLightbox('renders_v2/04b_FPS_GacXep.png', 'Góc nhìn thứ nhất trong Gác Xép trên Chái Đông: hòm hồi môn đỏ (h), quang gánh, nón quai thao và chìa con bướm (g)')">
+            <img src="renders_v2/04b_FPS_GacXep.png" alt="FPS Gác Xép" />
+            <div class="render-body">
+              <span class="render-tag">FPS · Gác Xép Khuê Phòng (Trên Chái Đông)</span>
+              <h3>Gác Xép Mái Dốc &amp; Đồ Hồi Môn Thị Lụa</h3>
+              <p>Chỉ đứng thẳng được ở giữa nóc; hai bên mái sà xuống thấp chứa hòm hồi môn (h), quang gánh, nón quai thao mục và chìa con bướm (g) lấp lánh trên thanh xà.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Attic Landmarks Table -->
+      <div class="card">
+        <h3>Bản Đồ Điểm Mốc Tầng Mái (Khớp 100% Ký Hiệu a → i Trong Bản Thiết Kế)</h3>
+        <table>
+          <thead>
+            <tr><th>Ký Hiệu</th><th>Vị Trí Trên Gác</th><th>Vật Thể / Chi Tiết 3D</th><th>Vai Trò Gameplay &amp; Cốt Truyện</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>a</strong></td><td>Trên Gian Hữu (phía Bắc)</td><td>Sàn gỗ &amp; đầu thang gỗ thả</td><td>Lối lên Gác Mái ở Chương 4 sau khi giải câu đố đổ bóng</td></tr>
+            <tr><td><strong>b</strong></td><td>Xà Nam Gian Giữa</td><td>Chuông gió đồng 5 ống</td><td>Reo leng keng khi bình phong chuẩn góc; định vị khi mất Lý trí</td></tr>
+            <tr><td><strong>c</strong></td><td>Giữa hai xà trên Gian Tả</td><td>Hai tấm ván mục để khe hở</td><td>Nhìn xuống Gian Tả: cảnh con mắt áp sát &amp; bóng người giống Hưng</td></tr>
+            <tr><td><strong>d</strong></td><td>Góc Tây Bắc Gian Tả</td><td>Lỗ thả thang dây &amp; cuộn dây</td><td>Thả đường tắt xuống hốc khuất (28) sau tủ thuốc</td></tr>
+            <tr><td><strong>e</strong></td><td>Nhánh xà phụ trên Chái Tây</td><td>Trang Sổ Tà Thuật số 2</td><td>Vật phẩm tùy chọn cho Secret Ending (Mượn Xác)</td></tr>
+            <tr><td><strong>f</strong></td><td>Xà ngang ranh Gian Tả–Giữa</td><td>Chìa khóa Trung Đường</td><td>Mở khóa cửa vào Gian Giữa (Chương 5)</td></tr>
+            <tr><td><strong>g</strong></td><td>Xà Bắc trong Gác Xép</td><td>Chìa con bướm bằng đồng</td><td>Mở khóa then bướm cửa sập Hầm Bếp</td></tr>
+            <tr><td><strong>h</strong></td><td>Giữa sàn Gác Xép</td><td>Hòm gỗ hồi môn sơn đỏ</td><td>Đồ của Thị Lụa; ánh gương từ dưới buồng hắt thẳng lên đây</td></tr>
+            <tr><td><strong>i</strong></td><td>Góc Đông Nam Gác Xép</td><td>Ô cầu thang có lan can gỗ</td><td>Lối lên từ thang gỗ dốc (21) trong Buồng Thêu ở Chương 2</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- CLEAN FLOORPLAN & INTERACTIVE 3-LEVEL BLUEPRINT -->
+    <section id="blueprint">
+      <div class="sec-head">
+        <h2>4. Mặt Bằng Tổng Thể 3D &amp; Sơ Đồ Tương Tác 3 Cao Độ</h2>
+        <small>Góc nhìn thẳng đứng đã ẩn mái &amp; xà trên để thấy rõ độ rộng lối đi FPS và vị trí cửa thông ở giữa mỗi vách</small>
+      </div>
+
+      <div class="two-col" style="margin-bottom:22px;">
+        <div class="render-card" onclick="openLightbox('renders_v2/02_Floorplan_Clean_5Gian.png', 'Mặt bằng 3D tổng thể 5 gian (đã bỏ mái &amp; xà trên): hiển thị rõ lối đi rộng cho góc nhìn thứ nhất, cửa vách ở giữa và toàn bộ đạo cụ')">
+          <img src="renders_v2/02_Floorplan_Clean_5Gian.png" alt="Mặt bằng sạch 5 gian" />
+          <div class="render-body">
+            <span class="render-tag">Render 3D Mặt Bằng Sạch · Tầng 0,0 m</span>
+            <h3>5 Gian Thông Nhau Qua Trục Cửa Giữa &amp; Hiên Chung</h3>
+            <p>Toàn bộ 4 cửa vách nội thất nằm giữa hai hàng cột cái (đúng Hình 1), độ rộng thông thủy 1,25 m × 2,05 m; lối đi xung quanh sập gụ, khung cửi, Cột Trấn và bình phong đều rộng ≥ 1,2 m.</p>
+          </div>
+        </div>
+
+        <div class="render-card" onclick="openLightbox('renders_v2/10_Basements_Cutaway.png', 'Mặt cắt 2 tầng hầm tách biệt (-2,8 m): Hầm Bếp (trái) và Huyết Huyệt (phải) hoàn toàn không thông nhau')">
+          <img src="renders_v2/10_Basements_Cutaway.png" alt="Mặt cắt 2 tầng hầm" />
+          <div class="render-body">
+            <span class="render-tag">Render 3D Mặt Cắt Ngầm · Tầng -2,8 m</span>
+            <h3>Hầm Bếp &amp; Huyết Huyệt Hoàn Toàn Tách Biệt</h3>
+            <p>Trần cao 2,1–2,3 m đi lại FPS không chạm đầu. Trái: Hầm Bếp 3,8 × 5,0 m có thang 7 bậc &amp; rễ cây xuyên tường Đông. Phải: Huyết Huyệt 4,4 × 5,8 m kè gỗ lim, quan tài phủ áo huyết dụ và 5 chốt đinh sắt.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Vertical Cross Section SVG -->
+      <div class="bp-box">
+        <h3 style="font-size:15px;color:var(--gold);margin-bottom:10px;">Mặt Cắt Đứng Tây → Đông (Tỷ Lệ Rộng FPS: 20,0 m · Nóc +5,85 m · Hầm -2,8 m)</h3>
+        <svg viewBox="0 0 1000 325">
+          <line x1="72" y1="30"  x2="965" y2="30"  stroke="#3a322c" stroke-dasharray="4 4" />
+          <line x1="72" y1="108" x2="965" y2="108" stroke="#5c4736" stroke-dasharray="4 4" />
+          <line x1="72" y1="218" x2="965" y2="218" stroke="#8c735d" stroke-width="2" />
+          <line x1="72" y1="302" x2="965" y2="302" stroke="#6b2e2a" stroke-dasharray="4 4" />
+
+          <text x="8" y="34"  fill="#d2a452" font-size="12">+5,85 m</text>
+          <text x="8" y="112" fill="#d2a452" font-size="12">+3,60 m</text>
+          <text x="8" y="222" fill="#eee7db" font-size="12">0,00 m</text>
+          <text x="8" y="306" fill="#eb827b" font-size="12">-2,80 m</text>
+
+          <!-- Roof & Attic -->
+          <polygon points="88,108 130,30 905,30 948,108" fill="#3b1f17" stroke="#964e39" stroke-width="2" />
+          <text x="455" y="74" text-anchor="middle" fill="#f0d9c8" font-size="13" font-weight="700">GÁC MÁI GỖ LIM (Đứng thẳng 2,1 m dưới nóc · Xà rộng 34 cm · e, d, c, f, b, a)</text>
+          <rect x="758" y="54" width="152" height="54" fill="#3a232e" stroke="#b37590" stroke-width="1.5" />
+          <text x="834" y="85" text-anchor="middle" fill="#f7e0ea" font-size="12" font-weight="700">GÁC XÉP (g, h, i)</text>
+
+          <!-- 5 Ground Bays (scaled from 3.8, 4.0, 4.4, 4.0, 3.8 = 20.0m -> 800px) -->
+          <rect x="110" y="108" width="152" height="110" fill="#28211b" stroke="#6e5745" />
+          <text x="186" y="160" text-anchor="middle" fill="#ece0ce" font-size="12" font-weight="600">Chái Tây (3,8 m)</text>
+          <text x="186" y="178" text-anchor="middle" fill="#a99d8d" font-size="11">Bếp &amp; Kho</text>
+
+          <rect x="262" y="108" width="160" height="110" fill="#1e2720" stroke="#6e5745" />
+          <text x="342" y="160" text-anchor="middle" fill="#ece0ce" font-size="12" font-weight="600">Gian Tả (4,0 m)</text>
+          <text x="342" y="178" text-anchor="middle" fill="#a99d8d" font-size="11">Phòng Thuốc</text>
+
+          <rect x="422" y="108" width="176" height="110" fill="#301816" stroke="#d44a42" stroke-width="2" />
+          <text x="510" y="152" text-anchor="middle" fill="#fad0cc" font-size="12.5" font-weight="700">Gian Giữa (4,4 m)</text>
+          <text x="510" y="170" text-anchor="middle" fill="#f28781" font-size="11">Gian Thờ · Cột Trấn</text>
+
+          <rect x="598" y="108" width="160" height="110" fill="#1c212b" stroke="#6e5745" />
+          <text x="678" y="160" text-anchor="middle" fill="#ece0ce" font-size="12" font-weight="600">Gian Hữu (4,0 m)</text>
+          <text x="678" y="178" text-anchor="middle" fill="#a99d8d" font-size="11">Buồng Giam</text>
+
+          <rect x="758" y="108" width="152" height="110" fill="#2c1e24" stroke="#6e5745" />
+          <text x="834" y="160" text-anchor="middle" fill="#ece0ce" font-size="12" font-weight="600">Chái Đông (3,8 m)</text>
+          <text x="834" y="178" text-anchor="middle" fill="#a99d8d" font-size="11">Buồng Thêu</text>
+
+          <!-- Two separate basements -->
+          <rect x="110" y="218" width="152" height="84" fill="#221d18" stroke="#947c64" stroke-width="2" />
+          <text x="186" y="264" text-anchor="middle" fill="#eadcc8" font-size="12" font-weight="700">HẦM BẾP (3,8 × 5 m)</text>
+
+          <text x="342" y="264" text-anchor="middle" fill="#736960" font-size="11.5" font-style="italic">Đất kín · Không thông nhau</text>
+
+          <rect x="422" y="218" width="176" height="84" fill="#381413" stroke="#e04b43" stroke-width="2" />
+          <text x="510" y="255" text-anchor="middle" fill="#fac0bb" font-size="12" font-weight="700">HUYẾT HUYỆT (4,4 × 5,8 m)</text>
+          <text x="510" y="274" text-anchor="middle" fill="#de9c96" font-size="10.5">Chân Cột Trấn · Quan tài · 5 đinh</text>
+
+          <!-- Cột Trấn vertical spine -->
+          <rect x="503" y="38" width="14" height="264" fill="#b82924" opacity="0.88" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- DOOR PROGRESSION & MODULAR KIT -->
+    <section id="progression">
+      <div class="sec-head">
+        <h2>5. Tiến Trình Mở Cửa Qua 5 Chương &amp; Bộ Mẫu Modular Kit</h2>
+        <small>Hiên là lối đi chung — mỗi chương mở dần chốt phong ấn &amp; lối đi mới</small>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <h3>Trạng Thái Cửa Theo Chương (Đúng Thiết Kế Bản 2)</h3>
+          <table>
+            <thead>
+              <tr><th>Lối Đi</th><th>Mở Đầu</th><th>Ch.1</th><th>Ch.2</th><th>Ch.3</th><th>Ch.4</th><th>Ch.5</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Cổng Sân</strong></td><td>Mở→Xích</td><td class="st-lock">Xích</td><td class="st-lock">Xích</td><td class="st-lock">Xích</td><td class="st-lock">Xích</td><td class="st-seal">Theo End</td></tr>
+              <tr><td><strong>Hiên Chái Tây</strong></td><td>Khóa→Mở</td><td class="st-open">Mở</td><td class="st-open">Mở</td><td class="st-open">Mở</td><td class="st-open">Mở</td><td class="st-open">Mở</td></tr>
+              <tr><td><strong>Hiên Chái Đông</strong></td><td class="st-lock">Khóa</td><td>Mở cuối</td><td class="st-open">Mở</td><td class="st-open">Mở</td><td class="st-open">Mở</td><td class="st-open">Mở</td></tr>
+              <tr><td><strong>Hiên Gian Tả</strong></td><td class="st-lock">Khóa</td><td class="st-lock">Khóa</td><td>Mở cuối</td><td class="st-open">Mở</td><td class="st-open">Mở</td><td class="st-open">Mở</td></tr>
+              <tr><td><strong>Hiên Gian Hữu</strong></td><td class="st-lock">Khóa</td><td class="st-lock">Khóa</td><td class="st-lock">Khóa</td><td>Mở cuối</td><td class="st-open">Mở</td><td class="st-open">Mở</td></tr>
+              <tr><td><strong>Hiên Gian Giữa</strong></td><td class="st-seal">Niêm</td><td class="st-seal">Niêm</td><td class="st-seal">Niêm</td><td class="st-seal">Niêm</td><td class="st-seal">Niêm</td><td class="st-open">Chìa f</td></tr>
+              <tr><td><strong>Vách Tây–Tả</strong></td><td class="st-lock">Chốt</td><td class="st-lock">Chốt</td><td class="st-lock">Chốt</td><td class="st-open">Mở</td><td class="st-open">Mở</td><td class="st-open">Mở</td></tr>
+              <tr><td><strong>Vách Tả–Giữa</strong></td><td class="st-seal">Bùa</td><td class="st-seal">Bùa</td><td class="st-seal">Bùa</td><td>Cháy bùa</td><td class="st-lock">Then</td><td class="st-open">Mở</td></tr>
+              <tr><td><strong>Vách Giữa–Hữu</strong></td><td class="st-lock">Cài Hữu</td><td class="st-lock">Cài</td><td class="st-lock">Cài</td><td class="st-lock">Cài</td><td>Gỡ từ Hữu</td><td class="st-open">Mở</td></tr>
+              <tr><td><strong>Vách Hữu–Đông</strong></td><td class="st-lock">Chốt</td><td class="st-lock">Chốt</td><td class="st-lock">Chốt</td><td class="st-lock">Chốt</td><td class="st-open">Mở</td><td class="st-open">Mở</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="render-card" onclick="openLightbox('renders_v2/11_Modular_Kit.png', 'Bộ mẫu Modular Kit (07_Modular_Kit): 3 cỡ cột + Cột Trấn kê tảng đá xanh, cửa bức bàn có song tiện &amp; ngưỡng 25 cm, vách đố lụa, mảng ngói mũi hài &amp; gạch Bát Tràng')">
+          <img src="renders_v2/11_Modular_Kit.png" alt="Bộ mẫu Modular Kit v2" />
+          <div class="render-body">
+            <span class="render-tag">07_Modular_Kit · Bộ Mẫu Kiến Trúc Chuẩn</span>
+            <h3>Tài Sản Rời Cho Đội Dựng Cảnh &amp; Game Engine</h3>
+            <p>Gồm: Cột hiên (Ø 22 cm), Cột quân (Ø 28 cm), Cột cái (Ø 35 cm), Cột Trấn (Ø 48 cm) kê tảng đá xanh; cửa bức bàn có lá pano + song tiện trên + ngưỡng gỗ 25 cm; tấm vách bưng đố lụa; mảng mái ngói mũi hài và gạch Bát Tràng 30 cm. Lưu sẵn trong <code>NguGianAmTrach_Architecture.blend</code>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      Ngũ Gian Âm Trạch — Bản phác thảo kiến trúc 3D tỷ lệ FPS &amp; Gác Mái đầy đủ · Dựng bằng Blender 5.3 MCP.
+    </footer>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+    <button class="lightbox-close" onclick="closeLightbox(event, true)">Đóng (Esc)</button>
+    <img id="lb-img" src="" alt="" />
+    <div class="lightbox-cap" id="lb-cap"></div>
+  </div>
+
+  <script>
+    const FPS_DATA = {
+      chaitay: {
+        img: "renders_v2/05_FPS_ChaiTay_Bep.png",
+        kicker: "Chương 1 · Tầng 0,0 m · Chái Tây (3,8 × 7,5 m)",
+        title: "Chái Tây — Bếp & Kho (Oán Hồn Mận)",
+        pills: ["Rộng 3,8 m × Sâu 7,5 m", "Lối đi rộng ≥ 1,4 m", "Chỗ nấp: Chum rỗng, gầm chạn"],
+        desc: "Không gian của người làm, chật và ám khói hơn các gian thờ nhưng đủ rộng cho di chuyển góc nhìn thứ nhất và màn trốn chạy Lão Quản Gia trong ký ức 1906.",
+        items: [
+          "Chum gạo lớn sành da lươn (cao 1,15 m) có 5 đinh MỚI trên nắp gỗ cũ — manh mối Ông Nội giấu băng 1.",
+          "Bếp củi ba ông đầu rau rực than hồng, kệ tre 3 tầng, rương mây & Ban Táo Quân 5 bát hương.",
+          "Cửa sập Hầm Bếp (1,18 × 1,18 m) bên trái lối vào — mở ở Chương 2 bằng chìa bướm.",
+          "Cửa thông sang Gian Tả (rộng 1,25 m) bên phải, nhìn xuyên sang tủ thuốc 36 ngăn."
+        ]
+      },
+      chaidong: {
+        img: "renders_v2/06_FPS_ChaiDong_BuongTheu.png",
+        kicker: "Chương 2 · Tầng 0,0 m · Chái Đông (3,8 × 7,5 m)",
+        title: "Chái Đông — Buồng Thêu (Oan Khuất Thị Lụa)",
+        pills: ["Rộng 3,8 m × Sâu 7,5 m", "Cửa chớp song tiện hắt trăng", "Chỗ nấp: Gầm giường cưới, sau màn"],
+        desc: "Buồng cưới bỏ dở mềm mại nhưng ngột ngạt. Cửa chớp song tiện trên tường Đông hắt dải ánh trăng bạc lên khung cửi dệt chỉ đỏ; phía góc Đông Nam có thang gỗ dốc dẫn thẳng lên Gác Xép.",
+        items: [
+          "Khung cửi gỗ lim dài 2,1 m với màn lụa đỏ và hàng sợi chỉ dọc rủ xuống giữa phòng.",
+          "Giường cưới chân quỳ 4 cột sơn đỏ, màn gai ố vàng (gầm giường rộng để chui nấp FPS).",
+          "Bàn phấn + gương đồng, hộp trang điểm khảm trai (băng 2) & tranh tố nữ trên tường Bắc.",
+          "Cửa thông sang Gian Hữu bên trái & thang gỗ dốc (21) lên Gác Xép."
+        ]
+      },
+      gacxep: {
+        img: "renders_v2/04b_FPS_GacXep.png",
+        kicker: "Chương 2 · Tầng Mái +3,6 m · Trên Chái Đông (3,8 × 7,5 m)",
+        title: "Gác Xép Khuê Phòng — Đồ Hồi Môn Thị Lụa",
+        pills: ["Cao độ sàn +3,6 m", "Đứng thẳng ở giữa nóc (+5,85 m)", "Điểm g, h, i"],
+        desc: "Tầng áp mái dốc ấm bụi nằm ngay trên Chái Đông. Người chơi leo thang (21) từ Buồng Thêu lên, đi khom gần mái dốc để lấy chìa con bướm (g) và kiểm tra hòm hồi môn (h).",
+        items: [
+          "Hòm gỗ hồi môn sơn đỏ khóa đồng (h) — nơi ánh gương từ dưới buồng soi rọi trúng.",
+          "Quang gánh tre, đôi thúng và nón quai thao mục nằm sát mép mái dốc.",
+          "Chìa con bướm (g) đặt trên thanh xà Bắc — dùng mở cửa sập Hầm Bếp ở Chái Tây.",
+          "Nối trực tiếp sang hệ xà Gác Mái Gỗ Lim xuyên qua 4 gian còn lại."
+        ]
+      },
+      gianta: {
+        img: "renders_v2/07_FPS_GianTa_PhongThuoc.png",
+        kicker: "Chương 3 · Tầng 0,0 m · Gian Tả (4,0 × 7,5 m)",
+        title: "Gian Tả — Phòng Sắc Thuốc (Sự Thật Của Đồ Cẩn)",
+        pills: ["Rộng 4,0 m × Sâu 7,5 m", "Vòng chạy quanh Sập Gụ", "Chỗ nấp: Gầm sập gụ, sau tủ chè"],
+        desc: "Rộng rãi, trí thức, bố trí sập gụ ở trung tâm tạo thành vòng chạy chữ O mượt mà cho màn rượt đuổi với Thầy Bảy năm 1906 mà không bị kẹt góc nhìn thứ nhất.",
+        items: [
+          "Tủ thuốc Bắc 36 ngăn (cao 2,36 m, 6 × 6 ngăn tay nắm đồng) với 2 lá bùa vàng niêm ngăn bẫy.",
+          "Sập gụ ba thành (2,15 × 1,55 m, gầm cao 42 cm) để chui nấp và chặn đường rượt đuổi.",
+          "Bàn sắc thuốc (bếp than, siêu đất, cân tiểu ly), án thư có nghiên mực giấu toa thuốc, tủ chè.",
+          "Góc Tây Bắc là hốc khuất (28) nơi thang dây từ Gác Mái thả thẳng xuống làm đường tắt."
+        ]
+      },
+      gianhuu: {
+        img: "renders_v2/08_FPS_GianHuu_BuongGiam.png",
+        kicker: "Chương 4 · Tầng 0,0 m · Gian Hữu (4,0 × 7,5 m)",
+        title: "Gian Hữu — Buồng Giam (Cú Lật Sinh Đôi)",
+        pills: ["Rộng 4,0 m × Sâu 7,5 m", "Không gian trống lạnh", "Chỗ nấp: Sau bình phong, gầm chõng"],
+        desc: "Ít đồ nhất trong 5 gian để mỗi đạo cụ đều tạo áp lực tâm lý mạnh. Ba tấm bình phong và 5 chân nến tạo vùng giải đố đổ bóng rộng rãi ở giữa phòng.",
+        items: [
+          "Chõng tre lim phủ chiếu rách & xích sắt đóng cột; mảnh gỗ khắc của cụ Tín cạnh chân chõng.",
+          "Ba tấm bình phong giấy dó xoay được & 5 chân nến đồng cao thấp cho câu đố đổ bóng 'Hào – Tín'.",
+          "Cầu thang gỗ thả (36) hạ xuống cạnh chõng sau khi thắp vòng nến 4 — mở đường lên Gác Mái.",
+          "Hai cửa vách đối xứng mở sang Gian Giữa (trái) và Chái Đông (phải)."
+        ]
+      },
+      gacmai: {
+        img: "renders_v2/04_FPS_Attic_GacMai.png",
+        kicker: "Chương 4 & Backtracking · Tầng Mái +3,6 m (16,2 × 7,5 m)",
+        title: "Gác Mái Gỗ Lim — Tuyến Đi Trên Xà & Dấu Vết 1996",
+        pills: ["2 xà dọc rộng 34 cm", "Khoảng trần 2,1 m dưới nóc", "Điểm a, b, c, d, e, f"],
+        desc: "Không có sàn liền: người chơi giữ thăng bằng đi trên hệ xà gỗ lim treo lơ lửng phía trên 4 gian nhà, tránh Quỷ Trùng bên dưới và khám phá nơi cha Minh (Đặng Quốc Hưng) gãy chân ghi 5 cuộn băng năm 1996.",
+        items: [
+          "Hai thanh xà dọc rộng 34 cm nối bằng 5 xà ngang & các tấm ván mục tạo khe nhìn xuống (c).",
+          "Thân Cột Trấn sẫm màu xuyên thẳng qua chính giữa tầng mái phá vỡ cấu trúc vì kèo.",
+          "Vết máu khô, mảnh áo rách và máy Walkman năm 1996 của Đặng Quốc Hưng trên xà Bắc.",
+          "Chìa Trung Đường (f), cuộn thang dây (d), chuông gió đồng (b) & Trang sổ 2 ở nhánh xà (e)."
+        ]
+      },
+      giangiua: {
+        img: "renders_v2/09_FPS_GianGiua_CotTran.png",
+        kicker: "Chương 5 · Tầng 0,0 m · Gian Giữa (4,4 × 7,5 m)",
+        title: "Gian Giữa — Gian Thờ & Cột Trấn Đứng Lệch",
+        pills: ["Gian rộng nhất: 4,4 × 7,5 m", "Sàn ván gỗ", "Điểm kết 4 Ending"],
+        desc: "Không gian trang nghiêm và rộng lớn nhất ngôi nhà. Thế đối xứng hoàn hảo của bàn thờ tổ 2 lớp và đôi hạc đồng bị phá vỡ một cách rợn người bởi Cột Trấn (Ø 48 cm) đứng lệch ngay trung tâm.",
+        items: [
+          "Cột Trấn (Ø 48 cm) bằng gỗ lim sẫm, nứt rỉ nhựa đỏ phát sáng và quấn chỉ đỏ — xuyên thẳng xuống Huyết Huyệt.",
+          "Bàn thờ tổ 2 lớp sơn son thếp vàng, hương án, bát hương đồng, bài vị 'Tín' & 3 bài vị vô danh (1936, 1966, 1996).",
+          "Đôi hạc đồng cưỡi rùa, chiêng đồng treo giá gỗ (rung khi Quỷ Trùng lại gần) & trường kỷ.",
+          "Cửa sập Huyết Huyệt (1,4 × 1,4 m, 4 chốt đồng) nằm ngay dưới khe ngói vỡ lọt ánh trăng."
+        ]
+      },
+      basements: {
+        img: "renders_v2/10_Basements_Cutaway.png",
+        kicker: "Tầng Ngầm -2,8 m · Hai Hầm Hoàn Toàn Tách Biệt",
+        title: "Hầm Bếp (Chái Tây) & Huyết Huyệt Trùng Tang (Gian Giữa)",
+        pills: ["Cao độ sàn -2,8 m", "Trần cao 2,1–2,3 m (FPS thoải mái)", "Hai hầm không thông nhau"],
+        desc: "Hai không gian ngầm tách biệt hoàn toàn bằng lớp đất kín: Hầm Bếp ẩm lạnh gợi ý rễ cây lan từ phía Đông, còn Huyết Huyệt là trái tim đẫm máu dưới chân Cột Trấn.",
+        items: [
+          "Hầm Bếp (3,8 × 5,0 m): thang gỗ 7 bậc, vòm gạch, giá vại dưa che Trang sổ 1, bát chỉ đỏ chu sa, cối đá & rễ xuyên tường Đông.",
+          "Huyết Huyệt (4,4 × 5,8 m): vách kè gỗ lim, chân Cột Trấn tỏa 12 mạch rễ đỏ, quan tài lim phủ áo huyết dụ & bài vị trống thứ 4.",
+          "5 ô đất đóng 5 chốt đinh sắt quanh quan tài — hiện hình hóa cơ chế 5 vòng nến mở khóa.",
+          "Trang sổ 3 giấu trong hốc vách Đông của Huyết Huyệt."
+        ]
+      }
+    };
+
+    let currentFps = FPS_DATA.chaitay;
+
+    function showFps(key, btn) {
+      document.querySelectorAll('#fps-tabs .tab-btn').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      const d = FPS_DATA[key];
+      currentFps = d;
+      document.getElementById('fps-img').src = d.img;
+      document.getElementById('fps-cap').textContent = d.title + " · Nhấp để phóng to";
+      document.getElementById('fps-info').innerHTML = `
+        <div class="kicker">${d.kicker}</div>
+        <h3>${d.title}</h3>
+        <div class="fps-meta">${d.pills.map(p => `<span class="pill">${p}</span>`).join('')}</div>
+        <p>${d.desc}</p>
+        <h4>Chi tiết kiến trúc &amp; tương tác chính</h4>
+        <ul>${d.items.map(i => `<li>${i}</li>`).join('')}</ul>
+      `;
+    }
+
+    function openLightbox(src, cap) {
+      document.getElementById('lb-img').src = src;
+      document.getElementById('lb-cap').textContent = cap;
+      document.getElementById('lightbox').classList.add('open');
+    }
+    function closeLightbox(e, force) {
+      if (force || e.target.id === 'lightbox') {
+        document.getElementById('lightbox').classList.remove('open');
+      }
+    }
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') document.getElementById('lightbox').classList.remove('open');
+    });
+
+    // Init default FPS tab
+    showFps('chaitay', document.querySelector('#fps-tabs .tab-btn'));
+  </script>
+</body>
+</html>
