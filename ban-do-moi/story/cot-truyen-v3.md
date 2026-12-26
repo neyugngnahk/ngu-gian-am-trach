@@ -15,7 +15,7 @@ Ba dòng thời gian (1906, 1996, 2026). Nhân vật và quan hệ. Ba cú lật
 - Toa Ngũ Vị nằm ở Buồng Sách Thuốc (b_ta). Thêm việc xem sách ở Gác Thuốc rồi hái Sinh địa.
 - Năm chân nến của câu đố bóng nằm ở Buồng Phạt (g_punish), phải bê về Gian Hữu.
 - Mực chu sa ở Từ Đường (g_shrine): lấy bài vị trống dưới Huyệt xong phải đi đường hầm bắc lên lấy mực rồi quay về hương án.
-- Thắp vòng 5 xong thì mọi cửa gian đóng sập; đường dập nến 5 → 1 đi vòng khắp khu nhà.
+- Thắp vòng 5 xong thì mọi cửa gian đóng sập; đường dập nến 5 → 1 đi qua hầm, đường rễ và xà mái.
 - Thêm cảnh, thoại và độc thoại mới; không thêm nhân vật.
 
 ## 3. Luật đường đi
@@ -264,7 +264,7 @@ Ký ức Đồ Cẩn (nửa sau, chạy trốn): m_ta → b_ta → g_back_w → 
 - Cảnh mới: đầu Thầy Bảy rủ ngược ở mép sập. Cụ Cẩn kịp giấu toa rồi mới bị khâu miệng. Sau vòng 3, cột nứt to, dịch đỏ làm bước chân kêu.
 - Biết được: băng 3: nến không giải oan, nến đang mở khóa. Cha gãy chân trên mái.
 - Thoại: BĂNG 3: “Nến này không giải cho ai cả. Nến này đang mở khóa.” — Không có ai đáp; chỉ có tiếng chìa khóa xa dần ngoài cửa. — MINH (nhìn ba vòng nến): “Mình đang mở cái gì ra?”
-- Đường mở ra: Cổng Hậu, khu gia nhân, Từ Đường.
+- Đường mở ra: Cổng Hậu, khu gia nhân, lối từ Sân Sau sang Vườn Mộ. Từ Đường vẫn khóa cả ba cửa đến khi mở Huyệt.
 
 # Chương 4 — Buồng phạt, buồng giam và gác mái
 
@@ -384,16 +384,16 @@ Xuống Huyệt và lấy mực: m_giua → u_tomb → u_north → u_crypt → g
 
 ## Nghịch Trận: dập 5 → 4 → 3 → 2 → 1
 
-Bị bắt thì tải lại, các vòng đã dập được giữ. Cửa đã sập nên không còn đường đi ngang năm gian.
+Bị bắt thì tải lại, các vòng đã dập được giữ. Cửa hiên và cửa vách đã sập, nên phải đi bằng hầm, đường rễ và xà mái.
 
-Đường đi: m_giua → b_giua → g_back_m → g_back_e → b_huu → m_huu → a_r_huu → a_r_giua → a_r_ta → m_ta → b_ta → g_back_w → g_rear → g_dye → a_dye → a_bridge → a_dowry → a_loft → m_dong → b_dong → g_back_e → g_rear → g_grave → g_shrine → g_dry → g_alleyW → g_kyard → m_w → u_kcellar → u_rootw → u_tomb → m_giua
+Đường đi: m_giua → u_tomb → u_roote → m_huu → a_r_huu → a_r_giua → a_r_ta → m_ta → a_r_ta → a_r_giua → a_r_huu → a_loft → m_dong → a_loft → a_r_huu → m_huu → u_roote → u_tomb → u_rootw → u_kcellar → m_w → u_kcellar → u_rootw → u_tomb → m_giua
 
 - Vòng 5, Gian Thờ (m_giua): dập tại chỗ. Khải giữ chân Quỷ Trùng đúng một nhịp: không phải để được tha.
-- Vòng 4, Gian Hữu (m_huu): vào qua Hậu Tẩm, Cổng Hậu, Buồng Xích. Bóng bình phong tự xoay theo người chơi; dập khi bóng “Tín” hiện.
-- Vòng 3, Gian Tả (m_ta): đi trên mái rồi xuống thang dây. 36 ngăn tủ cùng bật; khuôn mặt cụ Cẩn chỉ tay về cửa Buồng Sách.
-- Vòng 2, Chái Đông (m_dong): qua Sân Sau, gác phơi, cầu gác. Lụa đứng chắn mâm nến nhưng lần này quay lưng lại, che Minh khỏi Quỷ Trùng.
-- Vòng 1, Chái Tây (m_w): vòng bắc qua mộ tổ, Từ Đường, Nhà Phơi, Ngõ Tây. Bàn tay Mận đẩy nắp cửa hầm mở sẵn.
-- Về Cột Trấn: xuống Hầm Bếp, theo Hầm Rễ Tây đến Huyệt, leo rễ lên Gian Thờ. Rải gói thuốc Ngũ Hành quanh cột.
+- Vòng 4, Gian Hữu (m_huu): chui cửa sập xuống Huyệt, qua Hầm Rễ Đông, đội ván sàn lên. Bóng bình phong tự xoay theo người chơi; dập khi bóng “Tín” hiện.
+- Vòng 3, Gian Tả (m_ta): leo lên mái, đi xà, tụt thang dây xuống. 36 ngăn tủ cùng bật; khuôn mặt cụ Cẩn ngước chỉ lên thang dây, giục đi tiếp.
+- Vòng 2, Chái Đông (m_dong): leo lại thang dây, đi mái sang Gác Xép rồi xuống. Lụa đứng chắn mâm nến nhưng lần này quay lưng lại, che Minh khỏi Quỷ Trùng.
+- Vòng 1, Chái Tây (m_w): ngược mái về Gian Hữu, xuống hầm rễ, băng ngang Huyệt, lên Gian Bếp. Bàn tay Mận đẩy nắp cửa hầm mở sẵn.
+- Về Cột Trấn: xuống lại Hầm Bếp, theo Hầm Rễ Tây đến Huyệt, leo rễ lên Gian Thờ. Rải gói thuốc Ngũ Hành quanh cột.
 
 ## Rạng đông (m_giua → g_hien_m → g_hien → g_yard → g_gate)
 
@@ -414,5 +414,5 @@ Nơi nhặt vật quyết định: trâm và băng 1 (b_w); gương và mật th
 - Cảnh Khải giữ chân Quỷ Trùng ở vòng 5: giữ hay bỏ.
 - Cảnh Lụa và Mận giúp Minh khi dập nến: giữ hay để hai người chỉ đứng nhìn.
 - Ngăn cốt đề sẵn tên Minh: do Khải viết (đề xuất) hay để ngỏ.
-- Một lượt chơi sẽ dài hơn bản 2 đáng kể; cần chơi thử để đo lại thời lượng và nhịp hù dọa. Đường dập nến đi qua hơn ba mươi phòng, có thể vượt mức 12–15 phút cũ.
+- Một lượt chơi sẽ dài hơn bản 2 đáng kể; cần chơi thử để đo lại thời lượng và nhịp hù dọa. Đường dập nến lên xuống ba tầng nhiều lần và có đoạn đi lại cùng một lối; cần đo xem có giữ được mức 12–15 phút cũ không.
 - Các câu hỏi cũ vẫn còn: cái chết của ông Thọ; Thảo có lên hình không; Hào siêu thoát hay bị giam.
