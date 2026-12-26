@@ -475,6 +475,15 @@ Không còn gì để tin mù quáng, chỉ còn lựa chọn. **Mục tiêu:** 
 
 **Đường đi (nói thường):** Từ mái xuống Gian Thờ, qua huyệt và Từ Đường, ghé mộ bố, đặt bài vị; dập năm vòng nến qua huyệt, mái, ngõ sau và hầm, rồi đi thẳng ra cổng. (Đường đi từng phòng: Phụ lục cuối tài liệu.)
 
+### Luật Quỷ Trùng: từ khi rời gác mái đến trước vòng nến 5
+
+Trong đoạn này Quỷ Trùng **chỉ báo hiệu, không rượt và không bắt được người chơi**.
+
+- **Được dùng:** tiếng xích kéo từ xa; tiếng móng gõ ba nhanh một chậm sau vách hoặc dưới sàn; rễ gỗ kêu vặn; một vạt áo huyết dụ lướt qua khe rồi mất.
+- **Không được:** hiện nguyên hình chắn đường, đuổi, làm mất vật phẩm, làm tải lại.
+- **Im hẳn:** khi đang nghe băng, đang giải đố, ở mộ thứ ba và trên đường từ mộ về hương án.
+- **Nhịp:** cách nhau ít nhất 2 phút, càng gần hương án càng thưa; đoạn lặng cuối làm cú lao sau vòng 5 nặng hơn.
+
 ### Từ mái xuống: Gian Tả (m_ta), Hiên Tây (g_hien)
 
 - **Chuyện:** tụt thang dây qua Gian Tả, ra Hiên Tây. Cửa Trung Đường niêm giấy đỏ đang chờ đúng chiếc chìa trong tay. Ngoài sân, bàn cúng đã thêm một bát hương và một bài vị chưa viết.
