@@ -1,0 +1,1794 @@
+{
+ "note": "BẢN NHÁP cho đội kịch bản - id giữ ổn định; bản chuẩn là map.json",
+ "rooms": [
+  {
+   "id": "g_yard",
+   "name": "Sân Giếng và Cổng",
+   "level": 0,
+   "kind": "yard",
+   "size": "22x24 m",
+   "purpose": "Điểm vào, giếng, bàn cúng; đích True Ending",
+   "story": "Thư chú Khải, ảnh cha 1996; bóng trong giếng chậm một nhịp, đến rạng đông mới cùng nhịp",
+   "required": [
+    "Mở thư chú Khải trên bàn cúng",
+    "Bước qua cổng lúc rạng đông (True Ending)"
+   ],
+   "landmark": "Giếng đá ong và cổng ngói xích sắt",
+   "sound": "xích cổng va nhau",
+   "links": [
+    "g_hien",
+    "g_pomelo",
+    "g_pond",
+    "g_tank"
+   ]
+  },
+  {
+   "id": "g_tank",
+   "name": "Sân Bể Mưa và Vườn Cau",
+   "level": 0,
+   "kind": "yard",
+   "size": "14x10 m",
+   "purpose": "Lấy đèn bão; giàn mướp đổ chặn lối về",
+   "story": "Đèn khắc \"Q.H.\"; bóng áo sơ mi kẻ trong mặt nước",
+   "required": [
+    "Nhặt đèn bão và diêm cạnh bể; giàn mướp đổ chặn lối về"
+   ],
+   "landmark": "Bể vôi và hàng cau so le",
+   "sound": "nước nhỏ giọt trong bể",
+   "links": [
+    "g_mill",
+    "g_pond",
+    "g_yard"
+   ]
+  },
+  {
+   "id": "g_pond",
+   "name": "Bờ Ao Sen",
+   "level": 0,
+   "kind": "yard",
+   "size": "14x10 m",
+   "purpose": "Đường vòng về sân giếng; kìm rơi ở bậc rửa thuốc",
+   "story": "Mảnh siêu thuốc vỡ; cửa chớp Gian Hữu tự khép",
+   "required": [
+    "Mò kìm rỉ ở bậc rửa thuốc dưới cầu ao"
+   ],
+   "landmark": "Cầu ao đá mất hai ván",
+   "sound": "ếch im bặt khi có người lạ",
+   "links": [
+    "g_tank",
+    "g_yard"
+   ]
+  },
+  {
+   "id": "g_pomelo",
+   "name": "Vườn Bưởi, Chuồng Trâu và Lũy Tre",
+   "level": 0,
+   "kind": "yard",
+   "size": "10x17 m",
+   "purpose": "Thùng đóng đinh dưới gốc bưởi; chuồng trâu cạnh lũy tre",
+   "story": "Thanh tre khắc câu \"lấy người anh\"; chiếc mõ treo không người gõ",
+   "required": [
+    "Dùng kìm cạy thùng đinh lấy thanh tre; mõ gõ trong lũy tre"
+   ],
+   "landmark": "Cây bưởi già và chuồng mái rạ sập",
+   "sound": "mõ gõ trong tre",
+   "links": [
+    "g_alleyE",
+    "g_punish",
+    "g_yard"
+   ]
+  },
+  {
+   "id": "g_hien",
+   "name": "Hiên Tây",
+   "level": 0,
+   "kind": "corridor",
+   "size": "21x2 m",
+   "purpose": "Hiên trước ba gian tây, cửa Trung Đường niêm",
+   "story": "Khe cửa thấy bài vị \"Đặng Công Tín\"",
+   "required": [
+    "Xoay ổ khóa Thiên Can ở cửa Chái Tây"
+   ],
+   "landmark": "Cửa bức bàn niêm giấy đỏ",
+   "sound": "ván hiên kêu",
+   "links": [
+    "g_yard",
+    "m_giua",
+    "m_ta",
+    "m_w"
+   ]
+  },
+  {
+   "id": "g_hien_e",
+   "name": "Hiên Đông",
+   "level": 0,
+   "kind": "corridor",
+   "size": "13x2 m",
+   "purpose": "Hiên trước Gian Hữu và Chái Đông, ngói sập cắt đôi",
+   "story": "Chú Khải đứng ngoài nói qua cửa",
+   "required": [
+    "Sự kiện chú Khải cài chốt (Ch.2); hiên bị cắt rời buộc đi vòng"
+   ],
+   "landmark": "Đống ngói sập",
+   "sound": "chùm chìa khóa lanh canh",
+   "links": [
+    "g_alleyE",
+    "m_dong",
+    "m_huu"
+   ]
+  },
+  {
+   "id": "m_w",
+   "name": "Gian Chái Tây - Bếp",
+   "level": 0,
+   "kind": "room",
+   "size": "6x9 m",
+   "purpose": "Ba vại cà, rương mây, ban Táo, vòng nến 1",
+   "story": "Búa còn dính vụn đinh mới; vòng nến 1",
+   "required": [
+    "Đếm nút lạt ba vại cà và vạch cào",
+    "Mở rương mây 3-5-2 lấy xà beng gãy",
+    "Rải gạo lên ban Táo theo thứ tự ngũ hành",
+    "Thắp vòng nến 1",
+    "Qua buồng cưới, ngõ hậu, Buồng Thóc vào bếp dập vòng 1"
+   ],
+   "landmark": "Bếp ba ông đầu rau",
+   "sound": "than nổ lép bép",
+   "links": [
+    "b_w",
+    "g_hien",
+    "g_kyard",
+    "m_ta",
+    "u_kcellar"
+   ]
+  },
+  {
+   "id": "m_ta",
+   "name": "Gian Tả - Sắc Thuốc",
+   "level": 0,
+   "kind": "room",
+   "size": "7x9 m",
+   "purpose": "Tủ 36 ngăn, cân, cối, vòng nến 3",
+   "story": "Ký ức Đồ Cẩn, băng 3, thư ông nội xé dở",
+   "required": [
+    "Mở tủ chè, đọc thư ông nội xé dở",
+    "Dâng hương trước cân, nhập hồn Đồ Cẩn (1906)",
+    "Mở năm ngăn thuốc đúng",
+    "Cân Ngũ Vị",
+    "Giã thuốc; tiếng chày kéo Minh về ký ức Đồ Cẩn",
+    "Tỉnh lại, xin keo phá bùa, thắp vòng nến 3; nghe băng 3",
+    "Đi xà, tụt thang dây, dập vòng 3"
+   ],
+   "landmark": "Tủ thuốc 36 ngăn",
+   "sound": "chày giã ba nhanh một chậm",
+   "links": [
+    "a_mai_tay",
+    "b_ta",
+    "g_hien",
+    "m_w"
+   ]
+  },
+  {
+   "id": "m_giua",
+   "name": "Gian Giữa - Gian Thờ",
+   "level": 0,
+   "kind": "room",
+   "size": "8x9 m",
+   "purpose": "Hương án, Cột Trấn, vòng nến 5",
+   "story": "Băng 5; cú lật 3 với chú Khải; hương án chọn kết thúc",
+   "required": [
+    "Mở cửa Trung Đường; đếm bài vị, đọc gia phả",
+    "Nghe băng 5 trong hộc kín",
+    "Đối mặt chú Khải (cú lật 3)",
+    "Mở bốn chốt cửa sập Huyết Huyệt",
+    "Về hương án: viết tên, đặt bài vị (chọn 1 trong 4 kết thúc)",
+    "Thắp vòng nến 5: mọi cửa gian đóng sập",
+    "Dập vòng 5",
+    "Rải thuốc quanh Cột Trấn"
+   ],
+   "landmark": "Cột Trấn đứng lệch",
+   "sound": "cột gõ ba tiếng",
+   "links": [
+    "b_giua",
+    "g_hien",
+    "u_tomb"
+   ]
+  },
+  {
+   "id": "m_huu",
+   "name": "Gian Hữu - Buồng Giam",
+   "level": 0,
+   "kind": "room",
+   "size": "7x15 m",
+   "purpose": "Vào từ cửa sau; buồng xích trong, ba bình phong, vòng nến 4",
+   "story": "Băng 4, ký ức người bị xích, cú lật 1",
+   "required": [
+    "Vào Gian Hữu từ cửa sau, lấy băng 4; cửa sau sập lại",
+    "Thắp hương bên xích, nghiêng mảnh gương thấy bớt",
+    "Đặt 5 nến, xoay 3 bình phong thành Hào và Tín",
+    "Thắp vòng nến 4; thang hạ",
+    "Qua Huyệt đội ván lên Gian Hữu, dập vòng 4"
+   ],
+   "landmark": "Ba bình phong và cùm gỗ",
+   "sound": "dây xích kéo lê",
+   "links": [
+    "a_mai_giua",
+    "g_back_e",
+    "g_hien_e",
+    "u_tomb"
+   ]
+  },
+  {
+   "id": "m_dong",
+   "name": "Gian Chái Đông - Buồng Thêu",
+   "level": 0,
+   "kind": "room",
+   "size": "6x9 m",
+   "purpose": "Khung cửi, gương, tranh tố nữ, vòng nến 2",
+   "story": "Oán hồn Lụa; dệt chữ Oan",
+   "required": [
+    "Xuống Chái Đông nhặt gương đồng; gặp oán hồn Lụa",
+    "Vén tranh tố nữ xem bài vị Lụa",
+    "Luồn chỉ theo mẫu trong gương, dệt chữ Oan",
+    "Chú Khải nói qua cửa Hiên Đông (cài chốt ngoài)",
+    "Thắp vòng nến 2",
+    "Đi mái sang gác xép, dập vòng 2; Lụa che cho Minh"
+   ],
+   "landmark": "Khung cửi chỉ đỏ",
+   "sound": "thoi dệt tự chạy",
+   "links": [
+    "a_loft",
+    "b_dong",
+    "g_hien_e"
+   ]
+  },
+  {
+   "id": "b_w",
+   "name": "Buồng Thóc Nếp",
+   "level": 0,
+   "kind": "room",
+   "size": "6x6 m",
+   "purpose": "Chum gạo đóng đinh của Mận",
+   "story": "Trâm, băng 1, nhập hồn Mận",
+   "required": [
+    "Cạy 5 đinh mới trên chum, lấy trâm và băng 1",
+    "Thắp hương trước trâm, nhập hồn Mận (1906)",
+    "Chạy về chum; năm tiếng búa; tỉnh lại"
+   ],
+   "landmark": "Chum gạo năm đinh",
+   "sound": "móng tay cào sành",
+   "links": [
+    "g_back_w",
+    "m_w"
+   ]
+  },
+  {
+   "id": "b_ta",
+   "name": "Buồng Sách Thuốc",
+   "level": 0,
+   "kind": "room",
+   "size": "7x6 m",
+   "purpose": "Án thư, bắt mạch, toa thuốc",
+   "story": "Lụa bị đầu độc; toa Ngũ Vị",
+   "required": [
+    "Bắt mạch cho Lụa, nhận ra bị đầu độc",
+    "Giấu toa dưới nghiên",
+    "Nâng nghiên lấy toa Ngũ Vị"
+   ],
+   "landmark": "Giá sách thuốc",
+   "sound": "nghiên mực cọ lạch cạch",
+   "links": [
+    "g_back_w",
+    "m_ta"
+   ]
+  },
+  {
+   "id": "b_giua",
+   "name": "Hậu Tẩm",
+   "level": 0,
+   "kind": "room",
+   "size": "8x6 m",
+   "purpose": "Gia phả nháp; lối vòng sau Gian Thờ",
+   "story": "Tên Tín và Hào bị cạo viết lại nhiều lần (gieo cú lật 1)",
+   "required": [
+    "Đọc gia phả nháp bị cạo đi viết lại"
+   ],
+   "landmark": "Ngai thờ trống",
+   "sound": "giấy tự lật",
+   "links": [
+    "g_back_e",
+    "m_giua"
+   ]
+  },
+  {
+   "id": "b_dong",
+   "name": "Buồng Cưới Trong",
+   "level": 0,
+   "kind": "room",
+   "size": "6x6 m",
+   "purpose": "Hộp trang điểm, chìa hầm, băng 2",
+   "story": "Gương cho thấy người bị treo sau khi đã chết",
+   "required": [
+    "Xoay ổ 09-09 mở hộp trang điểm"
+   ],
+   "landmark": "Màn cưới đỏ",
+   "sound": "lược chải trên tóc dài",
+   "links": [
+    "g_alleyE",
+    "g_back_e",
+    "m_dong"
+   ]
+  },
+  {
+   "id": "g_back_w",
+   "name": "Ngõ Hậu Tây",
+   "level": 0,
+   "kind": "corridor",
+   "size": "17x2 m",
+   "purpose": "Ngõ sau các buồng, nửa tây",
+   "story": "Tiếng guốc đi sau lưng rồi dừng",
+   "required": [
+    "Trục rẽ giữa Buồng Thóc, Buồng Sách, Vườn Thuốc; then giữa là đường tắt"
+   ],
+   "landmark": "Máng xối gãy",
+   "sound": "guốc đi sau lưng rồi dừng",
+   "links": [
+    "b_ta",
+    "b_w",
+    "g_alleyW",
+    "g_back_e",
+    "g_herb",
+    "g_rear"
+   ]
+  },
+  {
+   "id": "g_back_e",
+   "name": "Ngõ Hậu Đông",
+   "level": 0,
+   "kind": "corridor",
+   "size": "17x2 m",
+   "purpose": "Ngõ sau nửa đông",
+   "story": "Vết dép da của chú Khải",
+   "required": [
+    "Then giữa gỡ từ phía đông (đường tắt Ch.2); cửa sau Gian Hữu"
+   ],
+   "landmark": "Cổng gạch cuốn",
+   "sound": "then gỗ sập",
+   "links": [
+    "b_dong",
+    "b_giua",
+    "g_back_w",
+    "g_rear",
+    "m_huu"
+   ]
+  },
+  {
+   "id": "g_rear",
+   "name": "Sân Sau",
+   "level": 0,
+   "kind": "yard",
+   "size": "12x10 m",
+   "purpose": "Ngã tư phía bắc; dây chuông buộc cửa Nhà Nhuộm",
+   "story": "Lần đầu nhìn thấy cả khu sau; chuông rung khi không gió",
+   "required": [
+    "Lần theo tiếng chuông, tháo dây chuông buộc cửa Nhà Nhuộm"
+   ],
+   "landmark": "Cây đa cụt",
+   "sound": "chuông nhỏ trên cây đa",
+   "links": [
+    "g_back_e",
+    "g_back_w",
+    "g_dye",
+    "g_grave",
+    "g_herb"
+   ]
+  },
+  {
+   "id": "g_herb",
+   "name": "Vườn Thuốc và Sân Phơi",
+   "level": 0,
+   "kind": "yard",
+   "size": "12x18 m",
+   "purpose": "Hái Sinh địa; giàn nong; thang lên gác thuốc",
+   "story": "Cuộc đuổi Thầy Bảy trong ký ức 1906",
+   "required": [
+    "Hái luống Sinh địa đã đánh dấu từ trên gác",
+    "Trốn Thầy Bảy ra Vườn Thuốc, giấu gói bùa dưới giàn nong; tỉnh lại ở Gian Tả"
+   ],
+   "landmark": "Giàn nong tre cao",
+   "sound": "lá khô xào xạc",
+   "links": [
+    "a_herb",
+    "g_alleyW",
+    "g_back_w",
+    "g_rear"
+   ]
+  },
+  {
+   "id": "g_shrine",
+   "name": "Từ Đường",
+   "level": 0,
+   "kind": "room",
+   "size": "10x10 m",
+   "purpose": "Mực chu sa để viết tên",
+   "story": "Sổ họ ghi mực đỏ; chỉ mở khi Huyệt mở",
+   "required": [
+    "Lấy mực chu sa ở Từ Đường"
+   ],
+   "landmark": "Hạc đá và lư hương",
+   "sound": "chuông đồng một tiếng",
+   "links": [
+    "g_grave",
+    "u_crypt"
+   ]
+  },
+  {
+   "id": "g_grave",
+   "name": "Vườn Mộ Tổ",
+   "level": 0,
+   "kind": "yard",
+   "size": "12x10 m",
+   "purpose": "Ba mộ không tên có nhang mới",
+   "story": "Mộ 1936, 1966, 1996; mộ cha",
+   "required": [
+    "Thắp nhang ba mộ không tên, nhặt mảnh bùa rách chỉ đường vào Gian Tả",
+    "Cạo rêu mộ thứ ba bằng trâm của Mận: đọc năm và chữ khắc của bố"
+   ],
+   "landmark": "Ba bia trơn",
+   "sound": "nhang cháy xèo",
+   "links": [
+    "g_alleyE",
+    "g_rear",
+    "g_shrine"
+   ]
+  },
+  {
+   "id": "g_dye",
+   "name": "Nhà Nhuộm",
+   "level": 0,
+   "kind": "room",
+   "size": "10x8 m",
+   "purpose": "Chum nhuộm; thang lên gác phơi",
+   "story": "Ngày nhuộm áo trước hơn một tháng: có tính toán",
+   "required": [
+    "Đọc ngày trên chum nhuộm, kê chum leo lên gác"
+   ],
+   "landmark": "Vải chàm treo",
+   "sound": "nước nhuộm sủi",
+   "links": [
+    "a_dye",
+    "g_alleyE",
+    "g_rear"
+   ]
+  },
+  {
+   "id": "g_alleyE",
+   "name": "Ngõ Đông",
+   "level": 0,
+   "kind": "corridor",
+   "size": "2x35 m",
+   "purpose": "Trục bắc nam phía đông, ba khúc bị rào so le",
+   "story": "Người đứng cuối ngõ rồi biến mất",
+   "required": [
+    "Mở sau vòng 2 (lên mộ tổ), sau vòng 3 (xuống khu gia nhân)"
+   ],
+   "landmark": "Dải vải tang trắng vắt tường",
+   "sound": "mõ vọng từ lũy tre",
+   "links": [
+    "b_dong",
+    "g_dye",
+    "g_grave",
+    "g_hien_e",
+    "g_pomelo",
+    "g_punish",
+    "g_servant"
+   ]
+  },
+  {
+   "id": "g_servant",
+   "name": "Nhà Ngang Gia Nhân",
+   "level": 0,
+   "kind": "room",
+   "size": "7x14 m",
+   "purpose": "Phản ngủ để nấp; chú Khải để lại chìa Buồng Phạt",
+   "story": "Nấp dưới phản nghe chú Khải gọi điện; vạch đếm ngày khắc dưới phản",
+   "required": [
+    "Nấp dưới phản khi chú Khải vào; nhặt chìa Buồng Phạt ông để lại"
+   ],
+   "landmark": "Phản gỗ xếp tầng",
+   "sound": "phản kẽo kẹt",
+   "links": [
+    "g_alleyE",
+    "g_punish"
+   ]
+  },
+  {
+   "id": "g_punish",
+   "name": "Buồng Phạt",
+   "level": 0,
+   "kind": "room",
+   "size": "7x17 m",
+   "purpose": "Năm chân nến đồng cho câu đố bóng",
+   "story": "Gông nhỏ và bát vỡ: nơi giữ người biết chuyện",
+   "required": [
+    "Gỡ 5 chân nến đồng khỏi cột trói; gỡ then ra ngõ"
+   ],
+   "landmark": "Hàng cột trói",
+   "sound": "móng tay gõ sau vách",
+   "links": [
+    "g_alleyE",
+    "g_pomelo",
+    "g_servant"
+   ]
+  },
+  {
+   "id": "g_alleyW",
+   "name": "Ngõ Tây",
+   "level": 0,
+   "kind": "corridor",
+   "size": "2x24 m",
+   "purpose": "Trục bắc nam phía tây, gạch so le",
+   "story": "Vệt gạo rơi dẫn đường về bếp",
+   "required": [
+    "Lối từ Sân Vại về Vườn Thuốc; nơi gặp Lụa quay lưng"
+   ],
+   "landmark": "Giếng trời rêu",
+   "sound": "nhịp chày từ xa",
+   "links": [
+    "g_back_w",
+    "g_feast",
+    "g_herb",
+    "g_kyard"
+   ]
+  },
+  {
+   "id": "g_kyard",
+   "name": "Sân Bếp và Kho Thóc",
+   "level": 0,
+   "kind": "yard",
+   "size": "14x11 m",
+   "purpose": "Kho thóc, thang lên gác kho; nơi Lão Quản Gia tuần",
+   "story": "Đôi guốc con gái xếp trong bồ thóc",
+   "required": [
+    "Mận lách Lão Quản Gia qua sân bếp"
+   ],
+   "landmark": "Bồ thóc cao và giàn củi",
+   "sound": "gậy gõ nền gạch",
+   "links": [
+    "a_granary",
+    "g_alleyW",
+    "g_feast",
+    "m_w"
+   ]
+  },
+  {
+   "id": "g_feast",
+   "name": "Bếp Cỗ và Sân Vại Tương",
+   "level": 0,
+   "kind": "yard",
+   "size": "12x8 m",
+   "purpose": "Khe vách của Mận; nắp hầm dưới vại",
+   "story": "Tay áo huyết dụ qua khe vách; sơ đồ ngũ hành",
+   "required": [
+    "Nhìn qua khe vách thấy tay áo Mợ Hai; xem sơ đồ ngũ hành",
+    "Đẩy nắp hầm, ngoi lên Sân Vại Tương"
+   ],
+   "landmark": "Nồi đồng ba chân giữa dãy vại",
+   "sound": "nắp vại rung",
+   "links": [
+    "g_alleyW",
+    "g_kyard",
+    "u_rice"
+   ]
+  },
+  {
+   "id": "g_mill",
+   "name": "Nhà Xay và Chuồng Lợn",
+   "level": 0,
+   "kind": "room",
+   "size": "6x14 m",
+   "purpose": "Điểm rơi một chiều; hãm cối để nhấc then ra sân bể mưa",
+   "story": "Bát cơm cúng mốc cho người làm không tên; mảnh áo nâu",
+   "required": [
+    "Nhảy lỗ thóc, chèn hãm cối đang tự quay rồi nhấc then tre"
+   ],
+   "landmark": "Cối giã chày tay",
+   "sound": "cối tự quay",
+   "links": [
+    "a_granary",
+    "g_tank"
+   ]
+  },
+  {
+   "id": "a_granary",
+   "name": "Gác Kho Thóc",
+   "level": 1,
+   "kind": "loft",
+   "size": "6x13 m",
+   "purpose": "Cuộn thừng trên xà; thang đổ, chỉ còn lỗ trút thóc",
+   "story": "Tên Mận khắc trên xà cạnh số ngày công",
+   "required": [
+    "Leo gác kho gỡ cuộn thừng; thang đổ"
+   ],
+   "landmark": "Ròng rọc gỗ",
+   "sound": "ròng rọc kẽo kẹt",
+   "links": [
+    "g_kyard",
+    "g_mill"
+   ]
+  },
+  {
+   "id": "a_loft",
+   "name": "Gác Xép Hồi Môn",
+   "level": 1,
+   "kind": "loft",
+   "size": "6x9 m",
+   "purpose": "Hòm hồi môn, chìa con bướm",
+   "story": "Của hồi môn chưa bóc của Lụa",
+   "required": [
+    "Hắt gương soi hòm hồi môn, gỡ chìa con bướm"
+   ],
+   "landmark": "Hòm sơn son",
+   "sound": "bản lề hòm tự mở",
+   "links": [
+    "a_dye",
+    "a_mai_giua",
+    "m_dong"
+   ]
+  },
+  {
+   "id": "a_dye",
+   "name": "Gác Phơi Vải",
+   "level": 1,
+   "kind": "loft",
+   "size": "10x16 m",
+   "purpose": "Mê cung vải phơi từ Nhà Nhuộm sang gác xép",
+   "story": "Đôi chân trần đi giữa hàng vải",
+   "required": [
+    "Vén vải theo đôi chân trần để tìm lối sang gác xép"
+   ],
+   "landmark": "Sào vải chàm",
+   "sound": "vải quật như có người chạy",
+   "links": [
+    "a_loft",
+    "g_dye"
+   ]
+  },
+  {
+   "id": "a_herb",
+   "name": "Gác Thuốc",
+   "level": 1,
+   "kind": "loft",
+   "size": "12x8 m",
+   "purpose": "Sách vẽ vị thuốc",
+   "story": "Trang \"lá ngón\" gấp mép, vết sáp vuốt tóc",
+   "required": [
+    "Đối chiếu sách vẽ, từ cửa gác nhìn xuống chỉ ra luống Sinh địa"
+   ],
+   "landmark": "Bó thuốc treo",
+   "sound": "mọt nghiến gỗ",
+   "links": [
+    "g_herb"
+   ]
+  },
+  {
+   "id": "a_mai_tay",
+   "name": "Gác Mái Tây",
+   "level": 1,
+   "kind": "loft",
+   "size": "13x9 m",
+   "purpose": "Vạch đếm của cha; lỗ thả thang dây xuống Gian Tả",
+   "story": "Vạch đếm ba đêm, pin cũ; bóng người áo kẻ nhìn lên",
+   "required": [
+    "Đi xà sang mái tây, thả thang dây xuống Gian Tả"
+   ],
+   "landmark": "Khe ván sáng",
+   "sound": "ngói trượt",
+   "links": [
+    "a_mai_giua",
+    "m_ta"
+   ]
+  },
+  {
+   "id": "a_mai_giua",
+   "name": "Gác Mái Gian Thờ",
+   "level": 1,
+   "kind": "loft",
+   "size": "15x9 m",
+   "purpose": "Chìa Trung Đường, thư ông nội",
+   "story": "Cú lật 2: ông nội đặt năm cuộn băng",
+   "required": [
+    "Né Quỷ Trùng, gỡ chìa Trung Đường và thư ông nội"
+   ],
+   "landmark": "Chuông gió đồng",
+   "sound": "chuông gió",
+   "links": [
+    "a_loft",
+    "a_mai_tay",
+    "m_huu"
+   ]
+  },
+  {
+   "id": "u_rice",
+   "name": "Hầm Thóc và Hầm Vại",
+   "level": -1,
+   "kind": "room",
+   "size": "14x16 m",
+   "purpose": "Vớt chỉ chu sa; thang ngoi lên sân vại",
+   "story": "Chỉ đỏ; đôi chân Lụa ở bậc thang",
+   "required": [
+    "Vớt cuộn chỉ chu sa; đôi chân Lụa chắn thang quay lại"
+   ],
+   "landmark": "Bát chu sa đỏ và vại chôn nửa",
+   "sound": "vại cộng hưởng tiếng thở",
+   "links": [
+    "g_feast",
+    "u_kcellar"
+   ]
+  },
+  {
+   "id": "u_kcellar",
+   "name": "Hầm Bếp và Hầm Rễ",
+   "level": -1,
+   "kind": "room",
+   "size": "13x9 m",
+   "purpose": "Giá tre, chữ than; lối rễ sang Huyệt",
+   "story": "Chữ than \"Ba lạng cho cậu. Một bát cho tôi.\"; trang sổ 1",
+   "required": [
+    "Mở cửa sập dưới bếp, đọc chữ than, đẩy giá tre mở lối"
+   ],
+   "landmark": "Rễ như mạch máu",
+   "sound": "rễ vặn",
+   "links": [
+    "m_w",
+    "u_rice",
+    "u_tomb"
+   ]
+  },
+  {
+   "id": "u_tomb",
+   "name": "Huyết Huyệt",
+   "level": -1,
+   "kind": "room",
+   "size": "15x12 m",
+   "purpose": "Quan tài, bài vị trống, ổ Quỷ Trùng",
+   "story": "Ký ức Hào trong quan tài; năm đinh đã bật bốn",
+   "required": [
+    "Lấy bài vị trống, gõ trả lời trong quan tài"
+   ],
+   "landmark": "Quan tài lim bị cạy và đốm trăng đáy giếng",
+   "sound": "gõ từ trong quan tài",
+   "links": [
+    "m_giua",
+    "m_huu",
+    "u_crypt",
+    "u_kcellar"
+   ]
+  },
+  {
+   "id": "u_crypt",
+   "name": "Đường Hầm và Hầm Cốt",
+   "level": -1,
+   "kind": "room",
+   "size": "10x28 m",
+   "purpose": "Đường từ Huyệt lên Từ Đường qua kệ tiểu sành",
+   "story": "Ngăn cốt đề sẵn tên \"Đặng Nhật Minh\"",
+   "required": [
+    "Theo đường hầm qua kệ tiểu, kéo lẫy trong ngăn đề tên Minh để bật phiến đá"
+   ],
+   "landmark": "Kệ tiểu sành",
+   "sound": "nước thấm nhỏ đều",
+   "links": [
+    "g_shrine",
+    "u_tomb"
+   ]
+  }
+ ],
+ "step_order": [
+  {
+   "id": "letter",
+   "chapter": 0,
+   "room": "g_yard",
+   "action": "Mở thư chú Khải trên bàn cúng",
+   "optional": false,
+   "needs": [],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "lantern",
+   "chapter": 0,
+   "room": "g_tank",
+   "action": "Nhặt đèn bão và diêm cạnh bể; giàn mướp đổ chặn lối về",
+   "optional": false,
+   "needs": [
+    "did:letter"
+   ],
+   "changes": {
+    "g_yard": "Giàn mướp đổ sập ngang sân, cổng tre lộ ra phía bờ ao"
+   },
+   "warp": null
+  },
+  {
+   "id": "pliers",
+   "chapter": 0,
+   "room": "g_pond",
+   "action": "Mò kìm rỉ ở bậc rửa thuốc dưới cầu ao",
+   "optional": false,
+   "needs": [
+    "Đèn bão",
+    "did:lantern"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "bamboo",
+   "chapter": 0,
+   "room": "g_pomelo",
+   "action": "Dùng kìm cạy thùng đinh lấy thanh tre; mõ gõ trong lũy tre",
+   "optional": false,
+   "needs": [
+    "Kìm",
+    "did:pliers"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "lock",
+   "chapter": 0,
+   "room": "g_hien",
+   "action": "Xoay ổ khóa Thiên Can ở cửa Chái Tây",
+   "optional": false,
+   "needs": [
+    "Thanh tre",
+    "Bảng Thiên Can",
+    "did:bamboo"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "jars",
+   "chapter": 1,
+   "room": "m_w",
+   "action": "Đếm nút lạt ba vại cà và vạch cào",
+   "optional": false,
+   "needs": [
+    "did:lock"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "chest",
+   "chapter": 1,
+   "room": "m_w",
+   "action": "Mở rương mây 3-5-2 lấy xà beng gãy",
+   "optional": false,
+   "needs": [
+    "did:jars"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "cord",
+   "chapter": 1,
+   "room": "a_granary",
+   "action": "Leo gác kho gỡ cuộn thừng; thang đổ",
+   "optional": false,
+   "needs": [
+    "did:chest"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "brake",
+   "chapter": 1,
+   "room": "g_mill",
+   "action": "Nhảy lỗ thóc, chèn hãm cối đang tự quay rồi nhấc then tre",
+   "optional": false,
+   "needs": [
+    "did:cord"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "pry",
+   "chapter": 1,
+   "room": "b_w",
+   "action": "Cạy 5 đinh mới trên chum, lấy trâm và băng 1",
+   "optional": false,
+   "needs": [
+    "Xà beng gãy",
+    "Cuộn thừng",
+    "did:brake"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "man",
+   "chapter": 1,
+   "room": "b_w",
+   "action": "Thắp hương trước trâm, nhập hồn Mận (1906)",
+   "optional": false,
+   "needs": [
+    "Trâm gỗ của Mận",
+    "did:pry"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "sneak",
+   "chapter": 1,
+   "room": "g_kyard",
+   "action": "Mận lách Lão Quản Gia qua sân bếp",
+   "optional": false,
+   "needs": [
+    "did:man"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "slit",
+   "chapter": 1,
+   "room": "g_feast",
+   "action": "Nhìn qua khe vách thấy tay áo Mợ Hai; xem sơ đồ ngũ hành",
+   "optional": false,
+   "needs": [
+    "did:sneak"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "wake",
+   "chapter": 1,
+   "room": "b_w",
+   "action": "Chạy về chum; năm tiếng búa; tỉnh lại",
+   "optional": false,
+   "needs": [
+    "did:slit"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "rice",
+   "chapter": 1,
+   "room": "m_w",
+   "action": "Rải gạo lên ban Táo theo thứ tự ngũ hành",
+   "optional": false,
+   "needs": [
+    "did:wake"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "ring1",
+   "chapter": 1,
+   "room": "m_w",
+   "action": "Thắp vòng nến 1",
+   "optional": false,
+   "needs": [
+    "Băng 1",
+    "did:rice"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "bellcord",
+   "chapter": 2,
+   "room": "g_rear",
+   "action": "Lần theo tiếng chuông, tháo dây chuông buộc cửa Nhà Nhuộm",
+   "optional": false,
+   "needs": [
+    "did:ring1"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "dyevat",
+   "chapter": 2,
+   "room": "g_dye",
+   "action": "Đọc ngày trên chum nhuộm, kê chum leo lên gác",
+   "optional": false,
+   "needs": [
+    "did:bellcord"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "cloth",
+   "chapter": 2,
+   "room": "a_dye",
+   "action": "Vén vải theo đôi chân trần để tìm lối sang gác xép",
+   "optional": false,
+   "needs": [
+    "did:dyevat"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "mirror",
+   "chapter": 2,
+   "room": "m_dong",
+   "action": "Xuống Chái Đông nhặt gương đồng; gặp oán hồn Lụa",
+   "optional": false,
+   "needs": [
+    "did:cloth"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "secret",
+   "chapter": 2,
+   "room": "m_dong",
+   "action": "Tách lưng gương lấy mật thư",
+   "optional": true,
+   "needs": [
+    "Gương đồng",
+    "did:mirror"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "butterfly",
+   "chapter": 2,
+   "room": "a_loft",
+   "action": "Hắt gương soi hòm hồi môn, gỡ chìa con bướm",
+   "optional": false,
+   "needs": [
+    "Gương đồng",
+    "did:mirror"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "portrait",
+   "chapter": 2,
+   "room": "m_dong",
+   "action": "Vén tranh tố nữ xem bài vị Lụa",
+   "optional": false,
+   "needs": [
+    "did:butterfly"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "box",
+   "chapter": 2,
+   "room": "b_dong",
+   "action": "Xoay ổ 09-09 mở hộp trang điểm",
+   "optional": false,
+   "needs": [
+    "Chìa con bướm",
+    "did:portrait"
+   ],
+   "changes": {
+    "m_dong": "Nắp gác xép sập xuống, khung cửi tự chạy, hồn Lụa đứng giữa buồng"
+   },
+   "warp": null
+  },
+  {
+   "id": "charcoal",
+   "chapter": 2,
+   "room": "u_kcellar",
+   "action": "Mở cửa sập dưới bếp, đọc chữ than, đẩy giá tre mở lối",
+   "optional": false,
+   "needs": [
+    "Chìa Hầm Bếp",
+    "did:box"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "page1",
+   "chapter": 2,
+   "room": "u_kcellar",
+   "action": "Mở hốc sau giá tre lấy trang sổ 1",
+   "optional": true,
+   "needs": [
+    "did:charcoal"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "red",
+   "chapter": 2,
+   "room": "u_rice",
+   "action": "Vớt cuộn chỉ chu sa; đôi chân Lụa chắn thang quay lại",
+   "optional": false,
+   "needs": [
+    "did:charcoal"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "climb",
+   "chapter": 2,
+   "room": "g_feast",
+   "action": "Đẩy nắp hầm, ngoi lên Sân Vại Tương",
+   "optional": false,
+   "needs": [
+    "did:red"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "weave",
+   "chapter": 2,
+   "room": "m_dong",
+   "action": "Luồn chỉ theo mẫu trong gương, dệt chữ Oan",
+   "optional": false,
+   "needs": [
+    "Chỉ đỏ",
+    "Gương đồng",
+    "did:climb"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "visitor",
+   "chapter": 2,
+   "room": "m_dong",
+   "action": "Chú Khải nói qua cửa Hiên Đông (cài chốt ngoài)",
+   "optional": false,
+   "needs": [
+    "did:weave"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "ring2",
+   "chapter": 2,
+   "room": "m_dong",
+   "action": "Thắp vòng nến 2",
+   "optional": false,
+   "needs": [
+    "Băng 2",
+    "did:visitor"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "graves",
+   "chapter": 3,
+   "room": "g_grave",
+   "action": "Thắp nhang ba mộ không tên, nhặt mảnh bùa rách chỉ đường vào Gian Tả",
+   "optional": false,
+   "needs": [
+    "did:ring2"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "cabinet",
+   "chapter": 3,
+   "room": "m_ta",
+   "action": "Mở tủ chè, đọc thư ông nội xé dở",
+   "optional": false,
+   "needs": [
+    "did:graves"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "can",
+   "chapter": 3,
+   "room": "m_ta",
+   "action": "Dâng hương trước cân, nhập hồn Đồ Cẩn (1906)",
+   "optional": false,
+   "needs": [
+    "did:cabinet"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "pulse",
+   "chapter": 3,
+   "room": "b_ta",
+   "action": "Bắt mạch cho Lụa, nhận ra bị đầu độc",
+   "optional": false,
+   "needs": [
+    "did:can"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "ink",
+   "chapter": 3,
+   "room": "b_ta",
+   "action": "Giấu toa dưới nghiên",
+   "optional": false,
+   "needs": [
+    "did:pulse"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "recipe",
+   "chapter": 3,
+   "room": "b_ta",
+   "action": "Nâng nghiên lấy toa Ngũ Vị",
+   "optional": false,
+   "needs": [
+    "did:ink"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "herbbook",
+   "chapter": 3,
+   "room": "a_herb",
+   "action": "Đối chiếu sách vẽ, từ cửa gác nhìn xuống chỉ ra luống Sinh địa",
+   "optional": false,
+   "needs": [
+    "Toa thuốc",
+    "did:recipe"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "herb",
+   "chapter": 3,
+   "room": "g_herb",
+   "action": "Hái luống Sinh địa đã đánh dấu từ trên gác",
+   "optional": false,
+   "needs": [
+    "Sách vẽ vị",
+    "did:herbbook"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "drawers",
+   "chapter": 3,
+   "room": "m_ta",
+   "action": "Mở năm ngăn thuốc đúng",
+   "optional": false,
+   "needs": [
+    "Toa thuốc",
+    "did:herb"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "weigh",
+   "chapter": 3,
+   "room": "m_ta",
+   "action": "Cân Ngũ Vị",
+   "optional": false,
+   "needs": [
+    "Sinh địa",
+    "did:drawers"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "extra",
+   "chapter": 3,
+   "room": "m_ta",
+   "action": "Cân dư một gói",
+   "optional": true,
+   "needs": [
+    "did:weigh"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "mix",
+   "chapter": 3,
+   "room": "m_ta",
+   "action": "Giã thuốc; tiếng chày kéo Minh về ký ức Đồ Cẩn",
+   "optional": false,
+   "needs": [
+    "did:weigh"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "flee",
+   "chapter": 3,
+   "room": "g_herb",
+   "action": "Trốn Thầy Bảy ra Vườn Thuốc, giấu gói bùa dưới giàn nong; tỉnh lại ở Gian Tả",
+   "optional": false,
+   "needs": [
+    "did:mix"
+   ],
+   "changes": {},
+   "warp": "m_ta"
+  },
+  {
+   "id": "ring3",
+   "chapter": 3,
+   "room": "m_ta",
+   "action": "Tỉnh lại, xin keo phá bùa, thắp vòng nến 3; nghe băng 3",
+   "optional": false,
+   "needs": [
+    "did:flee"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "draft",
+   "chapter": 4,
+   "room": "b_giua",
+   "action": "Đọc gia phả nháp bị cạo đi viết lại",
+   "optional": false,
+   "needs": [
+    "did:ring3"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "tape4",
+   "chapter": 4,
+   "room": "m_huu",
+   "action": "Vào Gian Hữu từ cửa sau, lấy băng 4; cửa sau sập lại",
+   "optional": false,
+   "needs": [
+    "did:draft"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "carving",
+   "chapter": 4,
+   "room": "m_huu",
+   "action": "Nhặt mảnh gỗ khắc cạnh chân chõng",
+   "optional": true,
+   "needs": [
+    "did:tape4"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "chain",
+   "chapter": 4,
+   "room": "m_huu",
+   "action": "Thắp hương bên xích, nghiêng mảnh gương thấy bớt",
+   "optional": false,
+   "needs": [
+    "did:tape4"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "hide",
+   "chapter": 4,
+   "room": "g_servant",
+   "action": "Nấp dưới phản khi chú Khải vào; nhặt chìa Buồng Phạt ông để lại",
+   "optional": false,
+   "needs": [
+    "did:chain"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "stands",
+   "chapter": 4,
+   "room": "g_punish",
+   "action": "Gỡ 5 chân nến đồng khỏi cột trói; gỡ then ra ngõ",
+   "optional": false,
+   "needs": [
+    "did:hide"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "screens",
+   "chapter": 4,
+   "room": "m_huu",
+   "action": "Đặt 5 nến, xoay 3 bình phong thành Hào và Tín",
+   "optional": false,
+   "needs": [
+    "Chân nến",
+    "did:stands"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "ring4",
+   "chapter": 4,
+   "room": "m_huu",
+   "action": "Thắp vòng nến 4; thang hạ",
+   "optional": false,
+   "needs": [
+    "Băng 4",
+    "did:screens"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "rope",
+   "chapter": 4,
+   "room": "a_mai_tay",
+   "action": "Đi xà sang mái tây, thả thang dây xuống Gian Tả",
+   "optional": false,
+   "needs": [
+    "did:ring4"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "page2",
+   "chapter": 4,
+   "room": "a_mai_tay",
+   "action": "Dò xà phụ lấy trang sổ 2",
+   "optional": true,
+   "needs": [
+    "did:rope"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "key",
+   "chapter": 4,
+   "room": "a_mai_giua",
+   "action": "Né Quỷ Trùng, gỡ chìa Trung Đường và thư ông nội",
+   "optional": false,
+   "needs": [
+    "did:rope"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "tablets",
+   "chapter": 5,
+   "room": "m_giua",
+   "action": "Mở cửa Trung Đường; đếm bài vị, đọc gia phả",
+   "optional": false,
+   "needs": [
+    "Chìa Trung Đường",
+    "did:key"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "tape5",
+   "chapter": 5,
+   "room": "m_giua",
+   "action": "Nghe băng 5 trong hộc kín",
+   "optional": false,
+   "needs": [
+    "did:tablets"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "khai",
+   "chapter": 5,
+   "room": "m_giua",
+   "action": "Đối mặt chú Khải (cú lật 3)",
+   "optional": false,
+   "needs": [
+    "did:tape5"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "hatch",
+   "chapter": 5,
+   "room": "m_giua",
+   "action": "Mở bốn chốt cửa sập Huyết Huyệt",
+   "optional": false,
+   "needs": [
+    "Băng 5",
+    "did:khai"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "page3",
+   "chapter": 5,
+   "room": "u_tomb",
+   "action": "Sờ hốc vách lấy trang sổ 3",
+   "optional": true,
+   "needs": [
+    "did:hatch"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "tablet",
+   "chapter": 5,
+   "room": "u_tomb",
+   "action": "Lấy bài vị trống, gõ trả lời trong quan tài",
+   "optional": false,
+   "needs": [
+    "did:hatch"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "niche",
+   "chapter": 5,
+   "room": "u_crypt",
+   "action": "Theo đường hầm qua kệ tiểu, kéo lẫy trong ngăn đề tên Minh để bật phiến đá",
+   "optional": false,
+   "needs": [
+    "did:tablet"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "chusa",
+   "chapter": 5,
+   "room": "g_shrine",
+   "action": "Lấy mực chu sa ở Từ Đường",
+   "optional": false,
+   "needs": [
+    "did:niche"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "grave3",
+   "chapter": 5,
+   "room": "g_grave",
+   "action": "Cạo rêu mộ thứ ba bằng trâm của Mận: đọc năm và chữ khắc của bố",
+   "optional": false,
+   "needs": [
+    "Trâm gỗ của Mận",
+    "did:chusa"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "choice",
+   "chapter": 5,
+   "room": "m_giua",
+   "action": "Về hương án: viết tên, đặt bài vị (chọn 1 trong 4 kết thúc)",
+   "optional": false,
+   "needs": [
+    "Bài vị trống",
+    "Mực chu sa",
+    "did:grave3"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "ring5",
+   "chapter": 5,
+   "room": "m_giua",
+   "action": "Thắp vòng nến 5: mọi cửa gian đóng sập",
+   "optional": false,
+   "needs": [
+    "tablet_placed",
+    "did:choice",
+    "Trâm gỗ của Mận",
+    "Mật thư",
+    "Toa thuốc",
+    "Gói thuốc dư",
+    "Mảnh khắc",
+    "Bài vị trống",
+    "Mực chu sa",
+    "Băng 1",
+    "Băng 2",
+    "Băng 3",
+    "Băng 4",
+    "Băng 5"
+   ],
+   "changes": {
+    "m_giua": "Năm ngọn nến đứng thẳng, mọi cửa gian đóng sập",
+    "u_tomb": "Rễ cột đội thành bậc leo lên Gian Thờ",
+    "a_mai_tay": "Rễ cột xuyên thủng sàn gác, ván gãy thành lối hẹp",
+    "a_mai_giua": "Rễ cột xuyên thủng sàn gác, chuông gió đứt rơi"
+   },
+   "warp": null
+  },
+  {
+   "id": "out5",
+   "chapter": 5,
+   "room": "m_giua",
+   "action": "Dập vòng 5",
+   "optional": false,
+   "needs": [
+    "did:ring5"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "out4",
+   "chapter": 5,
+   "room": "m_huu",
+   "action": "Qua Huyệt đội ván lên Gian Hữu, dập vòng 4",
+   "optional": false,
+   "needs": [
+    "did:out5"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "out3",
+   "chapter": 5,
+   "room": "m_ta",
+   "action": "Đi xà, tụt thang dây, dập vòng 3",
+   "optional": false,
+   "needs": [
+    "did:out4"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "out2",
+   "chapter": 5,
+   "room": "m_dong",
+   "action": "Đi mái sang gác xép, dập vòng 2; Lụa che cho Minh",
+   "optional": false,
+   "needs": [
+    "did:out3"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "out1",
+   "chapter": 5,
+   "room": "m_w",
+   "action": "Qua buồng cưới, ngõ hậu, Buồng Thóc vào bếp dập vòng 1",
+   "optional": false,
+   "needs": [
+    "did:out2"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "powder",
+   "chapter": 5,
+   "room": "m_giua",
+   "action": "Rải thuốc quanh Cột Trấn",
+   "optional": false,
+   "needs": [
+    "Gói thuốc dư",
+    "did:out1"
+   ],
+   "changes": {},
+   "warp": null
+  },
+  {
+   "id": "dawn",
+   "chapter": 5,
+   "room": "g_yard",
+   "action": "Bước qua cổng lúc rạng đông (True Ending)",
+   "optional": false,
+   "needs": [
+    "did:powder"
+   ],
+   "changes": {},
+   "warp": null
+  }
+ ],
+ "merged_from_64": {
+  "g_yard": [
+   "g_gate"
+  ],
+  "g_tank": [
+   "g_areca"
+  ],
+  "g_pomelo": [
+   "g_stable",
+   "a_straw",
+   "g_bamboo"
+  ],
+  "g_hien": [
+   "g_hien_m"
+  ],
+  "m_huu": [
+   "b_huu"
+  ],
+  "g_back_w": [
+   "g_back_m (nửa tây)"
+  ],
+  "g_back_e": [
+   "g_back_m (nửa đông)"
+  ],
+  "g_herb": [
+   "g_dry"
+  ],
+  "g_dye": [],
+  "a_dye": [
+   "a_bridge",
+   "a_dowry"
+  ],
+  "g_servant": [
+   "g_ecourt"
+  ],
+  "g_kyard": [
+   "g_granary"
+  ],
+  "g_feast": [
+   "g_jars"
+  ],
+  "g_mill": [
+   "g_pig"
+  ],
+  "a_mai_tay": [
+   "a_r_w",
+   "a_r_ta",
+   "a_back"
+  ],
+  "a_mai_giua": [
+   "a_r_giua",
+   "a_r_huu",
+   "a_back"
+  ],
+  "u_rice": [
+   "u_jar",
+   "u_drain_a",
+   "u_drain_b"
+  ],
+  "u_kcellar": [
+   "u_rootw"
+  ],
+  "u_tomb": [
+   "u_roote",
+   "u_well"
+  ],
+  "u_crypt": [
+   "u_north"
+  ]
+ }
+}
