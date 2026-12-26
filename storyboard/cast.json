@@ -1,0 +1,1796 @@
+[
+  {
+    "id": "02A",
+    "ch": "0",
+    "name": "Gọi cháu về nhà",
+    "place": "Sân Giếng",
+    "mode": "Vật chứng",
+    "camera": "POV Minh, cận nếp thư",
+    "duration": 4.2,
+    "beats": [
+      "Mép thư che nửa ảnh cha.",
+      "Miết nếp gấp, lộ lời mời về thắp nến.",
+      "Ảnh hạ trùng hàng cột trước sân.",
+      "Gấp thư, nhìn về bàn cúng."
+    ],
+    "motion": "offer",
+    "prop": "letter",
+    "cue": "Giấy sột soạt. Xích chỉ vang sau khi qua cửa nhà.",
+    "fx": "Trăng lạnh trên giấy, tàn hương còn đỏ.",
+    "enter": "Minh mở thư chú Khải.",
+    "next": [
+      [
+        "02B",
+        "Phát băng 2"
+      ],
+      [
+        "02C",
+        "Tới cửa Chái Đông"
+      ]
+    ],
+    "src": "CT §5,7 · KT (1,6)",
+    "note": "Khải ở ngoài hình. Giấu lý do gọi Minh về."
+  },
+  {
+    "id": "02B",
+    "ch": "2",
+    "name": "Tiếng em trai năm 1996",
+    "place": "Buồng Thêu",
+    "mode": "Âm thanh",
+    "camera": "Cận trục cuốn băng",
+    "duration": 5.8,
+    "beats": [
+      "Hai trục quay sau nhựa mờ.",
+      "Ba tiếng gõ làm tay Minh ngừng chỉnh máy.",
+      "Giọng trẻ giục anh Hưng thắp nến.",
+      "Giữ hình khi Hưng nín tiếng."
+    ],
+    "motion": "listen",
+    "prop": "cassette",
+    "cue": "B2-06 vọng xa, giọng Khải 24 tuổi cao và run.",
+    "fx": "Vệt trăng trượt trên nút máy.",
+    "enter": "Đến câu B2-06.",
+    "next": [
+      [
+        "02C",
+        "Nghe hết B2-09 rồi đến cửa"
+      ]
+    ],
+    "src": "BT B2-06–09 · NV §2",
+    "note": "Cùng cách ngắt câu với Khải 54 tuổi. Giọng nằm trong băng."
+  },
+  {
+    "id": "02C",
+    "ch": "2",
+    "name": "Xoay chìa bên kia cửa",
+    "place": "Buồng Thêu",
+    "mode": "Âm thanh",
+    "camera": "POV ngang then cài",
+    "duration": 4.8,
+    "beats": [
+      "Bóng người che vệt sáng chân cửa.",
+      "Khải xoay chìa bằng tay phải ngoài hình.",
+      "Giọng chú ấm lên khi giục cháu thắp nến.",
+      "Chìa im. Vệt sáng dài ra."
+    ],
+    "motion": "turn",
+    "prop": "keys",
+    "cue": "Chìa va nhau bên phải. Tiếng “cháu” mềm, đuôi câu như B2-06.",
+    "fx": "Chỉ bóng gấu áo xê trên nền.",
+    "enter": "Tới cửa hiên, ưu tiên sau băng 2.",
+    "next": [
+      [
+        "02D",
+        "Băng 5 chạy hết"
+      ]
+    ],
+    "src": "CT §7 · NV §2 · MP 02",
+    "note": "Không lộ mặt, chưa giải thích vì sao chú ở ngoài."
+  },
+  {
+    "id": "02D",
+    "ch": "5",
+    "name": "Bước qua ngưỡng",
+    "place": "Gian Giữa · Gian Thờ",
+    "mode": "Trực diện",
+    "camera": "Từ máy nghe nâng lên trung cảnh",
+    "duration": 3.6,
+    "beats": [
+      "Máy dừng. Đầu chìa ló qua cửa.",
+      "Khải bước vào, đứng thẳng quá mức.",
+      "Ngón phải quay chìa, mắt tìm Minh.",
+      "Tay dừng, chìa đập vạt áo."
+    ],
+    "motion": "walk",
+    "prop": "keys",
+    "cue": "Sau tiếng tách cuối băng 5 mới nghe dép da và chìa.",
+    "fx": "Sáp khô ở gấu áo the bắt ánh nến.",
+    "enter": "Qua trọn khoảng im cuối băng.",
+    "next": [
+      [
+        "02E",
+        "Đến bên trường kỷ"
+      ]
+    ],
+    "src": "BT B5-12 · KT (45) · MP 02",
+    "note": "Lần đầu thấy rõ mặt Khải ở hiện tại."
+  },
+  {
+    "id": "02E",
+    "ch": "5",
+    "name": "Quỳ xin cứu Thảo",
+    "place": "Gian Giữa · Gian Thờ",
+    "mode": "Trực diện",
+    "camera": "Ngang mắt Minh, cúi theo trễ nửa nhịp",
+    "duration": 4.6,
+    "beats": [
+      "Khải ghì gối sát trường kỷ.",
+      "Khuỷu rời sườn, một gối chạm ván.",
+      "Gối kia sụp theo, ông chìa ảnh.",
+      "Ngước lên cầu xin, tay giữ ảnh run."
+    ],
+    "motion": "kneel",
+    "prop": "photo",
+    "cue": "Chìa chạm sàn. Hơi hụt ngay tên con.",
+    "fx": "Bóng trên vách co xuống, ảnh giữ đốm cam.",
+    "enter": "Khải đối mặt Minh.",
+    "next": [
+      [
+        "02F",
+        "Mệnh Nối Mệnh"
+      ],
+      [
+        "02G",
+        "Mượn Xác"
+      ]
+    ],
+    "src": "CT §7–8 · NV §2 · HS Khải",
+    "note": "Tránh cười ác. Việc ông khóa cửa năm 1996 vẫn còn đó."
+  },
+  {
+    "id": "02F",
+    "ch": "K",
+    "name": "Ghi tên cháu lên bài vị",
+    "place": "Gian Giữa · Gian Thờ",
+    "mode": "Kết thúc",
+    "camera": "Qua vai phải, từ ngòi bút đến mí mắt",
+    "duration": 5.4,
+    "beats": [
+      "Bài vị thứ tư đặt ngang.",
+      "Khải tì tay, nhấc bút hai lần.",
+      "Nét cuối tên Đặng Nhật Minh run lệch.",
+      "Ông buông bút, vai giật khi khóc."
+    ],
+    "motion": "write",
+    "prop": "tablet",
+    "cue": "Bút quệt gỗ, một hơi nấc.",
+    "fx": "Bóng nến trườn qua nét ướt.",
+    "enter": "Mệnh Nối Mệnh. Minh đã bị kéo xuống.",
+    "next": [],
+    "src": "CT §8 · NV §2",
+    "note": "Giữ trọn tên trước khi cắt đến năm 2056."
+  },
+  {
+    "id": "02G",
+    "ch": "K",
+    "name": "Hai tiếng “Cụ Tổ”",
+    "place": "Sân Giếng",
+    "mode": "Kết thúc",
+    "camera": "Qua vai Minh nhìn Khải, hạ về giếng",
+    "duration": 4,
+    "beats": [
+      "Khải nhìn người vừa ra hiên.",
+      "Mắt dõi bàn tay gõ móng.",
+      "Cằm hạ, môi bật hai tiếng “Cụ Tổ”.",
+      "Ông đứng im. Nước in bóng Hào."
+    ],
+    "motion": "bow",
+    "prop": "well",
+    "cue": "Một nhịp gõ khô trước lời gọi thấp, rõ.",
+    "fx": "Mây trôi khỏi giếng, bóng Hào chỉ có trong nước.",
+    "enter": "Mượn Xác. Minh đã ký đủ khế ước.",
+    "next": [],
+    "src": "CT §8 · HS Hào",
+    "note": "Giữ nguyên mặt Minh ngoài mặt nước."
+  },
+  {
+    "id": "03A",
+    "ch": "0",
+    "name": "Đứng lệch mép ảnh",
+    "place": "Sân Giếng",
+    "mode": "Đề xuất",
+    "camera": "Cận ảnh gia đình, rà ra rìa",
+    "duration": 3.4,
+    "beats": [
+      "Hưng ở gần giữa ảnh.",
+      "Dịch ảnh, lộ một vai áo nâu.",
+      "Thọ đứng sát mép, mắt tránh ống kính.",
+      "Ngón tay phủ qua mắt ông."
+    ],
+    "motion": "look",
+    "prop": "photo",
+    "cue": "Gió lật mép giấy. Không lồng giọng ông.",
+    "fx": "Giấy ngả vàng, bạc ở nếp gấp.",
+    "enter": "Nếu thêm ảnh gia đình ở mở đầu.",
+    "next": [
+      [
+        "03B",
+        "Đến chum gạo"
+      ]
+    ],
+    "src": "HS Thọ · NV §2",
+    "note": "Đề xuất vị trí ảnh. Người trong ảnh đứng yên."
+  },
+  {
+    "id": "03B",
+    "ch": "1",
+    "name": "Đinh sáng trên gỗ cũ",
+    "place": "Chái Tây",
+    "mode": "Vật chứng",
+    "camera": "Đặc tả từ nắp chum đến búa",
+    "duration": 3.8,
+    "beats": [
+      "Mặt nắp sẫm phủ bụi.",
+      "Đèn lướt qua năm đinh mới.",
+      "Tay Minh nghiêng búa bên bếp.",
+      "Đinh mắc ở móc búa lóe cùng màu."
+    ],
+    "motion": "hold",
+    "prop": "hammer",
+    "cue": "Sắt cọ sành, tiếng gạo xô.",
+    "fx": "Chỉ kim loại mới bắt sáng.",
+    "enter": "Minh soi chum số 10 trước khi cạy.",
+    "next": [
+      [
+        "03C",
+        "Mở tủ chè"
+      ]
+    ],
+    "src": "NV §2 · KT (10)",
+    "note": "Chỉ gợi người vừa đóng nắp. Chưa xác nhận ai đặt băng."
+  },
+  {
+    "id": "03C",
+    "ch": "3",
+    "name": "Nét chữ bị xé ngang",
+    "place": "Gian Tả",
+    "mode": "Vật chứng",
+    "camera": "Cận tủ chè qua kính mờ",
+    "duration": 3.2,
+    "beats": [
+      "Bụi phủ đường ray gỗ.",
+      "Cửa trượt, thư nhô sau bộ chén.",
+      "Minh nhấc giấy cạnh băng 3.",
+      "Đường xé cắt ngang nét mực."
+    ],
+    "motion": "reach",
+    "prop": "letter",
+    "cue": "Chén chạm khẽ. Im ở chỗ câu bị đứt.",
+    "fx": "Xà cừ hắt xanh quanh mép thư.",
+    "enter": "Mở tủ chè số 27.",
+    "next": [
+      [
+        "03D",
+        "Nghe băng 4"
+      ],
+      [
+        "03E",
+        "Đọc thư chương 4"
+      ]
+    ],
+    "src": "KT (27) · NV §2",
+    "note": "Để dành việc ông giấu đủ năm cuộn cho chương 4."
+  },
+  {
+    "id": "03D",
+    "ch": "4",
+    "name": "Dừng ở chân thang",
+    "place": "Gian Hữu",
+    "mode": "Âm thanh",
+    "camera": "Cận máy nghe, thang ở xa",
+    "duration": 6.4,
+    "beats": [
+      "Qua băng, bước chân tới bậc dưới.",
+      "Đế dép dừng. Một tiếng ho khan.",
+      "Trục quay qua khoảng đợi.",
+      "Chân lùi xa, Hưng mới kể lại."
+    ],
+    "motion": "cough",
+    "prop": "cassette",
+    "cue": "Ho sau B4-07, Hưng vỡ giọng ở B4-09.",
+    "fx": "Giữ thang năm 2026 trong bóng tối.",
+    "enter": "Hưng nói không với tới mảnh gỗ.",
+    "next": [
+      [
+        "03E",
+        "Đọc thư ông"
+      ]
+    ],
+    "src": "BT B4-07–09 · NV §2",
+    "note": "Ông không đáp con. Không thêm đối thoại."
+  },
+  {
+    "id": "03E",
+    "ch": "4",
+    "name": "Người giấu năm cuộn",
+    "place": "Gác Mái",
+    "mode": "Vật chứng",
+    "camera": "Từ trên xuống, thư cạnh nhãn băng",
+    "duration": 4.8,
+    "beats": [
+      "Minh mở nếp thư cuối.",
+      "Đối chiếu chữ với mẩu ở tủ chè.",
+      "Dừng trên dòng nói về năm cuộn.",
+      "Thư hạ, lộ hộp bánh sắt cũ."
+    ],
+    "motion": "hold",
+    "prop": "letter",
+    "cue": "Giấy căng rồi buông, không đọc thành lời.",
+    "fx": "Trăng xuyên mái tách chữ khỏi nền.",
+    "enter": "Sau khi nhận ra người bị xích là Tín.",
+    "next": [],
+    "src": "CT §7 · HS Thọ · MP 03",
+    "note": "Dáng thử của ông là lưng gập, hai tay ôm hộp sát ngực. Trong game chỉ thấy thư và hộp. Vị trí trên gác là đề xuất."
+  },
+  {
+    "id": "04A",
+    "ch": "0",
+    "name": "Cùng một khoảng sân",
+    "place": "Sân Giếng",
+    "mode": "Vật chứng",
+    "camera": "POV, khớp ảnh cha vào cảnh thật",
+    "duration": 4,
+    "beats": [
+      "Minh giơ ảnh cũ trước giếng.",
+      "Hai vành giếng trùng nhau.",
+      "Lật ảnh, ngón cái vuốt qua ngày chụp.",
+      "Dừng ở rằm tháng Bảy 1996."
+    ],
+    "motion": "raise",
+    "prop": "photo",
+    "cue": "Mưa trên giấy, mõ xa rặng tre.",
+    "fx": "Nền lạnh, viền giấy ố ấm.",
+    "enter": "Nhận ảnh cha kèm thư Khải.",
+    "next": [
+      [
+        "04B",
+        "Cạy chum, nghe băng 1"
+      ]
+    ],
+    "src": "CT §7 · NV §2",
+    "note": "Giữ ảnh tĩnh, nhận cha qua ria mỏng và mày rậm giống Minh."
+  },
+  {
+    "id": "04B",
+    "ch": "1",
+    "name": "Băng 1 · Chắc là chuột",
+    "place": "Chái Tây",
+    "mode": "Âm thanh",
+    "camera": "Máy nghe tiền cảnh, miệng chum phía sau",
+    "duration": 6,
+    "beats": [
+      "Nhãn “1 — nghe trước” ló dưới tay.",
+      "Hưng cười khẽ, sàn gỗ kêu.",
+      "Ba giây lặng, nét chuyển về lòng chum.",
+      "Hưng hạ giọng, tự trấn an."
+    ],
+    "motion": "hold",
+    "prop": "cassette",
+    "cue": "Hai hơi thổi mở băng. Tiếng cào rất nhỏ sau B1-04.",
+    "fx": "Đèn hắt lên vành sành, giữ đáy tối.",
+    "enter": "Phát cuộn 1 sau khi cạy chum.",
+    "next": [
+      [
+        "04C",
+        "Tìm băng 2 trong hộp"
+      ]
+    ],
+    "src": "BT B1-01–09 · KT (10)",
+    "note": "Trích nhịp giữa cuộn khoảng 60 giây. Hưng xưng “tôi”."
+  },
+  {
+    "id": "04C",
+    "ch": "2",
+    "name": "Băng 2 · Đừng tin người ngoài cửa",
+    "place": "Buồng Thêu",
+    "mode": "Âm thanh",
+    "camera": "POV từ gương sang then cài",
+    "duration": 6.2,
+    "beats": [
+      "Hưng thì thầm kể cửa khóa ngoài.",
+      "Hai nhịp thoi làm giọng đứt.",
+      "Ba tiếng gõ. Giọng Khải trẻ vọng xa.",
+      "Hưng ghé sát mic cảnh báo người nghe."
+    ],
+    "motion": "listen",
+    "prop": "cassette",
+    "cue": "Ba mõ nhanh một chậm ở đầu. Hạ nền hẳn ở B2-08.",
+    "fx": "Vệt song trên gương lệch dần về cửa.",
+    "enter": "Minh mở hộp trang điểm, nghe băng 2.",
+    "next": [
+      [
+        "04D",
+        "Thắp vòng 3 rồi phát băng"
+      ]
+    ],
+    "src": "BT B2-01–09 · KT (19)",
+    "note": "Trích từ cuộn dài khoảng 60 giây. Ưu tiên phát trước giọng Khải ngoài hiên."
+  },
+  {
+    "id": "04D",
+    "ch": "3",
+    "name": "Băng 3 · Nến đang mở khóa",
+    "place": "Gian Tả",
+    "mode": "Âm thanh",
+    "camera": "Từ trên đèn nhìn qua cửa về phía Cột Trấn",
+    "duration": 5.6,
+    "beats": [
+      "Thoáng tiếng xà gãy còn lạo xạo.",
+      "Hưng nén đau chân trái, nói gấp.",
+      "Cột nứt đúng nhịp Hưng nói mở khóa.",
+      "Tiếng xích làm anh nín bặt."
+    ],
+    "motion": "shake",
+    "prop": "cassette",
+    "cue": "Rên nghẹn vào vải, gõ trong gỗ, xích kéo gần cuối.",
+    "fx": "Vết nứt ăn dọc thớ, dịch sẫm hắt trên gạch.",
+    "enter": "Sau vòng 3, phát cuộn lấy ở tủ chè.",
+    "next": [
+      [
+        "04E",
+        "Lấy cuộn 4 trong ống tre"
+      ]
+    ],
+    "src": "BT B3-01–08 · GP §1",
+    "note": "Trích các mốc cuộn 60 giây. Đau ở chân trái từ cuộn này."
+  },
+  {
+    "id": "04E",
+    "ch": "4",
+    "name": "Băng 4 · Lệch ba mươi năm",
+    "place": "Gian Hữu",
+    "mode": "Âm thanh",
+    "camera": "Từ ống tre rê dọc chân chõng",
+    "duration": 6.4,
+    "beats": [
+      "Giọng Hưng lạc đi vì sốt.",
+      "Anh tự vỗ má, đọc năm Bính Ngọ.",
+      "Ánh đèn chạm vết khắc Bính Tý.",
+      "Máy dừng ở cạnh chõng ngoài tầm với."
+    ],
+    "motion": "point",
+    "prop": "wood",
+    "cue": "Pin yếu làm méo tiếng. Sau lời dặn, tiếng ho rồi bước chân xa.",
+    "fx": "Rọi xiên để vết lõm hiện, chưa đọc hết lời giải.",
+    "enter": "Phát cuộn 4 trước khi nhập hồn Tín.",
+    "next": [
+      [
+        "04F",
+        "Lên gác, đến xà mục"
+      ],
+      [
+        "04G",
+        "Nhìn qua khe ván"
+      ]
+    ],
+    "src": "BT B4-01–09 · KT (31,32)",
+    "note": "Trích cuộn 60 giây. Gia phả đáng ngờ, danh tính chưa rõ."
+  },
+  {
+    "id": "04F",
+    "ch": "4",
+    "name": "Chống xà, kéo chân trái",
+    "place": "Gác Mái",
+    "mode": "Đề xuất",
+    "camera": "Ngang thanh xà, theo một chu kỳ dồn lực",
+    "duration": 3.6,
+    "beats": [
+      "Hưng tì tay trái lên lim.",
+      "Dồn lực qua vai và chân phải.",
+      "Kéo chân trái theo, tay phải giữ máy.",
+      "Dừng, lưng ép thấp dưới mái."
+    ],
+    "motion": "limp",
+    "prop": "cassette",
+    "cue": "Xà răng rắc, hơi bật qua kẽ răng.",
+    "fx": "Viền sáng ấm trên sơ mi kẻ xanh 1996.",
+    "enter": "Duyệt dáng Hưng sau tai nạn, trước lần ghi cuối.",
+    "next": [
+      [
+        "04G",
+        "Cắt từ xà sang khe sàn năm 2026"
+      ]
+    ],
+    "src": "HS Hưng · BT B3-01 · MP 04",
+    "note": "Nghiên cứu dáng ngoài hình. Bản chơi chỉ cần manh áo, pin và vạch đếm trên xà."
+  },
+  {
+    "id": "04G",
+    "ch": "4",
+    "name": "Bóng dưới khe sàn",
+    "place": "Gác Mái",
+    "mode": "Hậu cảnh",
+    "camera": "POV nhìn xuống Gian Tả qua khe ván",
+    "duration": 4.5,
+    "beats": [
+      "Hai ván ép hẹp khung nhìn.",
+      "Bóng dưới sàn như vai áo Minh.",
+      "Minh dịch đầu, bóng đứng yên.",
+      "Trăng lộ sơ mi kẻ xanh nhạt."
+    ],
+    "motion": "freeze",
+    "prop": "none",
+    "cue": "Một tiếng gỗ nhẹ. Không nhấn âm đột ngột.",
+    "fx": "Mây rời trăng, hé ô kẻ ở vai.",
+    "enter": "Nhìn xuống qua khe c.",
+    "next": [
+      [
+        "04H",
+        "Lấy cuộn 5 dưới hương án"
+      ]
+    ],
+    "src": "NV §2 · KT (c) · GP §7",
+    "note": "Ưu tiên bóng đứng yên. Bỏ cú hù con mắt trong bản nhà cũ."
+  },
+  {
+    "id": "04H",
+    "ch": "5",
+    "name": "Băng 5 · Gửi con",
+    "place": "Gian Giữa · Gian Thờ",
+    "mode": "Âm thanh",
+    "camera": "POV cố định, máy nghe trước ba bài vị",
+    "duration": 16.7,
+    "beats": [
+      "Bấm máy. Đợi năm giây mới lấy hơi.",
+      "Lần đầu Hưng xưng “bố” với con.",
+      "Anh dặn đặt tên thật trước khi thắp.",
+      "Khẽ chào Minh, để máy chạy tiếp."
+    ],
+    "motion": "hold",
+    "prop": "cassette",
+    "cue": "Tắt nhạc. B5-12 gần như mỉm cười, rồi mười giây băng trắng và tiếng tách.",
+    "fx": "Ngọn nến ở rìa, không cắt sang Khải khi bố còn nói.",
+    "enter": "Phát cuộn trong hộc kín hương án.",
+    "next": [
+      [
+        "04I",
+        "Hoàn thành Nghịch Trận"
+      ]
+    ],
+    "src": "BT B5-01–12 · KT (41)",
+    "note": "Trích các mốc cuộn khoảng 90 giây, lược khoảng lặng cuối khi xem thử. Hưng biết cách giải, chưa biết tên cần viết."
+  },
+  {
+    "id": "04I",
+    "ch": "K",
+    "name": "Nụ cười của cha",
+    "place": "Sân Giếng",
+    "mode": "Kết thúc",
+    "camera": "Trung cảnh ngược sáng qua cổng mở",
+    "duration": 5,
+    "beats": [
+      "Một vai kẻ xanh hiện ở mép hiên.",
+      "Minh quay lại. Hưng đứng tựa cột.",
+      "Khóe môi cha nhích lên, mắt dịu xuống.",
+      "Sáng tràn qua hiên khi Minh bước ra."
+    ],
+    "motion": "fade",
+    "prop": "none",
+    "cue": "Gió và chim sớm. Giữ cha im lặng.",
+    "fx": "Mờ nhẹ bằng ngược sáng, không quầng phép.",
+    "enter": "Nghịch Trận. Dập đủ năm vòng rồi rải thuốc.",
+    "next": [],
+    "src": "NV §2 · HS Hưng · CT §8",
+    "note": "Đặt nụ cười sau lựa chọn của con. Giữ ria mỏng để phân biệt với Minh."
+  },
+  {
+    "id": "05A",
+    "ch": "2",
+    "name": "Chuông bên kia điện thoại",
+    "place": "Buồng Thêu",
+    "mode": "Đề xuất",
+    "camera": "POV, điện thoại nằm dưới tầm mắt",
+    "duration": 3,
+    "beats": [
+      "Khải dứt lời ngoài hiên.",
+      "Qua điện thoại, Thảo mân mê chuông bạc.",
+      "Một tiếng lanh canh, giọng nhỏ hỏi bố.",
+      "Màn hình tắt, không lộ mặt bé."
+    ],
+    "motion": "listen",
+    "prop": "bell",
+    "cue": "Âm chuông hẹp dải qua loa, tách khỏi chìa đồng.",
+    "fx": "Ánh màn hình rút khỏi tay Minh.",
+    "enter": "Nếu duyệt gợi ý điện thoại chương 2.",
+    "next": [
+      [
+        "05B",
+        "Khải mở ví khi quỳ"
+      ]
+    ],
+    "src": "NV §2 · CT §10",
+    "note": "Thử phương án chỉ nghe tiếng. Chưa chốt cuộc gọi có hình."
+  },
+  {
+    "id": "05B",
+    "ch": "5",
+    "name": "Tấm ảnh trong ví",
+    "place": "Gian Giữa · Gian Thờ",
+    "mode": "Vật chứng",
+    "camera": "Cận ảnh giữa hai ngón tay Khải",
+    "duration": 3.6,
+    "beats": [
+      "Mép ví mở, ảnh em bé lộ dần.",
+      "Nét dừng ở kẹp tóc quả cam.",
+      "Khăn thêu che gáy, hoa văn giống túi Minh.",
+      "Khải giữ tấm ảnh thẳng dù cổ tay run."
+    ],
+    "motion": "hold",
+    "prop": "photo",
+    "cue": "Da ví sờn cọ khẽ, tiếng thở của bố.",
+    "fx": "Giữ cam ấm của len trong ảnh, ngoài ảnh là gỗ tối.",
+    "enter": "Khải quỳ bên trường kỷ và mở ví.",
+    "next": [
+      [
+        "05C",
+        "Xem tranh"
+      ],
+      [
+        "05D",
+        "Duyệt cảnh nghỉ"
+      ]
+    ],
+    "src": "NV §2 · MP 05",
+    "note": "Ảnh tĩnh, em sạch sẽ, không cho thấy bớt từ chính diện."
+  },
+  {
+    "id": "05C",
+    "ch": "5",
+    "name": "Vẽ hai bóng cao bằng nhau",
+    "place": "Gian Giữa · Gian Thờ",
+    "mode": "Vật chứng",
+    "camera": "Nhìn thẳng tờ tranh năm gian",
+    "duration": 4,
+    "beats": [
+      "Giấy gấp mở tới mái nhà vẽ sáp.",
+      "Ngón tay Minh lần theo hàng cột.",
+      "Hai hình người cùng chiều cao hiện ra.",
+      "Ngón dừng giữa hai bóng giống nhau."
+    ],
+    "motion": "draw",
+    "prop": "drawing",
+    "cue": "Giấy sần mở ra, tiếng sáp trên giấy gợi hồi tưởng.",
+    "fx": "Màu sáp lì, giấy ngà dưới đèn.",
+    "enter": "Minh xem tranh Thảo vẽ mang theo cùng ảnh.",
+    "next": [
+      [
+        "05E",
+        "Mệnh Nối Mệnh"
+      ],
+      [
+        "05F",
+        "Hỏa Thiêu"
+      ],
+      [
+        "05G",
+        "Nghịch Trận"
+      ]
+    ],
+    "src": "NV §2 · HS Thảo",
+    "note": "Dáng thử của bé là ngồi co chân, tô một bóng rồi vẽ thêm bóng thứ hai. Đề xuất trao tranh tại gian thờ."
+  },
+  {
+    "id": "05D",
+    "ch": "5",
+    "name": "Ngủ giữ chiếc chuông",
+    "place": "Nhà Thảo",
+    "mode": "Đề xuất",
+    "camera": "Nghiêng ngang gối, khuôn vừa",
+    "duration": 4,
+    "beats": [
+      "Thảo co chân, ôm tờ tranh trước bụng.",
+      "Ngón cái lần hạt chuông bạc.",
+      "Mi chậm khép, bàn tay nới lỏng.",
+      "Chuông nằm yên trên khăn thêu."
+    ],
+    "motion": "hold",
+    "prop": "bell",
+    "cue": "Hơi thở đều, chuông chạm vải một lần.",
+    "fx": "Đèn phòng ấm và mềm, làn da sạch.",
+    "enter": "Duyệt phương án cắt về bé, nếu cho hiện trực tiếp.",
+    "next": [
+      [
+        "05E",
+        "Mệnh Nối Mệnh"
+      ],
+      [
+        "05F",
+        "Hỏa Thiêu"
+      ],
+      [
+        "05G",
+        "Nghịch Trận"
+      ]
+    ],
+    "src": "HS Thảo · CT §10 · MP 05",
+    "note": "Phương án thay thế là giữ máy trên tranh. Tránh mọi hình ảnh nguy hiểm."
+  },
+  {
+    "id": "05E",
+    "ch": "K",
+    "name": "Chuông lại reo",
+    "place": "Nhà Thảo",
+    "mode": "Kết thúc",
+    "camera": "Cận cổ tay trên chăn ấm",
+    "duration": 3,
+    "beats": [
+      "Vòng bạc nằm sát nếp len.",
+      "Các ngón duỗi, xoay hạt chuông.",
+      "Thảo ngồi dậy, ôm tranh.",
+      "Chuông reo khi em vẫy tay."
+    ],
+    "motion": "raise",
+    "prop": "bell",
+    "cue": "Hai tiếng bạc trong, ngắt rồi mới cắt sang Khải.",
+    "fx": "Ánh ấm lên nhẹ theo cánh tay.",
+    "enter": "Mệnh Nối Mệnh. Thảo qua cơn.",
+    "next": [],
+    "src": "CT §8 · HS Thảo",
+    "note": "Đề xuất chỉ quay tay. Khăn vẫn che gáy, vòng lặp còn."
+  },
+  {
+    "id": "05F",
+    "ch": "K",
+    "name": "Khăn vẫn che dấu cũ",
+    "place": "Nhà Thảo",
+    "mode": "Kết thúc",
+    "camera": "Cận vai sau, tách hẳn cảnh nhà tổ",
+    "duration": 3.4,
+    "beats": [
+      "Bàn tay em giữ mép khăn.",
+      "Em nghiêng đầu, khăn xê rất nhẹ.",
+      "Lộ dấu giọt nước bên gáy trái.",
+      "Khăn phủ lại. Dừng ở tiếng chuông."
+    ],
+    "motion": "turn",
+    "prop": "thread",
+    "cue": "Chỉ tiếng len và chuông, cắt hẳn âm cháy.",
+    "fx": "Da sáng sạch, dấu bớt phẳng, không phát sáng.",
+    "enter": "Hỏa Thiêu Âm Trạch. Bé ở nhà riêng an toàn.",
+    "next": [],
+    "src": "CT §8 · MP 05",
+    "note": "Dấu vẫn còn. Không kết luận chu kỳ sau."
+  },
+  {
+    "id": "05G",
+    "ch": "K",
+    "name": "Bớt nhạt khi trời sáng",
+    "place": "Nhà Thảo",
+    "mode": "Kết thúc",
+    "camera": "Cận cùng góc sau vai như nhánh Hỏa Thiêu",
+    "duration": 4.2,
+    "beats": [
+      "Thảo mở mắt, nhấc bàn tay.",
+      "Khăn xê về vai, hé gáy trái.",
+      "Dấu giọt nước nhạt dần theo hơi thở.",
+      "Em kéo khăn lại, tay mở tờ tranh."
+    ],
+    "motion": "fade",
+    "prop": "drawing",
+    "cue": "Thở nhẹ, một tiếng chuông khi kéo khăn.",
+    "fx": "Giảm sắc bớt, giữ da ổn định dưới ánh sớm.",
+    "enter": "Nghịch Trận hoàn tất, Thảo hạ sốt.",
+    "next": [],
+    "src": "CT §8 · MP 05",
+    "note": "Hình trực tiếp là gợi ý duyệt. Không để lộ bớt ở mặt trước."
+  },
+  {
+    "id": "06A",
+    "ch": "5",
+    "name": "Vết cào qua miệng",
+    "place": "Gian Giữa · Gian Thờ",
+    "mode": "Vật chứng",
+    "camera": "POV, từ gia phả lên chân dung thờ",
+    "duration": 3.2,
+    "beats": [
+      "Họ tên Tước nằm đầu nhánh gia phả.",
+      "Nâng mắt lên khăn xếp trong chân dung.",
+      "Dải sáng cắt ngang ba chòm râu.",
+      "Sơn tróc đúng miệng người đang ngẩng cằm."
+    ],
+    "motion": "look",
+    "prop": "photo",
+    "cue": "Tiếng bìa giấy chạm án rồi lặng.",
+    "fx": "Bụi vàng bám rãnh cào, chân dung bất động.",
+    "enter": "Xem ảnh tổ bên hương án.",
+    "next": [
+      [
+        "06B",
+        "Mở gia phả"
+      ],
+      [
+        "06C",
+        "Vào ký ức quan tài"
+      ]
+    ],
+    "src": "NV §3 · KT (40)",
+    "note": "Vết cào đi trước tiếng gọi sai tên."
+  },
+  {
+    "id": "06B",
+    "ch": "5",
+    "name": "Chọn tên dưới gậy mun",
+    "place": "Gian Giữa · Gian Thờ",
+    "mode": "Đề xuất",
+    "camera": "Góc thấp nhìn ngang mặt án, chỉ thấy tay",
+    "duration": 3.6,
+    "beats": [
+      "Tay trái cụ ép gia phả bên sườn.",
+      "Tay phải nhấc gậy một gang.",
+      "Gậy nện sàn, cụ chỉ tên Tín.",
+      "Cằm giữ cao khi truyền lệnh."
+    ],
+    "motion": "tap",
+    "prop": "cane",
+    "cue": "Một tiếng gậy chắc trước giọng vang, xưng “ta”.",
+    "fx": "Gỗ mới, ánh dầu lạc vàng của tháng Sáu 1906.",
+    "enter": "Nếu dựng lớp hồi tưởng khi đọc gia phả.",
+    "next": [
+      [
+        "06C",
+        "Cắt tới đêm 14 tháng Bảy"
+      ]
+    ],
+    "src": "CT §4 · HS Tước · MP 06",
+    "note": "Nghiên cứu dáng ra lệnh. Trong bản chính có thể chỉ giữ chân dung và tiếng gậy."
+  },
+  {
+    "id": "06C",
+    "ch": "5",
+    "name": "Gọi con qua nắp lim",
+    "place": "Huyết Huyệt",
+    "mode": "Âm thanh",
+    "camera": "POV Hào dưới nắp, giữ máy sát thớ gỗ",
+    "duration": 4.8,
+    "beats": [
+      "Khe nắp cắt một đường sáng mỏng.",
+      "Một tiếng gậy bên ngoài dứt khoát.",
+      "Tước gọi “Tín” khi Hào gõ đáp.",
+      "Búa giáng, đường sáng co lại rồi tắt."
+    ],
+    "motion": "tap",
+    "prop": "hammer",
+    "cue": "Giọng trầm truyền qua gỗ, móng tay nhỏ hơn búa.",
+    "fx": "Bụi gỗ rơi sau từng nhát. Không lộ mặt cha.",
+    "enter": "Hào gõ trong ký ức ở quan tài.",
+    "next": [
+      [
+        "06D",
+        "Đối chiếu dấu gáy sáng hôm sau"
+      ]
+    ],
+    "src": "CT §4,7 · NV §3 · GP §6",
+    "note": "Tước tự đóng đinh. Để nghe rõ tên bị gọi sai trước nhát búa."
+  },
+  {
+    "id": "06D",
+    "ch": "5",
+    "name": "Lần đầu cụ cúi đầu",
+    "place": "Gian Giữa · Gian Thờ",
+    "mode": "Đề xuất",
+    "camera": "Qua bờ vai người con, nét vào tay nắm gậy",
+    "duration": 4.8,
+    "beats": [
+      "Cằm Tước vẫn cao trên ba chòm râu.",
+      "Dấu gáy trái của người sống ló qua tóc.",
+      "Cụ siết gậy. Cằm hạ lần đầu.",
+      "Mắt rời gáy, nhìn về Cột Cái."
+    ],
+    "motion": "bow",
+    "prop": "cane",
+    "cue": "Gậy trượt, cụ nuốt khan thay cho lời gọi.",
+    "fx": "Vôi ngà 1906 phản sáng sớm ngày 15.",
+    "enter": "Nếu nối hồi tưởng sau ký ức quan tài.",
+    "next": [
+      [
+        "06E",
+        "Chuyển sang dòng gia phả sai"
+      ]
+    ],
+    "src": "CT §4 · HS Tước",
+    "note": "Cúi đầu đúng lúc hiểu đã chôn nhầm Hào. Không tiết lộ trước chương 4."
+  },
+  {
+    "id": "06E",
+    "ch": "5",
+    "name": "Đổi tên trong gia phả",
+    "place": "Gian Giữa · Gian Thờ",
+    "mode": "Vật chứng",
+    "camera": "Cận giấy cháy dở chồng lên bài vị",
+    "duration": 3.8,
+    "beats": [
+      "Minh lật về trang song sinh.",
+      "Dòng ghi Tín mất được đưa vào nét.",
+      "Mép giấy che chữ ký “Hào” nghiêng trái.",
+      "Dịch giấy, đối chiếu với nét khắc của Tín."
+    ],
+    "motion": "write",
+    "prop": "letter",
+    "cue": "Mép giấy khô sột soạt, dư âm gậy tắt.",
+    "fx": "Chỉ rọi cạnh chữ, giữ mép cháy tối.",
+    "enter": "Đối chiếu gia phả và vật chứng ở gian thờ.",
+    "next": [],
+    "src": "CT §4 · NV §3 · KT (39,40)",
+    "note": "Gợi việc bịt đầu mối qua hồ sơ giả. Chưa xác định người cầm bút."
+  },
+  {
+    "id": "07A",
+    "ch": "3",
+    "name": "Móng út trên mặt bàn",
+    "place": "Gian Tả",
+    "mode": "Ký ức",
+    "camera": "Từ tầm mắt Cẩn xuống bàn tay phải",
+    "duration": 2.8,
+    "beats": [
+      "Tay trái Hào giữ sau lưng.",
+      "Cổ tay phải ngửa, nhẫn ngọc bắt sáng.",
+      "Móng út gõ hai nhịp thưa lên gỗ.",
+      "Khóe môi nhếch, cằm hất lên."
+    ],
+    "motion": "tap",
+    "prop": "ring",
+    "cue": "Hai tiếng mảnh, nhịp sau nặng hơn. Lưu nhịp cho Quỷ Trùng.",
+    "fx": "Ánh lạc xuyên ngọc xanh, áo lụa mỡ gà.",
+    "enter": "Nhìn bàn tay Hào trong ký ức Cẩn.",
+    "next": [
+      [
+        "07B",
+        "Cẩn hiểu vì sao Lụa yếu đi"
+      ]
+    ],
+    "src": "HS Hào · MP 07 · NV §3",
+    "note": "Dùng cùng nhịp với dạng quỷ. Không thêm dấu ở gáy."
+  },
+  {
+    "id": "07B",
+    "ch": "3",
+    "name": "Giấu bàn tay bên bát",
+    "place": "Gian Tả",
+    "mode": "Ký ức",
+    "camera": "Đặc tả vành bát qua khoảng hở tay áo",
+    "duration": 3.8,
+    "beats": [
+      "Bát sứ nằm giữa hai người.",
+      "Ống tay lụa của Hào che khuất miệng bát.",
+      "Nhẫn xanh lộ khi anh rút tay.",
+      "Nụ cười tắt lúc Cẩn ngẩng lên."
+    ],
+    "motion": "hide",
+    "prop": "bowl",
+    "cue": "Đáy bát rê trên gỗ, móng chạm sứ.",
+    "fx": "Giữ vùng kín sau tay áo tối, mặt thuốc hắt vàng.",
+    "enter": "Cẩn bắt mạch Lụa, nhận ra việc đầu độc.",
+    "next": [
+      [
+        "07C",
+        "Sự thật vụ tráo bát đã rõ"
+      ]
+    ],
+    "src": "CT §4,7 · NV §3",
+    "note": "Minh chứng qua ánh mắt và nhẫn. Ở chương 3 người chơi vẫn tin Hào sống."
+  },
+  {
+    "id": "07C",
+    "ch": "5",
+    "name": "Bát thuốc đổi chỗ",
+    "place": "Buồng Thêu",
+    "mode": "Đề xuất",
+    "camera": "Nghiêng phía bàn, tránh trục nhìn của Mận",
+    "duration": 4,
+    "beats": [
+      "Hào say, khuỷu tay chòng chành.",
+      "Bát mới thế vào đúng quầng nước cũ.",
+      "Anh cầm bát, ngón đeo nhẫn lỡ nhịp.",
+      "Đầu cúi xuống. Cắt khi tay buông."
+    ],
+    "motion": "fall",
+    "prop": "bowl",
+    "cue": "Tiếng bát chạm nhẹ, thoi dệt dừng.",
+    "fx": "Lụa mỡ gà dưới đèn dầu, cắt trước khi thay áo.",
+    "enter": "Hồi dựng sau khi biết người bị chôn là ai.",
+    "next": [
+      [
+        "07D",
+        "Đặt góc máy vào trong quan tài"
+      ]
+    ],
+    "src": "CT §4 · MP 07",
+    "note": "Chỉ dùng khi đã qua cú lật chương 4. Chương 1 Mận chỉ thấy bàn tay và vạt áo."
+  },
+  {
+    "id": "07D",
+    "ch": "5",
+    "name": "Gõ vào mặt trong nắp",
+    "place": "Huyết Huyệt",
+    "mode": "Ký ức",
+    "camera": "POV nằm ngửa, khuôn hẹp sát nắp lim",
+    "duration": 4,
+    "beats": [
+      "Tia sáng men theo vân gỗ.",
+      "Tay phải dò nắp, nhẫn ngọc xoay ngang.",
+      "Ngón út khẽ gõ. Cổ tay nối nhịp.",
+      "Tay dừng khi gậy cha chạm sàn."
+    ],
+    "motion": "tap",
+    "prop": "ring",
+    "cue": "Móng chạm lim như tiếng ở bàn thuốc, giờ sát tai.",
+    "fx": "Một tia sáng trên ngọc rồi tối quanh rìa.",
+    "enter": "Vào ký ức Hào. Giữ phím gõ theo nhịp.",
+    "next": [
+      [
+        "07E",
+        "Nghe Tước gọi “Tín”"
+      ]
+    ],
+    "src": "GP §2,6 · CT §7",
+    "note": "Giữ để gõ, không có nhánh thua. Không lộ toàn thân dưới nắp."
+  },
+  {
+    "id": "07E",
+    "ch": "5",
+    "name": "Gọi cha trong bóng tối",
+    "place": "Huyết Huyệt",
+    "mode": "Ký ức",
+    "camera": "POV cố định, nét buông theo ngón tay",
+    "duration": 4.2,
+    "beats": [
+      "Tay Hào chờ sát nắp.",
+      "Tiếng “Tín” vọng qua ván, ngón co lại.",
+      "Anh gọi cha, giọng nghẹn giữa hơi.",
+      "Tay tuột khỏi sáng. Trở về chiếc quan trống."
+    ],
+    "motion": "weep",
+    "prop": "wood",
+    "cue": "Gọi ngắn và đứt. Đất rơi lấp tiếng người.",
+    "fx": "Đường sáng tắt, đèn bão hiện lại ở năm 2026.",
+    "enter": "Tước gọi sai tên.",
+    "next": [
+      [
+        "07F",
+        "Chọn Mượn Xác"
+      ]
+    ],
+    "src": "NV §3 · CT §7–8",
+    "note": "Ký ức xác nhận tên cần viết. Tránh biến nạn nhân thành người vô tội."
+  },
+  {
+    "id": "07F",
+    "ch": "K",
+    "name": "Gương mặt trong giếng",
+    "place": "Sân Giếng",
+    "mode": "Kết thúc",
+    "camera": "POV Minh cúi ngang miệng giếng",
+    "duration": 4.4,
+    "beats": [
+      "Gợn nước làm nhòe đôi mày Minh.",
+      "Mặt nước phẳng, lộ tóc búi vuốt sáp.",
+      "Hào cười lệch và ngẩng cằm trong nước.",
+      "Tay thật gõ lên thành giếng."
+    ],
+    "motion": "mirror",
+    "prop": "well",
+    "cue": "Lặp nhịp móng trên đá, Khải khẽ gọi “Cụ Tổ”.",
+    "fx": "Dựng phản chiếu Hào dưới lớp gợn, không biến dạng mặt.",
+    "enter": "Đủ ba trang, ký khế ước cho Hào mượn xác.",
+    "next": [],
+    "src": "CT §8 · MP 07",
+    "note": "Hào người với da ấm. Không dùng gương mặt Quỷ Trùng."
+  },
+  {
+    "id": "09A",
+    "ch": "4",
+    "name": "Ho giấu trong tay áo",
+    "place": "Gian Hữu",
+    "mode": "Ký ức",
+    "camera": "POV Tín, thấp ngang chõng",
+    "duration": 2.8,
+    "beats": [
+      "Vai trái trễ, tay phải ôm ngực.",
+      "Tín che miệng bằng tay áo phải.",
+      "Cơn ho làm khung nhìn hạ nhẹ.",
+      "Tay trái quờ tìm điểm tựa."
+    ],
+    "motion": "cough",
+    "prop": "chain",
+    "cue": "Ho nhỏ vào vải, xích reo muộn hơn.",
+    "fx": "Vôi ngà, nếp áo rộng đổ bóng qua tay.",
+    "enter": "Nhập hồn tại chõng số 30 sau băng 4.",
+    "next": [
+      [
+        "09B",
+        "Được gọi là “cậu Hào”"
+      ]
+    ],
+    "src": "NV §3 · MP 09 · GP §6",
+    "note": "Giữ dáng mảnh, vai lệch và tay trái chủ động."
+  },
+  {
+    "id": "09B",
+    "ch": "4",
+    "name": "Chân co theo tầm xích",
+    "place": "Gian Hữu",
+    "mode": "Ký ức",
+    "camera": "POV từ mắt cá lên ghế có gương",
+    "duration": 3.2,
+    "beats": [
+      "Tín nghe gọi tên anh, toan đáp.",
+      "Chân duỗi, vài mắt xích lật.",
+      "Đến tầm neo, đầu gối co theo phản xạ.",
+      "Tay trái vươn qua đầu gối."
+    ],
+    "motion": "pull",
+    "prop": "chain",
+    "cue": "Giọng gọi vọng ngoài vách. Một mắt xích cuối gõ gạch.",
+    "fx": "Ánh dầu bắt từng khuyên sắt rồi dừng.",
+    "enter": "Nghe người ngoài gọi “cậu Hào”.",
+    "next": [
+      [
+        "09C",
+        "Xoay người về mảnh gương"
+      ]
+    ],
+    "src": "NV §3 · KT (30,35)",
+    "note": "Không đuổi bắt. Khóa khoảng vươn trong ký ức để không mắc kẹt."
+  },
+  {
+    "id": "09C",
+    "ch": "4",
+    "name": "Với mảnh gương bằng tay trái",
+    "place": "Gian Hữu",
+    "mode": "Ký ức",
+    "camera": "POV, mép gương ở một phần ba trái",
+    "duration": 3.8,
+    "beats": [
+      "Đầu ngón trái cách mép gương một đốt.",
+      "Tay phải chống chõng, vai trái trườn ra.",
+      "Ngón cái ép lên mặt sau mảnh gương.",
+      "Kéo về ngực, nghiêng qua trái."
+    ],
+    "motion": "left",
+    "prop": "mirror",
+    "cue": "Kính rê nhẹ trên gỗ, xích lắng khi rút tay.",
+    "fx": "Sáng chạy dọc mép, tránh chớp vào mắt.",
+    "enter": "Người chơi đưa tay trái tới mảnh gương.",
+    "next": [
+      [
+        "09D",
+        "Xoay tới góc soi gáy"
+      ],
+      [
+        "09C",
+        "Buông sớm, thử lại"
+      ]
+    ],
+    "src": "GP §6 · CT §7",
+    "note": "Đưa gương trong tầm với của ký ức. Vị trí ghế hiện tại ở xa chõng."
+  },
+  {
+    "id": "09D",
+    "ch": "4",
+    "name": "Dấu sau gáy trái",
+    "place": "Gian Hữu",
+    "mode": "Ký ức",
+    "camera": "Đặc tả phản chiếu sau vai, kiểm tra chiều gương",
+    "duration": 4.2,
+    "beats": [
+      "Tín xoay đầu, tóc xõa trượt sang bên.",
+      "Phản chiếu bắt được một vệt đỏ.",
+      "Giữ yên để thấy giọt nước kéo đuôi.",
+      "Tiếng gọi “Hào” lần nữa. Tín không đáp."
+    ],
+    "motion": "mirror",
+    "prop": "mirror",
+    "cue": "Giữ tiếng thở khàn, hạ xích đến im.",
+    "fx": "Bớt phẳng trên gáy thật bên trái, hiện qua phản chiếu.",
+    "enter": "Đã nắm gương và xoay đúng góc.",
+    "next": [
+      [
+        "09E",
+        "Xem giấy tờ sau 1906"
+      ],
+      [
+        "09F",
+        "Nhặt mảnh gỗ cạnh xích"
+      ]
+    ],
+    "src": "CT §7 · MP 09 · NV §3",
+    "note": "Đây là mốc nhận ra Tín còn sống. Cùng khung mặt Hào, má hóp và da tái."
+  },
+  {
+    "id": "09E",
+    "ch": "4",
+    "name": "Chữ ký mang tên anh",
+    "place": "Gian Hữu",
+    "mode": "Vật chứng",
+    "camera": "Đặc tả giấy tờ, rà dọc độ nghiêng chữ",
+    "duration": 3.4,
+    "beats": [
+      "Một dòng họ tên bị tay áo che nửa.",
+      "Mép vải rời, lộ chữ ký “Hào”.",
+      "Tay trái Tín trong ký ức lướt qua nét ký.",
+      "Giữ góc xiên nét chữ khi hạ giấy."
+    ],
+    "motion": "write",
+    "prop": "letter",
+    "cue": "Sợi giấy cọ ngón, tiếng ho nhỏ trong hồi tưởng.",
+    "fx": "Ánh xiên ấm trên nếp mực cũ.",
+    "enter": "Sau khi biết Tín còn sống, soi lại giấy tờ.",
+    "next": [
+      [
+        "09F",
+        "So nét đinh trên mảnh gỗ"
+      ]
+    ],
+    "src": "NV §3 · CT §4",
+    "note": "Đề xuất cách đối chiếu. Tín phải dùng tên anh suốt ba mươi năm."
+  },
+  {
+    "id": "09F",
+    "ch": "4",
+    "name": "Khắc cách giải bằng đinh",
+    "place": "Gian Hữu",
+    "mode": "Vật chứng",
+    "camera": "Sát chân chõng, rọi ngang rãnh khắc",
+    "duration": 4.4,
+    "beats": [
+      "Mảnh ván kẹt cạnh chân chõng.",
+      "Rọi xiên, lộ nét đinh chéo tay trái.",
+      "Lần theo tên thật, thứ tự thắp và dập.",
+      "Nét cuối dừng ở mốc 1936."
+    ],
+    "motion": "write",
+    "prop": "wood",
+    "cue": "Tiếng đinh rê gỗ gợi cử động tay trái, không đọc hộ.",
+    "fx": "Bóng trong rãnh kéo dài theo hướng đèn.",
+    "enter": "Nhặt tùy chọn mảnh gỗ số 32 trước khi mở cửa sập.",
+    "next": [
+      [
+        "09G",
+        "Đối chiếu bài vị 1936"
+      ]
+    ],
+    "src": "CT §4,6 · NV §3 · KT (32)",
+    "note": "Nét khắc do Tín 52 tuổi để lại. Không dùng khuôn mặt 22 tuổi cho năm 1936."
+  },
+  {
+    "id": "09G",
+    "ch": "5",
+    "name": "Tự xuống Huyệt năm 1936",
+    "place": "Gian Giữa · Gian Thờ",
+    "mode": "Vật chứng",
+    "camera": "Cận bài vị đầu, hạ trục máy về cửa sập",
+    "duration": 4,
+    "beats": [
+      "Minh tách ba bài vị trơn.",
+      "Năm 1936 khớp ngày trên mảnh gỗ.",
+      "Bóng người rời nền ván trong liên tưởng.",
+      "Trục máy dừng ở vòng kéo cửa sập."
+    ],
+    "motion": "fade",
+    "prop": "tablet",
+    "cue": "Tiếng chân chậm lùi xuống, ngắt trước tiếng xích.",
+    "fx": "Trăng lạnh nối gỗ trơn với mép sắt.",
+    "enter": "Xem bài vị thứ nhất sau khi đọc mảnh khắc.",
+    "next": [],
+    "src": "CT §4,7 · KT (39,43)",
+    "note": "Tín tự xuống trả nợ. Cửa vẫn đóng tới khi xác nhận điểm không quay lại."
+  },
+  {
+    "id": "11A",
+    "ch": "1",
+    "name": "Bàn tay đưa trâm",
+    "place": "Chái Tây",
+    "mode": "Trực diện",
+    "camera": "POV Minh, nhìn chéo vào miệng chum",
+    "duration": 2.8,
+    "beats": [
+      "Hạt gạo lăn về một hõm nhỏ.",
+      "Một bàn tay sạch phủ bụi gạo nhô lên.",
+      "Đầu ngón chạm cổ tay Minh, dẫn về hoa mận.",
+      "Bàn tay rút, cây trâm nằm lại."
+    ],
+    "motion": "offer",
+    "prop": "pin",
+    "cue": "Gạo xô mạnh rồi rơi lách tách. Trâm chạm vành sành.",
+    "fx": "Ánh bạc trên bột gạo, gỗ trâm màu mật.",
+    "enter": "Cạy đủ năm đinh, Minh đưa tay vào chum.",
+    "next": [
+      [
+        "11B",
+        "Thắp hương trước di vật"
+      ]
+    ],
+    "src": "NV §3 · HS Mận · GP §7",
+    "note": "Chỉ thấy bàn tay đưa vật. Giữ da lành, không lực siết."
+  },
+  {
+    "id": "11B",
+    "ch": "1",
+    "name": "Vo gạo trước bếp",
+    "place": "Chái Tây",
+    "mode": "Ký ức",
+    "camera": "POV Mận thấp hơn mắt Minh, nhìn xuống rá",
+    "duration": 3.4,
+    "beats": [
+      "Hai tay đỡ vành rá ngang bụng.",
+      "Mận xoay cổ tay, gạo dạt thành vòng.",
+      "Nghiêng rá cho nước rút, chạm vành bếp.",
+      "Thả tay phải, chùi vào vạt áo vá."
+    ],
+    "motion": "hold",
+    "prop": "rice",
+    "cue": "Tre ướt kêu mềm, nước nhỏ xuống sân bếp.",
+    "fx": "Dầu lạc nhuộm vàng vôi ngà và gỗ mới năm 1906.",
+    "enter": "Bắt đầu ký ức Mận.",
+    "next": [
+      [
+        "11C",
+        "Nghe tiếng guốc tới gần"
+      ]
+    ],
+    "src": "HS Mận · MP 11 · NV §3",
+    "note": "Giữ nhịp lao động bình thường để người chơi nhận bàn tay vừa trao trâm."
+  },
+  {
+    "id": "11C",
+    "ch": "1",
+    "name": "Đi nép dọc vách",
+    "place": "Chái Tây",
+    "mode": "Ký ức",
+    "camera": "POV sát vách, tầm mắt hạ theo đầu gối",
+    "duration": 3.6,
+    "beats": [
+      "Mận đặt rá xuống, khép hai khuỷu.",
+      "Áp vai vá vải sát gỗ, nhón chân.",
+      "Đi khom qua vệt đèn, tránh mảnh sành.",
+      "Tay dò khe giữa hai tấm ván."
+    ],
+    "motion": "crouch",
+    "prop": "lantern",
+    "cue": "Guốc lệch nhịp, chân trần gần như không tiếng.",
+    "fx": "Quầng đèn lồng quét ngang vách ở xa.",
+    "enter": "Lão Quản Gia vào bếp, chưa thấy khe.",
+    "next": [
+      [
+        "11D",
+        "Lọt bên tai trái lão"
+      ],
+      [
+        "11E",
+        "Dẫm sành hoặc bị đèn quét"
+      ]
+    ],
+    "src": "GP §5–6 · NV §3",
+    "note": "Vai thu gọn sát vách. Không cầm cả rá khi đi nấp."
+  },
+  {
+    "id": "11D",
+    "ch": "1",
+    "name": "Nhìn qua khe ván",
+    "place": "Chái Tây",
+    "mode": "Ký ức",
+    "camera": "Khe dọc chỉ mở tới bàn tay và vạt áo",
+    "duration": 3.6,
+    "beats": [
+      "Mận chạm tay lên ván để giữ thăng bằng.",
+      "Một bàn tay đầu ngón dính phẩm lướt qua.",
+      "Tay Mợ Hai kéo vạt áo phủ người khuất mặt.",
+      "Guốc khựng. Mận lùi khỏi khe."
+    ],
+    "motion": "look",
+    "prop": "thread",
+    "cue": "Lụa sột soạt, Mận chặn tiếng thì thầm.",
+    "fx": "Nét dừng ở phẩm nhuộm và đường chỉ, che kín mặt người mặc.",
+    "enter": "Mận sống đủ lâu để tới khe ván.",
+    "next": [
+      [
+        "11G",
+        "Đã thấy động tác khoác áo"
+      ]
+    ],
+    "src": "CT §4,7 · GP §6 · MP 11",
+    "note": "Khóa thông tin ở bàn tay và vạt vải. Không lộ nhẫn, bớt hay danh tính."
+  },
+  {
+    "id": "11E",
+    "ch": "1",
+    "name": "Lách qua phía tai điếc",
+    "place": "Chái Tây",
+    "mode": "Ký ức",
+    "camera": "POV thấp, lia theo đường tránh kệ tre",
+    "duration": 2.8,
+    "beats": [
+      "Ánh đèn xoay về tiếng sành.",
+      "Mận co tay chạy một quãng ngắn.",
+      "Đổi hướng sang phía trái của lão.",
+      "Hạ gối khuất sau chạn."
+    ],
+    "motion": "run",
+    "prop": "lantern",
+    "cue": "Guốc dồn theo bước đuổi 2,4 m/s. Hơi thở của Mận ngắn dần.",
+    "fx": "Vệt vàng quét qua chỗ vừa bỏ trống.",
+    "enter": "Bị phát hiện trước khi thấy tay áo.",
+    "next": [
+      [
+        "11F",
+        "Vào chỗ nấp"
+      ],
+      [
+        "11C",
+        "Bị phát hiện sớm, trở lại điểm lưu"
+      ]
+    ],
+    "src": "GP §5,6,8 · HS Mận",
+    "note": "Cắt về điểm lưu trước tiếp xúc. Giữ rõ phía trái của lão khi đổi trục."
+  },
+  {
+    "id": "11F",
+    "ch": "1",
+    "name": "Nín thở sau chạn",
+    "place": "Chái Tây",
+    "mode": "Ký ức",
+    "camera": "Tĩnh sát chân chạn, chỉ thấy vệt đèn",
+    "duration": 4.2,
+    "beats": [
+      "Một tay Mận ôm miệng, tay kia chống nền.",
+      "Lồng ngực dừng. Vệt đèn chậm lại.",
+      "Guốc đổi hướng, khoảng sáng thu hẹp.",
+      "Tay buông, thở ra khi lão đi qua."
+    ],
+    "motion": "hide",
+    "prop": "jar",
+    "cue": "Hạ hơi thở, cho phụ đề báo hướng tiếng guốc.",
+    "fx": "Ánh giấy dầu hắt qua nan tre rồi tắt.",
+    "enter": "Đã khuất tầm nhìn sau chạn hoặc chum rỗng.",
+    "next": [
+      [
+        "11D",
+        "Lối tới khe đã trống"
+      ],
+      [
+        "11E",
+        "Bị nghe thấy"
+      ]
+    ],
+    "src": "GP §2,5,8 · KT Chái Tây",
+    "note": "Cho giữ phím hoặc tắt thử thách nín thở. Không lục cùng một chỗ hai lần liền."
+  },
+  {
+    "id": "11G",
+    "ch": "1",
+    "name": "Khe sáng khép lại",
+    "place": "Chái Tây",
+    "mode": "Ký ức",
+    "camera": "Cắt sang tĩnh vật trước khi lão đến",
+    "duration": 3.8,
+    "beats": [
+      "Mận rời khe, dải sáng trên vách trống.",
+      "Cắt sang rá gạo đặt cạnh bếp.",
+      "Tiếng nắp khép ngoài hình. Rá dừng lắc.",
+      "Khớp cắt sang trâm trong tay Minh."
+    ],
+    "motion": "fade",
+    "prop": "pin",
+    "cue": "Guốc dừng, gỗ chạm sành rồi chỉ còn tiếng hạt rơi.",
+    "fx": "Từ bếp ấm năm 1906 sang viền đèn bão năm 2026.",
+    "enter": "Đã thấy tay áo, đến đoạn kết bắt buộc của ký ức.",
+    "next": [],
+    "src": "GP §6 · CT §7 · MP 11",
+    "note": "Lược toàn bộ cảnh bạo lực. Hoàn tất ký ức, không phạt người chơi."
+  },
+  {
+    "id": "12A",
+    "ch": "3",
+    "name": "Cân thuốc theo lệnh",
+    "place": "Gian Tả",
+    "mode": "Ký ức",
+    "camera": "POV Cẩn, cân ngang mắt trước bếp",
+    "duration": 3.8,
+    "beats": [
+      "Cẩn nâng đòn cân ngang tầm kính.",
+      "Tay phải nhích quả cân từng nấc.",
+      "Đĩa dừng ngang khi lệnh gọi tên Tín vang lên.",
+      "Tay khựng lâu hơn cần thiết."
+    ],
+    "motion": "raise",
+    "prop": "scale",
+    "cue": "Quả cân chạm đồng, tiếng ra lệnh từ ngoài khung.",
+    "fx": "Than hồng dưới siêu, gỗ lim còn sáng.",
+    "enter": "Thắp hương trước cân tiểu ly số 25.",
+    "next": [
+      [
+        "12B",
+        "Nhận lệnh sắc thuốc"
+      ]
+    ],
+    "src": "CT §7 · GP §6 · HS Cẩn",
+    "note": "Ký ức lúc sống, môi chưa có chỉ. Tách bát bị ép sắc khỏi toa phá trận."
+  },
+  {
+    "id": "12B",
+    "ch": "3",
+    "name": "Rót bát thuốc bất đắc dĩ",
+    "place": "Gian Tả",
+    "mode": "Ký ức",
+    "camera": "Cận từ quai siêu xuống đáy bát",
+    "duration": 3.6,
+    "beats": [
+      "Tay giữ quai qua miếng vải gấp.",
+      "Cẩn nghiêng siêu, dòng chảy ngập đáy.",
+      "Tay trái đỡ bát, ngón cái đè sát viền.",
+      "Đẩy bát qua bàn, đầu ngón rút sau cùng."
+    ],
+    "motion": "offer",
+    "prop": "bowl",
+    "cue": "Siêu sôi, đáy bát dừng trên gỗ.",
+    "fx": "Hơi nước làm mờ gọng kính một nhịp.",
+    "enter": "Sau khi cân, buộc phải giao bát thuốc.",
+    "next": [
+      [
+        "12C",
+        "Gợi lại lần bắt mạch Lụa"
+      ]
+    ],
+    "src": "CT §4,7 · NV §3",
+    "note": "Không cho thấy người nhận uống. Danh tính người bị chôn vẫn kín."
+  },
+  {
+    "id": "12C",
+    "ch": "3",
+    "name": "Bắt mạch ba ngón",
+    "place": "Gian Tả",
+    "mode": "Ký ức",
+    "camera": "POV Cẩn, cận cổ tay Lụa trên bàn",
+    "duration": 4.2,
+    "beats": [
+      "Lụa đặt cổ tay dưới tay áo nâu.",
+      "Ba ngón phải của Cẩn chạm lần lượt.",
+      "Ông giữ yên hai nhịp, mắt chuyển về bát.",
+      "Ngón trỏ rời mạch sau cùng."
+    ],
+    "motion": "reach",
+    "prop": "medicine",
+    "cue": "Hai nhịp trầm, xa hơn là móng út trên bàn.",
+    "fx": "Dải nắng ấm trên bàn sạch báo hồi ức sớm hơn.",
+    "enter": "Liên tưởng về lần khám đầu năm 1906.",
+    "next": [
+      [
+        "12D",
+        "Nhận ra Hào đã đầu độc Lụa"
+      ]
+    ],
+    "src": "CT §4,7 · NV §3 · MP 12",
+    "note": "Lần khám xảy ra trước lúc bị ép sắc thuốc. Tách hai thời điểm bằng ánh sáng."
+  },
+  {
+    "id": "12D",
+    "ch": "3",
+    "name": "Vuốt râu rồi bỏ dở câu",
+    "place": "Gian Tả",
+    "mode": "Ký ức",
+    "camera": "Từ tay phải rời râu hạ thẳng xuống giấy",
+    "duration": 4,
+    "beats": [
+      "Ngón tay dừng giữa chòm râu bạc.",
+      "Cẩn muốn nói, đổi ý khi nghe mõ.",
+      "Chuyển về án thư, ghi “bát ấy không đến đúng…”",
+      "Nét cuối kéo dài khi tiếng mõ ngừng."
+    ],
+    "motion": "write",
+    "prop": "letter",
+    "cue": "Vải tay áo sượt râu, đầu bút ráp giấy, mõ tắt.",
+    "fx": "Bóng tay cắt qua dòng mực chưa kịp khô.",
+    "enter": "Trở về án thư sau khi nhận ra điều bất thường.",
+    "next": [
+      [
+        "12E",
+        "Lộ vị trí"
+      ],
+      [
+        "12F",
+        "Đã ở cạnh nghiên"
+      ]
+    ],
+    "src": "NV §3 · CT §7 · BT B3-06",
+    "note": "Dừng đúng câu dang dở, không nói tên người đã uống."
+  },
+  {
+    "id": "12E",
+    "ch": "3",
+    "name": "Vòng sập giữ toa",
+    "place": "Gian Tả",
+    "mode": "Ký ức",
+    "camera": "POV chạy men thành sập, mắt hướng tủ chè",
+    "duration": 3.2,
+    "beats": [
+      "Cẩn ép toa sát ngực bằng tay trái.",
+      "Dồn chân, rẽ qua góc sập gụ.",
+      "Hạ vai sau tủ chè để cắt tầm nhìn.",
+      "Chờ tiếng tụng trở lại rồi nhìn về án."
+    ],
+    "motion": "run",
+    "prop": "letter",
+    "cue": "Mõ dồn khi bị đuổi, khi ngừng tụng là lúc lão nghe.",
+    "fx": "Bóng sập cao ngang gối, cạnh tủ ló tia xà cừ.",
+    "enter": "Thầy Bảy phát hiện trước khi giấu toa.",
+    "next": [
+      [
+        "12F",
+        "Cắt được đường đuổi"
+      ],
+      [
+        "12E",
+        "Bị bắt sớm, tải lại điểm lưu"
+      ]
+    ],
+    "src": "GP §5,6,8 · KT (24,27)",
+    "note": "Kẻ đuổi 2,7 m/s. Bị bắt sớm không sinh toa ở hiện tại."
+  },
+  {
+    "id": "12F",
+    "ch": "3",
+    "name": "Giấu toa dưới nghiên",
+    "place": "Gian Tả",
+    "mode": "Ký ức",
+    "camera": "Góc chếch ngang đáy nghiên số 26",
+    "duration": 3.4,
+    "beats": [
+      "Cẩn tì cổ tay lên mép án.",
+      "Nâng nghiêng một cạnh nghiên đá.",
+      "Đẩy hết góc giấy vào gầm.",
+      "Hạ nghiên, rút tay sau tiếng cộc."
+    ],
+    "motion": "hide",
+    "prop": "letter",
+    "cue": "Giấy sượt mặt án. Tiếng đá đặt xuống xác nhận đã giấu.",
+    "fx": "Mép giấy biến mất, mực sóng nhẹ trên mặt nghiên.",
+    "enter": "Đã có toa và tiếp cận được án thư.",
+    "next": [
+      [
+        "12G",
+        "Nghiên hạ kín"
+      ],
+      [
+        "12E",
+        "Bị ngắt trước khi đặt xong"
+      ]
+    ],
+    "src": "GP §6 · KT (26)",
+    "note": "Tiếng cộc xác nhận toa đã giấu kín. Minh lấy được toa khi trở về hiện tại."
+  },
+  {
+    "id": "12G",
+    "ch": "3",
+    "name": "Lời nói mắc trong chỉ",
+    "place": "Gian Tả",
+    "mode": "Ký ức",
+    "camera": "Từ góc án sang bóng đổ trên vách",
+    "duration": 3.8,
+    "beats": [
+      "Bóng Thầy Bảy chặn lối ra.",
+      "Chỉ đỏ kéo một đường ngang vách.",
+      "Kính tròn rời tay Cẩn, xoay trên án.",
+      "Giọng nghẹn lại, vách cũ hiện ra."
+    ],
+    "motion": "fade",
+    "prop": "thread",
+    "cue": "Chỉ căng, gọng kính rung, lời vỡ thành tiếng ú ớ.",
+    "fx": "Khớp cắt vôi ngà sang tường bong năm 2026.",
+    "enter": "Thầy Bảy bắt được Cẩn sau khi toa đã an toàn.",
+    "next": [
+      [
+        "12H",
+        "Minh trở lại tủ thuốc"
+      ]
+    ],
+    "src": "CT §7 · HS Cẩn · MP 12",
+    "note": "Chỉ gợi việc bị khâu miệng bằng bóng và âm thanh. Không quay cận vết khâu."
+  },
+  {
+    "id": "12H",
+    "ch": "3",
+    "name": "Chỉ đúng ngăn thuốc",
+    "place": "Gian Tả",
+    "mode": "Hậu cảnh",
+    "camera": "Cận tay nắm đồng, nét lùi về bóng người",
+    "duration": 3.8,
+    "beats": [
+      "Minh nhìn dãy tủ sáu hàng.",
+      "Bóng kính tròn hiện mờ trong khe.",
+      "Ngón trỏ Cẩn hướng về ngăn có bột vương.",
+      "Giữ hướng chỉ rồi rút khỏi khe."
+    ],
+    "motion": "point",
+    "prop": "medicine",
+    "cue": "Một tiếng ú ớ. Mở ngăn bùa chỉ nghe nấc.",
+    "fx": "Ánh xanh rất nhẹ tại tay nắm, môi chỉ là nét đỏ mờ.",
+    "enter": "Đã lấy toa ở hiện tại, nhìn tủ số 23.",
+    "next": [
+      [
+        "12H",
+        "Còn vị cần tìm"
+      ]
+    ],
+    "src": "NV §3 · GP §4,7 · MP 12",
+    "note": "Hướng chỉ khớp một trong năm ngăn đúng. Không làm cú hù ở ngăn sai."
+  },
+  {
+    "id": "15A",
+    "ch": "5",
+    "name": "Người truyền lệ",
+    "place": "Gian Giữa · Gian Thờ",
+    "mode": "Vật chứng",
+    "camera": "Cận ảnh thờ đen trắng cạnh gia phả",
+    "duration": 3.4,
+    "beats": [
+      "Bìa gia phả mở ở nhánh Tín.",
+      "Minh lần tay đến tên Công Phúc.",
+      "Dịch nét sang gương mặt khắc khổ trong ảnh.",
+      "Đường viền hàm gợi lại người bị xích."
+    ],
+    "motion": "look",
+    "prop": "photo",
+    "cue": "Mép giấy chạm chân khung gỗ.",
+    "fx": "Ảnh bạc màu, ánh vàng chỉ ở gờ khung.",
+    "enter": "Xem nhánh gia phả có tên người con sinh năm 1908.",
+    "next": [],
+    "src": "NV §4 · CT §4",
+    "note": "Chỉ dùng ảnh thờ. Vị trí đặt cạnh gia phả là gợi ý."
+  },
+  {
+    "id": "16A",
+    "ch": "5",
+    "name": "Dấu mốc năm 1966",
+    "place": "Gian Giữa · Gian Thờ",
+    "mode": "Vật chứng",
+    "camera": "Ngang bài vị thứ hai, chuyển nét sang ảnh",
+    "duration": 3.6,
+    "beats": [
+      "Ba mốc thời gian nằm cạnh nhau.",
+      "Ánh đèn dừng ở năm 1966.",
+      "Ảnh cô gái kẹp tóc, cổ áo cao hiện rõ.",
+      "Hạ ảnh, giữ khoảng cách ba mươi năm."
+    ],
+    "motion": "hold",
+    "prop": "photo",
+    "cue": "Gỗ trượt ngắn trên hương án, không lồng giọng.",
+    "fx": "Ảnh đơn sắc, cổ áo che trọn gáy.",
+    "enter": "Kiểm tra bài vị vô danh năm 1966.",
+    "next": [],
+    "src": "NV §4 · CT §4 · KT (39)",
+    "note": "Sen chỉ có ảnh. Không vẽ thêm bớt, giữ bài vị vô danh."
+  },
+  {
+    "id": "17A",
+    "ch": "0",
+    "name": "Đường chỉ của mẹ",
+    "place": "Sân Giếng",
+    "mode": "Âm thanh",
+    "camera": "POV, nhìn xuống túi bên hông phải",
+    "duration": 3.8,
+    "beats": [
+      "Minh hạ thư xuống miệng túi.",
+      "Giọng mẹ vang từ tin nhắn thoại.",
+      "Ngón cái lần đường chỉ khâu tay.",
+      "Ảnh cha trượt vào sát nẹp vải."
+    ],
+    "motion": "hold",
+    "prop": "thread",
+    "cue": "Giọng qua loa nhỏ lẫn tiếng mưa trên áo khoác.",
+    "fx": "Đèn trái hắt ấm lên hoa văn thổ cẩm.",
+    "enter": "Nếu Minh mở tin nhắn trước khi vào nhà.",
+    "next": [],
+    "src": "NV §2,4 · MP 01",
+    "note": "Mẹ tin Hưng bỏ đi. Không thêm khuôn mặt, lời giải hay thông tin từ băng 5."
+  }
+]

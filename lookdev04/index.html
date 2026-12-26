@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ngũ Gian Âm Trạch • Đối chiếu hai cảnh 04</title>
+<link rel="stylesheet" href="review.css">
+<script src="evidence.js" defer></script>
+<script src="review.js" defer></script>
+</head>
+<body>
+<main>
+ <section id="proof">
+  <header><div><span class="kicker">NGŨ GIAN ÂM TRẠCH &nbsp; / &nbsp; THỬ NGHIỆM 04</span>
+   <h1>Đối chiếu hai cảnh 3D</h1></div>
+   <div class="meta">Chrome WebGL &nbsp; · &nbsp; 1344 × 756<br>Chọn một ảnh để kéo so sánh</div>
+  </header>
+  <div class="grid labels" aria-hidden="true"><span>Concept gốc</span><span>Bản 03</span><span class="current">Bản 04 &nbsp; · &nbsp; WebGL</span></div>
+  <div id="pairs"></div>
+  <div id="stats"></div>
+ </section>
+ <section id="others">
+  <div class="kicker">06 GÓC BỔ SUNG &nbsp; / &nbsp; WEBGL</div>
+  <h2>Chi tiết trong không gian</h2>
+  <div id="angles" class="grid"></div>
+ </section>
+ <section id="fps">
+  <div class="kicker">CHẾ ĐỘ DỄ &nbsp; / &nbsp; GÓC NHÌN NGƯỜI CHƠI</div>
+  <h2>Ánh đèn và giao diện khi chơi</h2>
+  <div id="hud" class="grid"></div>
+  <p>Khung đầu chụp khi vào sân. Hai khung sau dùng cùng vị trí thử trong Gian Giữa ở chương 5. Game dựng tay, đèn và giao diện. Bài kiểm tra tua nhanh quãng đường giữa các điểm tương tác và đặt đèn ở hai trạng thái.</p>
+  <p id="log"></p>
+ </section>
+ <section id="measure">
+  <div class="kicker">ĐO TRÊN ẢNH JPEG &nbsp; / &nbsp; THANG 0 – 255</div>
+  <h2>Độ sáng từng vùng</h2>
+  <div id="tables"></div>
+  <p>Mỗi số là trung vị độ sáng Y trong cùng tọa độ ảnh. Độ lệch tính bằng bản 04 trừ concept. Giá trị gần 0 cho biết độ sáng ở vùng đó gần mẫu. Hình dáng, chất liệu và phân bố ánh sáng vẫn có thể khác.</p>
+  <p>Ảnh đối chiếu giữ góc máy và đèn của lượt đo 03, tắt giao diện và bàn tay. Khi chơi, đèn di chuyển theo tay. Bản 04 giữ khung nhà và đường đi của bản 02, thêm chi tiết 3D và lấy mẫu vân từ các vùng nhỏ trong JPG Gian Giữa theo tọa độ bề mặt.</p>
+  <footer><a href="qa/metrics.json">Số đo gốc</a><a href="qa/shots/loads.json">Camera và vật liệu</a><a href="playtest.json">Nhật ký chơi thử</a><a href="README.md">Cách chạy bản 04</a></footer>
+ </section>
+</main>
+<dialog aria-labelledby="name">
+ <div class="bar"><h2 id="name"></h2><button id="close" aria-label="Đóng ảnh">Đóng &nbsp; ×</button></div>
+ <div class="bar choices"><span>So bản 04 với</span><button id="concept">Concept gốc</button><button id="old">Bản 03</button></div>
+ <div id="stage">
+  <img id="base" alt="Bản 04">
+  <img id="front" alt="">
+  <span class="rule"></span>
+  <input type="range" min="0" max="100" value="50" aria-label="Tỷ lệ hiển thị ảnh đối chiếu">
+ </div>
+ <div class="bar"><a target="_blank" rel="noopener" id="refLink"></a><a target="_blank" rel="noopener" id="fileLink">Ảnh gốc ↗</a></div>
+</dialog>
+</body>
+</html>

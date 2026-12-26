@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đối chiếu hình ảnh · Bản 02 — Ngũ Gian Âm Trạch</title>
+<link rel="icon" href="../sigil.svg">
+<style>
+:root{color-scheme:dark;--bronze:#daae77;--ink:#f1eadb;--muted:#b4b2a8;--line:#383934;--bg:#111414;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 65% 10%,#1a2020,transparent 65%),var(--bg);color:var(--ink);font:15px/1.55 "Segoe UI",Arial,sans-serif}
+header,main{width:min(92%,1480px);margin:auto}
+header,.bar,.tools,.choice,.brand,.sources,.film{display:flex;align-items:center}
+header,.bar{justify-content:space-between;gap:16px}
+header{padding:19px 0;border-bottom:1px solid var(--line)}
+.brand{font:22px var(--serif);gap:14px}
+.brand img{width:28px;height:35px;object-fit:contain}
+a{color:var(--bronze);text-underline-offset:4px}
+header a{text-decoration:none;font-size:14px}
+a:hover{color:#fff3d8;text-decoration:underline}
+button{cursor:pointer;background:none;color:var(--muted);font:inherit;border:0}
+:focus-visible{outline:2px solid #ffcc87;outline-offset:4px}
+main{padding:clamp(20px,3vh,40px) 0;display:grid;grid-template-columns:minmax(0,1fr) clamp(220px,20vw,295px);gap:18px clamp(24px,3vw,48px);grid-template-areas:"bar nav" "viewer nav" "caption nav";align-items:start;grid-template-rows:auto min-content auto}
+.bar{grid-area:bar;flex-wrap:wrap}
+.kicker,.num,.tag{color:var(--bronze);font-size:11px;text-transform:uppercase;letter-spacing:.16em;font-weight:600}
+h1{font:normal clamp(30px,3.2vw,46px)/1.2 var(--serif);margin:6px 0 0}
+.tools{gap:12px;flex-wrap:wrap}
+.choice{border:1px solid #514b41;padding:3px;border-radius:5px}
+.choice button{padding:8px 13px;border-radius:3px;font-size:14px}
+button:hover{color:white;background:#ffffff08}
+.choice [aria-pressed=true]{background:var(--bronze);color:#21190f}
+aside{grid-area:nav}
+aside .kicker{display:block;padding:0 0 12px}
+.film{width:100%;text-align:left;padding:12px 8px 12px 0;gap:14px;border-top:1px solid var(--line);font:19px var(--serif)}
+.film:last-child{border-bottom:1px solid var(--line)}
+.film[aria-pressed=true]{color:#f4d4a1;background:linear-gradient(90deg,#dca96226,transparent);box-shadow:inset 3px 0 var(--bronze)}
+.film img{width:38%;max-width:100%;flex:none;aspect-ratio:1.6;object-fit:cover;margin-left:9px}
+.num{display:block;margin-bottom:4px;font:12px/1.3 "Segoe UI",sans-serif}
+.viewer{grid-area:viewer;display:grid;align-items:center;background:#090c0d;outline:1px solid var(--line);min-height:min(48vh,32vw)}
+#stage{width:min(100%,114vh);margin:auto;display:grid;grid-template-columns:100%;position:relative;--ratio:16/9;--split:50%}
+#stage.portrait{--ratio:3/4;width:min(100%,48vh)}
+#stage.side{width:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#stage.side.portrait{width:min(100%,97vh)}
+.frame{grid-area:1/1;position:relative;aspect-ratio:var(--ratio);overflow:hidden;width:100%}
+.frame img{display:block;width:100%;height:100%;object-fit:contain}
+#sample{clip-path:inset(0 calc(100% - var(--split)) 0 0)}
+.side #sample{clip-path:none}
+.side #render{grid-column:2}
+.close #sample img{transform-origin:0 0;transform:translate(var(--x),var(--y)) scale(var(--zoom))}
+.tag{position:absolute;top:12px;left:12px;letter-spacing:.1em;background:#080908db;color:#f2e6ce;padding:5px 10px;border-radius:2px;pointer-events:none}
+.tag.right{left:auto;right:12px;color:#ffcb84}
+#divider{position:absolute;left:var(--split);top:0;bottom:0;width:2px;transform:translateX(-50%);background:#f5d79e;box-shadow:0 0 6px #0009;pointer-events:none}
+#divider::after{content:"‹  ›";white-space:pre;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:40px;text-align:center;font:24px/40px Arial;background:#1d1c18eb;border:1px solid #f5d79e;border-radius:50%;color:#ffdfac}
+input{position:absolute;inset:0;width:100%;height:100%;appearance:none;background:transparent;cursor:ew-resize;margin:0;touch-action:pan-y}
+input::-webkit-slider-thumb{appearance:none;width:1px;height:1px}
+input::-moz-range-thumb{width:1px;height:1px;background:none;border:0}
+input:focus-visible{outline-offset:-3px}
+.side :is(input,#divider){display:none}
+footer{grid-area:caption}
+p{margin:0 0 8px;max-width:88ch}
+#hint,#fileNote,.sources{color:var(--muted);font-size:13px}
+.sources{gap:6px 20px;flex-wrap:wrap;margin-top:15px;border-top:1px solid var(--line);padding-top:13px}
+#fileNote{margin:15px 0 0}
+@media(max-width:1020px){
+main{grid-template-columns:100%;grid-template-areas:"nav" "bar" "viewer" "caption";gap:16px}
+aside .kicker,.num{display:none}
+nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.film{flex-direction:column;padding:0 0 6px;gap:6px;font:16px var(--serif);text-align:center;border:0!important}
+.film img{width:100%;margin:0;aspect-ratio:2.5}
+.film[aria-pressed=true]{box-shadow:inset 0 -2px var(--bronze);background:#dca96218}
+.viewer{min-height:0}
+}
+@media(max-width:620px){
+header{padding:12px 0}.brand{font-size:18px;gap:8px}.brand img{width:21px;height:26px}header a{font-size:13px}
+main{padding:12px 0;gap:12px}nav{gap:4px}.film{font:12px/1.3 "Segoe UI",sans-serif}.film img{aspect-ratio:1.5}
+.bar{gap:10px}.tools{gap:6px;justify-content:space-between;width:100%}
+.choice button{font-size:13px;padding:8px 9px}
+#stage.side:not(.portrait){grid-template-columns:100%}
+#stage.side:not(.portrait) #render{grid-area:2/1}
+.side:not(.portrait) .tag.right{top:calc(50% + 10px)}
+.tag{font-size:9px;top:6px;left:6px;padding:3px 6px}.tag.right{right:6px;left:auto}
+#divider::after{width:34px;line-height:34px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><img src="../sigil.svg" alt="">Ngũ Gian Âm Trạch</div>
+  <a href="../">Mở trò chơi ↗</a>
+</header>
+<main>
+  <aside>
+    <span class="kicker">Năm góc đối chiếu</span>
+    <nav aria-label="Chọn góc đối chiếu"></nav>
+  </aside>
+  <div class="bar">
+    <div><div class="kicker">Đối chiếu hình ảnh &ensp;·&ensp; Bản 02</div>
+      <h1 id="title" aria-live="polite"></h1>
+    </div>
+    <div class="tools">
+      <div class="choice" role="group" aria-label="Cỡ cảnh" id="framing" hidden>
+        <button id="full">Toàn thân</button><button id="face">Cận mặt</button>
+      </div>
+      <div class="choice" role="group" aria-label="Cách xem">
+        <button id="wipe" aria-pressed="true">Kéo thanh</button><button id="pair" aria-pressed="false">Đặt cạnh nhau</button>
+      </div>
+    </div>
+  </div>
+  <section class="viewer" aria-labelledby="title">
+    <div id="stage">
+      <div class="frame" id="render"><img id="newImage" alt=""></div>
+      <div class="frame" id="sample"><img id="refImage" alt=""></div>
+      <span class="tag" id="refTag">Ảnh mẫu</span><span class="tag right" id="newTag">Bản 02</span>
+      <div id="divider" aria-hidden="true"></div>
+      <input id="split" type="range" min="0" max="100" value="50" aria-label="Phần ảnh mẫu hiển thị bên trái" aria-describedby="hint">
+    </div>
+  </section>
+  <footer>
+    <p id="note"></p>
+    <p id="hint"></p>
+    <div class="sources">
+      <span id="source"></span>
+      <a target="_blank" rel="noopener" id="original">Mở ảnh mẫu ↗</a>
+      <a target="_blank" rel="noopener" id="result">Mở ảnh bản 02 ↗</a>
+      <a target="_blank" rel="noopener" href="eval-art-02.md">Báo cáo mỹ thuật WebGL ↗</a>
+    </div>
+    <p id="fileNote" hidden>Trang đối chiếu xem được ngoại tuyến. Để chơi, hãy mở bản 02 qua máy chủ cục bộ của dự án.</p>
+  </footer>
+</main>
+<noscript>Hãy bật JavaScript trong trình duyệt để chuyển góc và kéo thanh đối chiếu.</noscript>
+<script>
+const scenes = [
+  {name:'Sân Giếng',ref:'Lookdev_01_Exterior_SanGieng.jpg',shot:'house-02-exterior.jpg',
+   note:'Từ trên cao, giếng đá, bàn cúng và cổng nằm gần vị trí trong ảnh mẫu. Những hàng ngói còn quá đều, mái và sân gạch thiếu ánh bạc loang trên mặt nước. Khi chơi, người xem đứng ở tầm mắt.'},
+  {name:'Gian Giữa',ref:'Lookdev_02_FPS_GianGiua_CotTran.jpg',shot:'house-02-shrine.jpg',
+   note:'Ở tầm mắt 1,65 m, có thể thấy bát hương ngay bên trái Cột Trấn và đôi hạc hai bên bàn thờ. Vệt sáng trên bình phong bên phải vẫn lấn át ánh nến. Các ngăn tủ thuốc bên trái còn chìm trong tối.'},
+  {name:'Đặng Nhật Minh',short:'Minh',ref:'Lookdev_03_Char_DangNhatMinh.jpg',id:'01',crop:[4.12,-161,-19],
+   note:'Minh xách đèn bão bên tay trái, túi thổ cẩm ở hông phải. Vai nhô tròn và cổ dựng thẳng khiến dáng đứng cứng hơn mẫu.',
+   detail:'Quầng mắt và lông mày rậm hiện rõ. Mái tóc còn chia thành từng cụm dày, mí dưới phẳng và đường môi sắc khiến ánh nhìn của Minh thiếu tự nhiên.'},
+  {name:'Quỷ Trùng',ref:'Lookdev_04_Char_QuyTrung_Hao.jpg',id:'08',crop:[4.22,-179,-6],
+   note:'Rễ lim nhô khỏi ngực, nhẫn ngọc ở tay phải và xích kéo theo tay trái. Các dẻ sườn còn xếp thành hàng đều, đoạn xích chùng dưới chân ngắn hơn trong mẫu.',
+   detail:'Góc nghiêng đầu làm nổi rõ hai đốm đỏ trong hốc mắt. Vệt nứt trên trán còn đều, da mặt sáng hơn cổ và đường viền miệng còn quá trơn so với vỏ lim.'},
+  {name:'Thị Lụa',ref:'Lookdev_05_Char_ThiLua_MoHai.jpg',id:'10',crop:[4.2,-163,-22],
+   note:'Áo tứ thân nâu mở trên yếm sen và quần lĩnh đen. Bàn tay trái khép quanh cán gương đồng. Nếp vải ở tay áo và gấu quần còn cứng hơn mẫu.',
+   detail:'Tóc đen dài ôm hai bên má, vệt hằn ở cổ có mép loang. Đường chân tóc và mí mắt còn cứng, nét mặt chưa thể hiện rõ vẻ buồn trong ảnh mẫu.'}
+];
+const $ = id => document.getElementById(id);
+const assets = '../../.agents/skills/ngu-gian-am-trach-lookdev/assets/';
+const stage = $('stage'), slider = $('split');
+let selected = 0, closeUp = false, side = false;
+const buttons = scenes.map((scene,index) => {
+  const button = document.createElement('button');
+  button.className = 'film';
+  button.innerHTML = '<img alt=""><span><span class="num">0'+(index+1)+'</span>'+(scene.short || scene.name)+'</span>';
+  const thumb = button.querySelector('img');
+  thumb.src = assets + scene.ref;
+  if (scene.id) thumb.style.objectPosition = 'center 5%';
+  button.onclick = () => { selected = index; slider.value = 50; show(); };
+  document.querySelector('nav').append(button);
+  return button;
+});
+function position() {
+  stage.style.setProperty('--split',slider.value+'%');
+  const hide = !side && slider.value < 35;
+  $('refTag').hidden = hide;
+  $('newTag').hidden = !side && slider.value > 65;
+}
+function show() {
+  const scene = scenes[selected], portrait = !!scene.id, face = portrait && closeUp;
+  const photo = portrait ? '../characters/cine-'+scene.id+(face ? '-face.jpg' : '-full.jpg') : scene.shot;
+  const label = portrait ? 'Blender · Cycles' : 'WebGL · Cảnh nhà';
+  buttons.forEach((button,i) => button.setAttribute('aria-pressed',i===selected));
+  $('title').textContent = scene.name;
+  $('framing').hidden = !portrait;
+  for (const [id,on] of Object.entries({full:!face,face,wipe:!side,pair:side})) $(id).setAttribute('aria-pressed',on);
+  stage.classList.toggle('portrait',portrait);
+  stage.classList.toggle('close',face);
+  stage.classList.toggle('side',side);
+  if (face) {
+    // Chỉ phóng vùng mặt trong khung xem. Giữ nguyên JPG và tỉ lệ gốc.
+    const [zoom,x,y] = scene.crop;
+    stage.style.setProperty('--zoom',zoom);
+    stage.style.setProperty('--x',x+'%');
+    stage.style.setProperty('--y',y+'%');
+  }
+  $('refImage').src = $('original').href = assets + scene.ref;
+  $('newImage').src = $('result').href = photo;
+  $('refImage').alt = scene.name + (face ? ' · Vùng mặt phóng từ ảnh mẫu' : ' · Ảnh mẫu');
+  $('newImage').alt = scene.name + ' · Bản 02' + (portrait ? face ? ' · Cận mặt' : ' · Toàn thân' : '');
+  $('source').textContent = 'Mẫu JPG  /  ' + label;
+  $('note').textContent = face ? scene.detail : scene.note;
+  $('hint').textContent = (face ? 'Ảnh mẫu phóng từ toàn thân nên kém nét hơn ảnh cận dựng riêng. ' : '') +
+    (portrait ? 'Ánh sáng trong Blender có thể khác khi chơi.' : 'Ảnh WebGL đã ẩn tay và giao diện.') +
+    (side ? '' : ' Kéo trên ảnh hoặc dùng phím ← → để dịch vạch chia.');
+  position();
+}
+$('wipe').onclick = () => { side = false; show(); };
+$('pair').onclick = () => { side = true; show(); };
+$('full').onclick = () => { closeUp = false; show(); };
+$('face').onclick = () => { closeUp = true; show(); };
+slider.oninput = position;
+$('fileNote').hidden = location.protocol !== 'file:';
+show();
+</script>
+</body>
+</html>

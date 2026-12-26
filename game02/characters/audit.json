@@ -1,0 +1,310 @@
+[
+  {
+    "id": "01",
+    "file": "01_DangNhatMinh.glb",
+    "meshes": 88,
+    "vertices": 90789,
+    "bones": 15,
+    "targets": {
+      "Blink": 8,
+      "Speak": 4,
+      "Draft": 5,
+      "Lag": 5
+    },
+    "textures": 25,
+    "animations": [
+      "Idle",
+      "Walk",
+      "Gesture"
+    ],
+    "birthmark": true,
+    "huyetDu": false,
+    "bytes": 10719372
+  },
+  {
+    "id": "02",
+    "file": "02_DangVanKhai.glb",
+    "meshes": 81,
+    "vertices": 60458,
+    "bones": 15,
+    "targets": {
+      "Blink": 8,
+      "Speak": 4,
+      "Draft": 13,
+      "Lag": 0
+    },
+    "textures": 19,
+    "animations": [
+      "Idle",
+      "Walk",
+      "Gesture"
+    ],
+    "birthmark": false,
+    "huyetDu": false,
+    "bytes": 6171200
+  },
+  {
+    "id": "03",
+    "file": "03_DangVanTho_OngNoi.glb",
+    "meshes": 69,
+    "vertices": 55297,
+    "bones": 15,
+    "targets": {
+      "Blink": 8,
+      "Speak": 4,
+      "Draft": 1,
+      "Lag": 0
+    },
+    "textures": 22,
+    "animations": [
+      "Idle",
+      "Walk",
+      "Gesture"
+    ],
+    "birthmark": false,
+    "huyetDu": false,
+    "bytes": 5861368
+  },
+  {
+    "id": "04",
+    "file": "04_DangQuocHung.glb",
+    "meshes": 68,
+    "vertices": 53150,
+    "bones": 15,
+    "targets": {
+      "Blink": 8,
+      "Speak": 4,
+      "Draft": 1,
+      "Lag": 2
+    },
+    "textures": 19,
+    "animations": [
+      "Idle",
+      "Walk",
+      "Gesture"
+    ],
+    "birthmark": true,
+    "huyetDu": false,
+    "bytes": 5427792
+  },
+  {
+    "id": "05",
+    "file": "05_DangThuThao.glb",
+    "meshes": 69,
+    "vertices": 59468,
+    "bones": 15,
+    "targets": {
+      "Blink": 8,
+      "Speak": 4,
+      "Draft": 0,
+      "Lag": 3
+    },
+    "textures": 19,
+    "animations": [
+      "Idle",
+      "Walk",
+      "Gesture"
+    ],
+    "birthmark": true,
+    "huyetDu": false,
+    "bytes": 6001960
+  },
+  {
+    "id": "06",
+    "file": "06_DangCongTuoc.glb",
+    "meshes": 69,
+    "vertices": 66595,
+    "bones": 15,
+    "targets": {
+      "Blink": 8,
+      "Speak": 4,
+      "Draft": 1,
+      "Lag": 0
+    },
+    "textures": 21,
+    "animations": [
+      "Idle",
+      "Walk",
+      "Gesture"
+    ],
+    "birthmark": false,
+    "huyetDu": false,
+    "bytes": 6729140
+  },
+  {
+    "id": "07",
+    "file": "07_DangCongHao_Nguoi.glb",
+    "meshes": 60,
+    "vertices": 58425,
+    "bones": 15,
+    "targets": {
+      "Blink": 8,
+      "Speak": 4,
+      "Draft": 1,
+      "Lag": 0
+    },
+    "textures": 15,
+    "animations": [
+      "Idle",
+      "Walk",
+      "Gesture"
+    ],
+    "birthmark": false,
+    "huyetDu": false,
+    "bytes": 5612900
+  },
+  {
+    "id": "08",
+    "file": "08_QuyTrung_Hao.glb",
+    "meshes": 81,
+    "vertices": 95071,
+    "bones": 15,
+    "targets": {
+      "Blink": 8,
+      "Speak": 4,
+      "Draft": 2,
+      "Lag": 7
+    },
+    "textures": 19,
+    "animations": [
+      "Idle",
+      "Walk",
+      "Gesture"
+    ],
+    "birthmark": false,
+    "huyetDu": true,
+    "bytes": 9412072
+  },
+  {
+    "id": "09",
+    "file": "09_DangCongTin.glb",
+    "meshes": 63,
+    "vertices": 67219,
+    "bones": 15,
+    "targets": {
+      "Blink": 8,
+      "Speak": 4,
+      "Draft": 1,
+      "Lag": 5
+    },
+    "textures": 17,
+    "animations": [
+      "Idle",
+      "Walk",
+      "Gesture"
+    ],
+    "birthmark": true,
+    "huyetDu": false,
+    "bytes": 6471280
+  },
+  {
+    "id": "10",
+    "file": "10_ThiLua_MoHai.glb",
+    "meshes": 86,
+    "vertices": 99230,
+    "bones": 15,
+    "targets": {
+      "Blink": 8,
+      "Speak": 4,
+      "Draft": 7,
+      "Lag": 11
+    },
+    "textures": 23,
+    "animations": [
+      "Idle",
+      "Walk",
+      "Gesture"
+    ],
+    "birthmark": false,
+    "huyetDu": false,
+    "bytes": 10847376
+  },
+  {
+    "id": "11",
+    "file": "11_Man.glb",
+    "meshes": 64,
+    "vertices": 59743,
+    "bones": 15,
+    "targets": {
+      "Blink": 8,
+      "Speak": 4,
+      "Draft": 2,
+      "Lag": 0
+    },
+    "textures": 17,
+    "animations": [
+      "Idle",
+      "Walk",
+      "Gesture"
+    ],
+    "birthmark": false,
+    "huyetDu": false,
+    "bytes": 6176032
+  },
+  {
+    "id": "12",
+    "file": "12_OngDoCan.glb",
+    "meshes": 79,
+    "vertices": 67387,
+    "bones": 15,
+    "targets": {
+      "Blink": 8,
+      "Speak": 9,
+      "Draft": 1,
+      "Lag": 0
+    },
+    "textures": 23,
+    "animations": [
+      "Idle",
+      "Walk",
+      "Gesture"
+    ],
+    "birthmark": false,
+    "huyetDu": false,
+    "bytes": 6908164
+  },
+  {
+    "id": "13",
+    "file": "13_ThayBay.glb",
+    "meshes": 71,
+    "vertices": 56882,
+    "bones": 15,
+    "targets": {
+      "Blink": 8,
+      "Speak": 4,
+      "Draft": 1,
+      "Lag": 0
+    },
+    "textures": 15,
+    "animations": [
+      "Idle",
+      "Walk",
+      "Gesture"
+    ],
+    "birthmark": false,
+    "huyetDu": false,
+    "bytes": 5301116
+  },
+  {
+    "id": "14",
+    "file": "14_LaoQuanGia.glb",
+    "meshes": 72,
+    "vertices": 53139,
+    "bones": 15,
+    "targets": {
+      "Blink": 8,
+      "Speak": 4,
+      "Draft": 1,
+      "Lag": 0
+    },
+    "textures": 15,
+    "animations": [
+      "Idle",
+      "Walk",
+      "Gesture"
+    ],
+    "birthmark": false,
+    "huyetDu": false,
+    "bytes": 5164372
+  }
+]

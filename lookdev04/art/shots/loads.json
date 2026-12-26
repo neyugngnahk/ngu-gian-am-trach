@@ -1,0 +1,120 @@
+{
+  "origin": "http://127.0.0.1:8774/game02/",
+  "date": "2026-12-26T06:03:10.884Z",
+  "textures": [
+    {
+      "url": "http://127.0.0.1:8774/game02/textures/seal-base.png",
+      "status": 200,
+      "bytes": 1347904,
+      "sha256": "beeac544f19901fb6bed3348ac4d3ad2d3e775007284ade6c49db2fd8e55d9ec",
+      "changed": true
+    },
+    {
+      "url": "http://127.0.0.1:8774/game02/textures/seal-nr.png",
+      "status": 200,
+      "bytes": 2850876,
+      "sha256": "fa2ab7c10db9543a2c700059f27a76395985b1bb058fbc6cea89a59ad8304ab6",
+      "changed": true
+    },
+    {
+      "url": "http://127.0.0.1:8774/game02/textures/plaster-base.png",
+      "status": 200,
+      "bytes": 1311921,
+      "sha256": "622104d8b8fc1b51ec200c3855437392b6b4fda2bf84f8dd25c0095e0799f0ff",
+      "changed": true
+    },
+    {
+      "url": "http://127.0.0.1:8774/game02/textures/plaster-nr.png",
+      "status": 200,
+      "bytes": 2646582,
+      "sha256": "c8b13a1b6b1c577f492155e828863d64ea27eb17e439d9b8b1446cb12da77b84",
+      "changed": true
+    }
+  ],
+  "frames": {
+    "exterior": {
+      "sample": [
+        "exterior",
+        -5.16,
+        7.866,
+        25.078,
+        0,
+        0,
+        0,
+        40.22,
+        0
+      ],
+      "calls": 61,
+      "triangles": 224033,
+      "maps": [
+        "http://127.0.0.1:8774/game02/textures/seal-base.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-base.png",
+        "http://127.0.0.1:8774/game02/textures/seal-nr.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-nr.png"
+      ],
+      "sha256": "c44cdcdc09788d1da008ef909c268f91ace657367262e087b8bee9c00168ca34",
+      "verified": [
+        "http://127.0.0.1:8774/game02/textures/seal-base.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-base.png",
+        "http://127.0.0.1:8774/game02/textures/seal-nr.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-nr.png"
+      ]
+    },
+    "shrine": {
+      "sample": [
+        "shrine",
+        9.18,
+        1.65,
+        6.03,
+        9.79,
+        1.39,
+        3,
+        64,
+        5
+      ],
+      "calls": 36,
+      "triangles": 154763,
+      "maps": [
+        "http://127.0.0.1:8774/game02/textures/seal-base.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-base.png",
+        "http://127.0.0.1:8774/game02/textures/seal-nr.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-nr.png"
+      ],
+      "sha256": "2a10fed8464373bc8e8cb79ef41ba12b4cdf189518df99a46be217128eef970f",
+      "verified": [
+        "http://127.0.0.1:8774/game02/textures/seal-base.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-base.png",
+        "http://127.0.0.1:8774/game02/textures/seal-nr.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-nr.png"
+      ]
+    },
+    "detail": {
+      "sample": [
+        "detail",
+        10.86,
+        1.65,
+        4.44,
+        10.12,
+        1.54,
+        3.2,
+        60,
+        5
+      ],
+      "calls": 40,
+      "triangles": 154967,
+      "maps": [
+        "http://127.0.0.1:8774/game02/textures/seal-base.png",
+        "http://127.0.0.1:8774/game02/textures/seal-nr.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-base.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-nr.png"
+      ],
+      "sha256": "2c4d6b28b0e3946a33f77cd4b80513226c43d3d8fdc9e71aa11ada4d9a5508d6",
+      "verified": [
+        "http://127.0.0.1:8774/game02/textures/seal-base.png",
+        "http://127.0.0.1:8774/game02/textures/seal-nr.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-base.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-nr.png"
+      ]
+    }
+  }
+}

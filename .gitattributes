@@ -1,0 +1,2 @@
+# Keep the bytes used by the WebGL and gameplay QA reports stable on Windows.
+lookdev04/override/environment/*.js text eol=lf

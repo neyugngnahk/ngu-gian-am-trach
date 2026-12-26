@@ -1,0 +1,98 @@
+[
+  {
+    "id": "01",
+    "source_pixels": {
+      "crown": 96,
+      "floor": 1092,
+      "eyes": 165,
+      "chin": 235,
+      "prop": 566
+    },
+    "model_pixels": {
+      "crown": 80.2,
+      "floor": 1099.6,
+      "chin": 214.2,
+      "eyes": 147.5,
+      "prop": 555.1
+    },
+    "ref": {
+      "eyes": 6.93,
+      "chin": 13.96,
+      "prop": 47.19
+    },
+    "model": {
+      "eyes": 6.6,
+      "chin": 13.14,
+      "prop": 46.58
+    },
+    "delta": {
+      "eyes": -0.33,
+      "chin": -0.82,
+      "prop": -0.61
+    }
+  },
+  {
+    "id": "08",
+    "source_pixels": {
+      "crown": 73,
+      "floor": 1084,
+      "eyes": 129,
+      "chin": 192,
+      "prop": 804
+    },
+    "model_pixels": {
+      "crown": 73.4,
+      "floor": 1093.7,
+      "chin": 193.6,
+      "eyes": 128.3,
+      "prop": 806.3
+    },
+    "ref": {
+      "eyes": 5.54,
+      "chin": 11.77,
+      "prop": 72.3
+    },
+    "model": {
+      "eyes": 5.38,
+      "chin": 11.78,
+      "prop": 71.84
+    },
+    "delta": {
+      "eyes": -0.16,
+      "chin": 0.01,
+      "prop": -0.46
+    }
+  },
+  {
+    "id": "10",
+    "source_pixels": {
+      "crown": 106,
+      "floor": 1095,
+      "eyes": 165,
+      "chin": 234,
+      "prop": 586
+    },
+    "model_pixels": {
+      "crown": 85.1,
+      "floor": 1091.3,
+      "chin": 214.7,
+      "eyes": 147.7,
+      "prop": 572.1
+    },
+    "ref": {
+      "eyes": 5.97,
+      "chin": 12.94,
+      "prop": 48.53
+    },
+    "model": {
+      "eyes": 6.23,
+      "chin": 12.88,
+      "prop": 48.4
+    },
+    "delta": {
+      "eyes": 0.26,
+      "chin": -0.06,
+      "prop": -0.13
+    }
+  }
+]

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>Ngũ Gian Âm Trạch</title><link rel="icon" href="sigil.svg"><link rel="stylesheet" href="game.css"></head>
+<body>
+<canvas id="world"></canvas><div id="glass"></div>
+<section id="menu">
+ <div id="motes"></div><div class="brand">
+ <div class="eyebrow"><i></i> Rằm tháng Bảy &nbsp; · &nbsp; 2026</div>
+ <h1>Ngũ Gian<br>Âm Trạch<img src="sigil.svg" alt=""></h1>
+ <div class="rule"><b></b></div>
+ <nav id="main"></nav>
+ </div>
+ <div class="version">NGŨ GIAN ÂM TRẠCH &ensp; / &ensp; 01</div>
+ <button id="volume" aria-label="Bật tắt âm thanh"></button>
+</section>
+<section id="hud" hidden>
+ <div class="top"><div id="goal"></div><div id="candles"></div></div>
+ <div id="dot"></div><div id="target"><span></span></div>
+ <div id="action"></div><div id="danger"></div><div id="message" role="status"></div>
+ <div id="status"></div><div class="shortcuts"><button data-key="KeyM"><kbd>M</kbd> Sơ đồ</button><button data-key="KeyJ"><kbd>J</kbd> Sổ tay</button><button data-key="Escape"><kbd>Esc</kbd> Dừng</button></div>
+ <div id="touch"><div id="pad"><b></b></div><aside><button data-key="KeyX">Nấp</button><button data-key="KeyB">Chốt</button><button data-key="KeyG">Gương</button><button data-key="KeyR">Nhặt</button><button data-key="KeyF">Đèn</button><button data-key="KeyC">Khom</button><button data-key="KeyH">Dẫn đường</button><button data-key="KeyE">Xem</button></aside></div>
+</section>
+<section id="veil" hidden><article id="page"></article></section>
+<div id="loading" hidden><img src="sigil.svg" width="40" alt=""><p>Đang mở cửa nhà tổ…</p></div>
+<script type="module" src="game.js"></script></body></html>

@@ -1,0 +1,352 @@
+{
+  "origin": "http://127.0.0.1:8774/game02/",
+  "date": "2026-12-26T06:12:44.868Z",
+  "textures": [
+    {
+      "url": "http://127.0.0.1:8774/game02/textures/seal-base.png",
+      "changedFrom03": true,
+      "status": 200,
+      "bytes": 1347904,
+      "sha256": "beeac544f19901fb6bed3348ac4d3ad2d3e775007284ade6c49db2fd8e55d9ec",
+      "changed": true
+    },
+    {
+      "url": "http://127.0.0.1:8774/game02/textures/seal-nr.png",
+      "changedFrom03": true,
+      "status": 200,
+      "bytes": 2850876,
+      "sha256": "fa2ab7c10db9543a2c700059f27a76395985b1bb058fbc6cea89a59ad8304ab6",
+      "changed": true
+    },
+    {
+      "url": "http://127.0.0.1:8774/game02/textures/plaster-base.png",
+      "changedFrom03": false,
+      "status": 200,
+      "bytes": 1311921,
+      "sha256": "622104d8b8fc1b51ec200c3855437392b6b4fda2bf84f8dd25c0095e0799f0ff",
+      "changed": true
+    },
+    {
+      "url": "http://127.0.0.1:8774/game02/textures/plaster-nr.png",
+      "changedFrom03": false,
+      "status": 200,
+      "bytes": 2646582,
+      "sha256": "c8b13a1b6b1c577f492155e828863d64ea27eb17e439d9b8b1446cb12da77b84",
+      "changed": true
+    }
+  ],
+  "frames": {
+    "exterior": {
+      "sample": [
+        "exterior",
+        -5.16,
+        7.866,
+        25.078,
+        0,
+        0,
+        0,
+        40.22,
+        0
+      ],
+      "calls": 62,
+      "triangles": 282497,
+      "maps": [
+        "http://127.0.0.1:8774/game02/textures/seal-base.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-base.png",
+        "http://127.0.0.1:8774/game02/textures/seal-nr.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-nr.png"
+      ],
+      "grainSheet": [
+        "http://127.0.0.1:8774/.agents/skills/ngu-gian-am-trach-lookdev/assets/Lookdev_02_FPS_GianGiua_CotTran.jpg"
+      ],
+      "sha256": "13db4ff426d6efcb007861ea1790ad3b720b5226c794754834c6645f1363b8df",
+      "verified": [
+        "http://127.0.0.1:8774/game02/textures/seal-base.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-base.png",
+        "http://127.0.0.1:8774/game02/textures/seal-nr.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-nr.png"
+      ]
+    },
+    "shrine": {
+      "sample": [
+        "shrine",
+        9.18,
+        1.65,
+        6.03,
+        9.79,
+        1.39,
+        3,
+        64,
+        5
+      ],
+      "calls": 37,
+      "triangles": 213425,
+      "maps": [
+        "http://127.0.0.1:8774/game02/textures/seal-base.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-base.png",
+        "http://127.0.0.1:8774/game02/textures/seal-nr.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-nr.png"
+      ],
+      "grainSheet": [
+        "http://127.0.0.1:8774/.agents/skills/ngu-gian-am-trach-lookdev/assets/Lookdev_02_FPS_GianGiua_CotTran.jpg"
+      ],
+      "sha256": "4109bcfaccef8830d4804b374c2e656ed67e50cbb9d0e843259e2fdc316dd8ee",
+      "verified": [
+        "http://127.0.0.1:8774/game02/textures/seal-base.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-base.png",
+        "http://127.0.0.1:8774/game02/textures/seal-nr.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-nr.png"
+      ]
+    },
+    "yard": {
+      "sample": [
+        "yard",
+        9.58,
+        1.47,
+        17.68,
+        9.58,
+        1.53,
+        12,
+        66,
+        0
+      ],
+      "calls": 55,
+      "triangles": 280253,
+      "maps": [
+        "http://127.0.0.1:8774/game02/textures/seal-base.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-base.png",
+        "http://127.0.0.1:8774/game02/textures/seal-nr.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-nr.png"
+      ],
+      "grainSheet": [
+        "http://127.0.0.1:8774/.agents/skills/ngu-gian-am-trach-lookdev/assets/Lookdev_02_FPS_GianGiua_CotTran.jpg"
+      ],
+      "sha256": "322d01e8732249305d9d3a65deb57e3748ad8d13958b94e6a03581c8b5ab329c",
+      "verified": [
+        "http://127.0.0.1:8774/game02/textures/seal-base.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-base.png",
+        "http://127.0.0.1:8774/game02/textures/seal-nr.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-nr.png"
+      ]
+    },
+    "well": {
+      "sample": [
+        "well",
+        5.7,
+        1.47,
+        16,
+        3.2,
+        0.8,
+        14,
+        63,
+        0
+      ],
+      "calls": 38,
+      "triangles": 278415,
+      "maps": [
+        "http://127.0.0.1:8774/game02/textures/plaster-base.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-nr.png"
+      ],
+      "grainSheet": [
+        "http://127.0.0.1:8774/.agents/skills/ngu-gian-am-trach-lookdev/assets/Lookdev_02_FPS_GianGiua_CotTran.jpg"
+      ],
+      "sha256": "aa93bd0bc068bc38c2cd71748c929f167ddf83944eb3e645afaca6d067248e32",
+      "verified": [
+        "http://127.0.0.1:8774/game02/textures/plaster-base.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-nr.png"
+      ]
+    },
+    "detail": {
+      "sample": [
+        "detail",
+        10.86,
+        1.65,
+        4.44,
+        10.12,
+        1.54,
+        3.2,
+        60,
+        5
+      ],
+      "calls": 41,
+      "triangles": 213629,
+      "maps": [
+        "http://127.0.0.1:8774/game02/textures/seal-base.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-base.png",
+        "http://127.0.0.1:8774/game02/textures/seal-nr.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-nr.png"
+      ],
+      "grainSheet": [
+        "http://127.0.0.1:8774/.agents/skills/ngu-gian-am-trach-lookdev/assets/Lookdev_02_FPS_GianGiua_CotTran.jpg"
+      ],
+      "sha256": "7821c5ee065afd22334dbe39812acb0395805eb148b490199accc29a2ddad8bb",
+      "verified": [
+        "http://127.0.0.1:8774/game02/textures/seal-base.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-base.png",
+        "http://127.0.0.1:8774/game02/textures/seal-nr.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-nr.png"
+      ]
+    },
+    "lateral": {
+      "sample": [
+        "lateral",
+        9.78,
+        1.65,
+        6.03,
+        10.39,
+        1.39,
+        3,
+        64,
+        5
+      ],
+      "calls": 37,
+      "triangles": 213425,
+      "maps": [
+        "http://127.0.0.1:8774/game02/textures/seal-base.png",
+        "http://127.0.0.1:8774/game02/textures/seal-nr.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-base.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-nr.png"
+      ],
+      "grainSheet": [
+        "http://127.0.0.1:8774/.agents/skills/ngu-gian-am-trach-lookdev/assets/Lookdev_02_FPS_GianGiua_CotTran.jpg"
+      ],
+      "sha256": "5afd00bec1cac7e6b2ef1732c6ce7c975512e87eafdd6d7fd8236951f465a303",
+      "verified": [
+        "http://127.0.0.1:8774/game02/textures/seal-base.png",
+        "http://127.0.0.1:8774/game02/textures/seal-nr.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-base.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-nr.png"
+      ]
+    },
+    "altar": {
+      "sample": [
+        "altar",
+        9.75,
+        1.65,
+        2.91,
+        8.97,
+        1.14,
+        1.83,
+        68,
+        5
+      ],
+      "calls": 35,
+      "triangles": 212127,
+      "maps": [
+        "http://127.0.0.1:8774/game02/textures/seal-base.png",
+        "http://127.0.0.1:8774/game02/textures/seal-nr.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-base.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-nr.png"
+      ],
+      "grainSheet": [
+        "http://127.0.0.1:8774/.agents/skills/ngu-gian-am-trach-lookdev/assets/Lookdev_02_FPS_GianGiua_CotTran.jpg"
+      ],
+      "sha256": "2ba45fe8bb0c779817f181beb1c4d6b875da03a62d67a0a570fd2c9ded920cbf",
+      "verified": [
+        "http://127.0.0.1:8774/game02/textures/seal-base.png",
+        "http://127.0.0.1:8774/game02/textures/seal-nr.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-base.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-nr.png"
+      ]
+    },
+    "roof": {
+      "sample": [
+        "roof",
+        18,
+        6.4,
+        17,
+        9.5,
+        4,
+        5,
+        52,
+        0
+      ],
+      "calls": 60,
+      "triangles": 282421,
+      "maps": [
+        "http://127.0.0.1:8774/game02/textures/seal-base.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-base.png",
+        "http://127.0.0.1:8774/game02/textures/seal-nr.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-nr.png"
+      ],
+      "grainSheet": [
+        "http://127.0.0.1:8774/.agents/skills/ngu-gian-am-trach-lookdev/assets/Lookdev_02_FPS_GianGiua_CotTran.jpg"
+      ],
+      "sha256": "7cc0bcbf09b5cd112c54d083534fc56773f70efe16951a53c73fe882ab0f2a62",
+      "verified": [
+        "http://127.0.0.1:8774/game02/textures/seal-base.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-base.png",
+        "http://127.0.0.1:8774/game02/textures/seal-nr.png",
+        "http://127.0.0.1:8774/game02/textures/plaster-nr.png"
+      ]
+    }
+  },
+  "sources": {
+    "/game02/environment/patina.js": {
+      "url": "http://127.0.0.1:8774/game02/environment/patina.js",
+      "status": 200,
+      "bytes": 14551,
+      "sha256": "1920f0175e4d180e8bc3c78fe24623537ddcc11346c94aa82e7e79244e140b71"
+    },
+    "/game02/environment/scenery.js": {
+      "url": "http://127.0.0.1:8774/game02/environment/scenery.js",
+      "status": 200,
+      "bytes": 14160,
+      "sha256": "4618692fa9b78bfc161d312eed0a77be1738ef680f9a8b08eec0cf4e4a81b1da"
+    },
+    "/game02/environment/air.js": {
+      "url": "http://127.0.0.1:8774/game02/environment/air.js",
+      "status": 200,
+      "bytes": 11155,
+      "sha256": "ec3878749d09ef8e92bb018cecd83a0f068951e6949ae18810a1bfbfaca972bf"
+    },
+    "/game02/environment/water.js": {
+      "url": "http://127.0.0.1:8774/game02/environment/water.js",
+      "status": 200,
+      "bytes": 4041,
+      "sha256": "b852e8ace8f330106a21854ac6f3d14876333a325372e025b88619bccdf45be3"
+    },
+    "/game02/environment/tiles.js": {
+      "url": "http://127.0.0.1:8774/game02/environment/tiles.js",
+      "status": 200,
+      "bytes": 7598,
+      "sha256": "4c61ff9a24f4e50391969c3afaa6dadb99c5e19edabb8accd03a52c079fb9360"
+    },
+    "/game02/environment/joinery.js": {
+      "url": "http://127.0.0.1:8774/game02/environment/joinery.js",
+      "status": 200,
+      "bytes": 2145,
+      "sha256": "f89c93644a6388d0b74f247609abeff70a509943c711b8168ff4ebeab2f7bde9"
+    },
+    "/game02/environment/surface-grain.js": {
+      "url": "http://127.0.0.1:8774/game02/environment/surface-grain.js",
+      "status": 200,
+      "bytes": 5243,
+      "sha256": "98326e397da7694bfa2048012fccd360ce2ee53e0ff57e059e11cac8989bc45b"
+    },
+    "/game02/environment/shrine.js": {
+      "url": "http://127.0.0.1:8774/game02/environment/shrine.js",
+      "status": 200,
+      "bytes": 7829,
+      "sha256": "6b8a56864464f73ab25e07f0a8b47d23fadad2473746b39af2592d912012ce25"
+    },
+    "/game02/environment/court.js": {
+      "url": "http://127.0.0.1:8774/game02/environment/court.js",
+      "status": 200,
+      "bytes": 5783,
+      "sha256": "6ca7b045ceab18d87de2ac032fcaf9ea780b35f9ce050456785a629b56a01d10"
+    },
+    "/exports/NguGianAmTrach_FullHouse.glb": {
+      "url": "http://127.0.0.1:8774/exports/NguGianAmTrach_FullHouse.glb",
+      "status": 200,
+      "bytes": 1745248,
+      "sha256": "56db873e3bd21b7a125526ba3f155bec1576dcf1f741e9cf50e5d76b075539ef"
+    },
+    "/.agents/skills/ngu-gian-am-trach-lookdev/assets/Lookdev_02_FPS_GianGiua_CotTran.jpg": {
+      "url": "http://127.0.0.1:8774/.agents/skills/ngu-gian-am-trach-lookdev/assets/Lookdev_02_FPS_GianGiua_CotTran.jpg",
+      "status": 200,
+      "bytes": 667413,
+      "sha256": "6fedd80ac0acd0571e555735302c2ee5e094ba3f7b87d8d159f9ba5097a60aea"
+    }
+  }
+}

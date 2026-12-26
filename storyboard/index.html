@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="data:,"><title>Ngũ Gian Âm Trạch • Phòng duyệt diễn xuất</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="brand"><svg width="45" height="42" viewBox="0 0 50 46" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 13Q10 19 25 4Q40 19 48 13L40 20H10ZM4 23H46M6 39H44M3 43H47M10 24V38M17 24V38M33 24V38M40 24V38M25 27V37M22 34H28"/><path fill="currentColor" d="M25 25Q20 22 26 16Q25 18 27 21Q28 23 25 25"/></svg><div>Ngũ Gian Âm Trạch<small>PHÒNG DUYỆT DIỄN XUẤT</small></div></div>
+<nav id="tabs"></nav><div class="actions"><button id="reviews" title="Danh sách duyệt">Duyệt <span id="score"></span></button><button id="export" class="solid">↓ Xuất JSON</button></div></header>
+<div class="layout">
+<aside id="actors"><div class="row"><b class="cap">Nhân vật</b><span class="dim">14 + 3</span></div><input type="search" placeholder="Tìm vai, cảnh, mã…" aria-label="Tìm nhân vật, cảnh hoặc mã" id="search"><div id="cast"></div></aside>
+<main><div id="head"></div>
+<section id="board">
+<div class="workspace">
+<div class="primary">
+<div class="screen" id="screen"><div class="scene" id="scene"><div class="back"></div><div id="reflection"><canvas id="model"></canvas></div><div class="shadow"></div><div class="prop"></div><div class="veil"></div></div>
+<div id="overlay"><div class="topline"><span id="slate"></span><div id="tools"><button id="fps" title="Góc nhìn người chơi">FPS</button><button id="view" title="Đổi giữa dáng diễn và bố cục cảnh"></button><button id="sil" title="Kiểm tra bóng đen">◐</button><button id="zoom" title="Đổi cỡ cảnh">⊕</button><button id="full" title="Toàn màn hình">⛶</button></div></div><div id="caption"></div></div>
+<div id="transport"><button id="play" aria-label="Phát hoặc dừng">▶</button><span id="time"></span><input type="range" id="scrub" min="0" max="1000" step="1" value="0" aria-label="Thời gian"><select id="speed" aria-label="Tốc độ"><option>0.5×</option><option selected>1×</option><option>1.5×</option><option>2×</option></select><button id="loop" title="Lặp cảnh">↻</button></div></div>
+<div class="row beatsLabel"><b class="cap">Bốn nhịp diễn</b><span id="duration"></span></div><div id="frames"></div>
+<div class="meta" id="details"></div>
+</div>
+<div class="rail"><div class="panel"><div class="row"><b class="cap">Hành động</b><span id="count"></span></div><div id="list"></div></div><div id="decision" class="panel"></div><div class="panel" id="branch"></div></div>
+</div></section>
+<section id="other" hidden></section>
+</main></div>
+<dialog id="modal"><button id="close" aria-label="Đóng">×</button><div id="dialogBody"></div></dialog><div id="toast" role="status"></div>
+<script type="module" src="app.js"></script></body></html>
+

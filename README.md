@@ -58,3 +58,23 @@ python -m http.server 8765
 # Kiến trúc 3D:  http://localhost:8765/thiet-ke-ngugian-3d.html
 # Nhân vật 3D:   http://localhost:8765/thiet-ke-nhan-vat-3d.html
 ```
+
+## 5. Phòng duyệt diễn xuất
+
+Trên Windows, mở [Mo-Storyboard.cmd](Mo-Storyboard.cmd) từ thư mục dự án. Có thể dùng `py -3 storyboard/open.py` hoặc `python3 storyboard/open.py`. Máy chủ chỉ lắng nghe trên máy đang dùng. Giữ cửa sổ máy chủ mở khi duyệt.
+
+[Mở phòng duyệt](http://127.0.0.1:8765/storyboard/) trong trình duyệt có WebGL 2. Không cần Blender, cài npm hay dịch vụ mạng. Thư mục `.agents` chứa cả ảnh mẫu nên cần giữ nó khi sao chép repo.
+
+- **Diễn hoạt** — Chọn một trong 14 tạo hình hoặc 3 vai qua tư liệu. Thử [Minh ở sân](http://127.0.0.1:8765/storyboard/#01A), [Lụa qua gương](http://127.0.0.1:8765/storyboard/#10L), [Quỷ báo đòn](http://127.0.0.1:8765/storyboard/#08D) và [Khải quỳ](http://127.0.0.1:8765/storyboard/#02E). Bấm vào bốn khung để tua. Kéo ngang ở chế độ dáng để xoay. Nút FPS của Minh đổi giữa góc nhìn bàn tay và toàn thân. Nút ◐ kiểm tra bóng đen, ⊕ đổi cỡ cảnh. Phím mũi tên trái/phải bước 1/24 giây khi không nhập liệu.
+- **Trạng thái** — Cột giữa là hành động đang chọn. Bên trái là điểm vào, bên phải là các nhánh ra. Bấm một nhánh để đi tiếp. Bốn nhân vật truy đuổi có bộ thử phát hiện trên đường trống. Bộ thử xét một tín hiệu tại một thời điểm. Mốc lục soát, rút lui và hồi phục được duyệt qua các nhánh. Mục nối cảnh hiển thị quan hệ giữa các vai trong bản dựng.
+- **Theo chương** — Phát liên tiếp 111 cảnh đã chọn trong 10 tuyến. Sáu tuyến đi từ mở đầu qua năm chương và bốn tuyến kết thúc. Tắt lặp cảnh nếu muốn phát tiếp. Mục thử điều kiện tại hương án thay đổi theo các vật đã nhặt. Các cảnh tùy chọn được đưa vào tuyến để duyệt. Thời lượng là nhịp minh họa, không thay cho thời gian giải đố, âm thanh hoặc bản thu hoàn chỉnh.
+- **Lookdev** — Chọn một nhịp để sao chép prompt, đối chiếu hình khối, 5 ảnh mẫu và các nguồn. Skill [ngu-gian-am-trach-lookdev](.agents/skills/ngu-gian-am-trach-lookdev/SKILL.md) cùng bộ ghép prompt nằm trong repo.
+- **Phiếu duyệt** — Chọn Chờ duyệt, Đã duyệt hoặc Cần sửa và ghi chú từng mã. Dữ liệu lưu trong trình duyệt ở đúng địa chỉ trên. Bấm Xuất JSON để lưu hoặc chuyển phản hồi cho người dựng. Dữ liệu không tự đồng bộ. Mỗi cảnh có mã cố định, nguồn, bốn nhịp, chỉ dẫn máy quay, hiệu ứng hình và tiếng, điều kiện vào, nhánh ra, trạng thái và ghi chú.
+
+### Phạm vi và nguồn
+
+Bản duyệt dựa trên tài liệu tại `0edbb60`. Cốt truyện v2, sơ đồ và năm băng chi phối thứ tự hé lộ. Gameplay điều chỉnh các vòng nến, tìm đường, QTE và quy tắc truy đuổi. Thiết kế nhà định vị vật. Thiết kế nhân vật và hồ sơ concept chi phối cử chỉ. Bản đánh giá GDD cũ dùng để soát rủi ro. Giữ Thầy Bảy trong truyện và mã 13 Thầy Bày trong Bible. Hào người và Quỷ Trùng là hai mẫu của một người. Phúc, Sen và mẹ Minh không có mẫu GLB.
+
+161 cảnh gồm 644 mốc diễn và 307 nhánh mô tả. Đây là bản dựng sơ bộ để duyệt diễn xuất. GLB gốc tĩnh, không có clip hoặc skin. Bản xem dùng xương tạm theo `compute_skeleton` và cấu hình batch của dự án, khôi phục màu gốc từ script vật liệu, dùng chung nhóm chuyển động và chỉnh riêng một số cử chỉ. Đạo cụ minh họa bằng tranh khắc. Vị trí tiếp xúc tay, xuyên vải, nét mặt, tóc, va chạm, bối cảnh ký ức và góc máy cần hoàn thiện khi sản xuất. Các cảnh chỉ có tiếng dùng hình vật chứng. Chỉ dẫn âm thanh ở dạng chữ. Thời lượng, tư thế, các cut và việc cho Thảo trực tiếp lên hình đều đang chờ duyệt.
+
+Nguồn dữ liệu nằm trong [storyboard](storyboard/). `minh.js`, `cast.json`, `threats.json` mô tả hành động. `order.json` xếp tuyến. `guards.js` mô phỏng phát hiện. `rig.json` lưu khớp theo trục glTF (x, z, −y từ Blender). Thư viện Three.js r170 và GLTFLoader được đóng gói tại `vendor` kèm giấy phép. Kiểm tra bằng `node storyboard/check.mjs` trên Node 22. Nếu sửa Bible, đồng bộ prompt theo hướng dẫn trong skill rồi chạy lại kiểm thử.

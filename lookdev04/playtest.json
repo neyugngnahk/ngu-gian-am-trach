@@ -1,0 +1,64 @@
+{
+  "difficulty": "easy",
+  "easyConfirmed": true,
+  "passed": true,
+  "moved": 72,
+  "changes": 8,
+  "puzzles": 15,
+  "errors": [],
+  "sources": {
+    "/game02/environment/patina.js": "1920f0175e4d180e8bc3c78fe24623537ddcc11346c94aa82e7e79244e140b71",
+    "/game02/environment/scenery.js": "4618692fa9b78bfc161d312eed0a77be1738ef680f9a8b08eec0cf4e4a81b1da",
+    "/game02/environment/air.js": "ec3878749d09ef8e92bb018cecd83a0f068951e6949ae18810a1bfbfaca972bf",
+    "/.agents/skills/ngu-gian-am-trach-lookdev/assets/Lookdev_02_FPS_GianGiua_CotTran.jpg": "6fedd80ac0acd0571e555735302c2ee5e094ba3f7b87d8d159f9ba5097a60aea",
+    "/game02/environment/water.js": "b852e8ace8f330106a21854ac6f3d14876333a325372e025b88619bccdf45be3",
+    "/game02/environment/tiles.js": "4c61ff9a24f4e50391969c3afaa6dadb99c5e19edabb8accd03a52c079fb9360",
+    "/game02/environment/joinery.js": "f89c93644a6388d0b74f247609abeff70a509943c711b8168ff4ebeab2f7bde9",
+    "/game02/environment/surface-grain.js": "98326e397da7694bfa2048012fccd360ce2ee53e0ff57e059e11cac8989bc45b",
+    "/game02/environment/court.js": "6ca7b045ceab18d87de2ac032fcaf9ea780b35f9ce050456785a629b56a01d10",
+    "/game02/environment/shrine.js": "6b8a56864464f73ab25e07f0a8b47d23fadad2473746b39af2592d912012ce25",
+    "/exports/NguGianAmTrach_FullHouse.glb": "56db873e3bd21b7a125526ba3f155bec1576dcf1f741e9cf50e5d76b075539ef",
+    "/game02/textures/seal-base.png": "beeac544f19901fb6bed3348ac4d3ad2d3e775007284ade6c49db2fd8e55d9ec",
+    "/game02/textures/seal-nr.png": "fa2ab7c10db9543a2c700059f27a76395985b1bb058fbc6cea89a59ad8304ab6",
+    "/game02/textures/plaster-base.png": "622104d8b8fc1b51ec200c3855437392b6b4fda2bf84f8dd25c0095e0799f0ff",
+    "/game02/textures/plaster-nr.png": "c8b13a1b6b1c577f492155e828863d64ea27eb17e439d9b8b1446cb12da77b84"
+  },
+  "fps": [
+    {
+      "lamp": false,
+      "rings": 4,
+      "chapter": 5,
+      "xyz": [
+        9.18,
+        1.6363849464546425,
+        6.03
+      ],
+      "fov": 66,
+      "file": "shrine-off.jpg",
+      "sha256": "7b2cdc5976094cd401722404909a57054b8ffd51c5e9ba8e6e958fba434f2753"
+    },
+    {
+      "lamp": true,
+      "rings": 4,
+      "chapter": 5,
+      "xyz": [
+        9.18,
+        1.6363849464546425,
+        6.03
+      ],
+      "fov": 66,
+      "file": "shrine-on.jpg",
+      "sha256": "7388904548ab1a8ffd293e2de892d41acf8c45941e3ad6554e091b20f75dfc62"
+    }
+  ],
+  "result": {
+    "mode": "end",
+    "wins": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "steps": 72
+  }
+}

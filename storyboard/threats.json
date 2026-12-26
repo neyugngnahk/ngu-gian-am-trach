@@ -1,0 +1,1704 @@
+[
+  {
+    "id": "08A",
+    "ch": "4",
+    "name": "Thoát khỏi Cột Trấn",
+    "place": "Gian Giữa",
+    "mode": "Trực diện",
+    "camera": "Từ chân thang Gian Hữu, giữ cửa trong khung.",
+    "duration": 4.4,
+    "beats": [
+      "Chốt thang rơi, bóng xà rung.",
+      "Xích trườn qua khe cửa.",
+      "Vai gù tách khỏi bóng cột.",
+      "Bàn tay phải tì vào khung."
+    ],
+    "motion": "raise",
+    "cue": "Thang chạm sàn, tiếng lim vặn kéo dài.",
+    "fx": "Đất rơi qua vùng nến. Rễ lim đổ bóng lên vách.",
+    "enter": "Vòng 4 cháy đủ năm ngọn.",
+    "next": [
+      [
+        "08B",
+        "Khi bóng phủ hết khung cửa"
+      ],
+      [
+        "08L",
+        "Khi Minh trở lại sân"
+      ]
+    ],
+    "src": "CT §7 · GP §1,7 · KT 36–37,42",
+    "note": "Để người chơi tự nhận ra bóng. Chương 4 không có cú hù đột ngột.",
+    "prop": "chain"
+  },
+  {
+    "id": "08B",
+    "ch": "4",
+    "name": "Tuần tra kéo xích",
+    "place": "Hiên trước",
+    "mode": "AI",
+    "camera": "Toàn thân nhìn dọc hiên, chừa chỗ cho đuôi xích.",
+    "duration": 3.2,
+    "beats": [
+      "Chân phải mở ngang.",
+      "Vai phải luồn qua cột.",
+      "Tay trái kéo xích trễ một bước.",
+      "Chân sau thu về lệch trục."
+    ],
+    "motion": "walk",
+    "cue": "Vòng sắt trượt gạch, ngắt khi đổi chân.",
+    "fx": "Gấu áo huyết dụ sẫm lướt sát nền ẩm.",
+    "enter": "Quỷ đã thoát sau vòng 4. Duy trì đến Chương 5.",
+    "next": [
+      [
+        "08B",
+        "Chưa có dấu"
+      ],
+      [
+        "08C",
+        "Đèn trong 7 m, chạy trong 10 m hoặc khom trong 2 m"
+      ],
+      [
+        "08F",
+        "Gặp xà thấp"
+      ],
+      [
+        "08K",
+        "Vòng 5 an toàn"
+      ],
+      [
+        "08M",
+        "Xác nhận thắp vòng 5 khi thiếu bài vị"
+      ],
+      [
+        "08N",
+        "Hoàn thành Nghịch Trận"
+      ]
+    ],
+    "src": "GP §5 · NV Hào · MP 08",
+    "note": "Dáng cao 2,30 m, tay quá gối. Dù ở pha săn mạnh nhất, giữ quy tắc dịch chuyển và báo đòn.",
+    "prop": "chain"
+  },
+  {
+    "id": "08C",
+    "ch": "4",
+    "name": "Khựng lại nghe động",
+    "place": "Hiên trước",
+    "mode": "AI",
+    "camera": "Trung nghiêng, lấy nét từ mắt xích lên tai.",
+    "duration": 1.4,
+    "beats": [
+      "Gót dừng giữa bước.",
+      "Xích đổ thành vòng lỏng.",
+      "Đầu xoay về nguồn động.",
+      "Vai nghiêng theo sau."
+    ],
+    "motion": "listen",
+    "cue": "Tiếng sắt tắt trước tiếng thở của Minh.",
+    "fx": "Hai đốm đỏ rất nhỏ lộ dưới tóc ướt.",
+    "enter": "Nhận sáng hoặc tiếng thoáng qua. Khi Lý trí bằng 0, tiếng thở cũng lộ vị trí.",
+    "next": [
+      [
+        "08D",
+        "Thấy rõ hơn 1 giây"
+      ],
+      [
+        "08G",
+        "Mất dấu 3 giây"
+      ],
+      [
+        "08I",
+        "Minh đốt hương hoặc đang giải đố"
+      ]
+    ],
+    "src": "GP §3,5 · MP 08",
+    "note": "Không cho lao chỉ vì nghe động. Thể hiện hướng nghe bằng vai và phụ đề.",
+    "prop": "chain"
+  },
+  {
+    "id": "08D",
+    "ch": "4",
+    "name": "Gõ móng báo đòn",
+    "place": "Gian Giữa",
+    "mode": "AI",
+    "camera": "Trung cận bên phải, luôn thấy tay và khoảng trống để tránh.",
+    "duration": 1.5,
+    "beats": [
+      "Tay phải chạm lim.",
+      "Ngón út cong lên.",
+      "Móng gõ, nhẫn ngọc hắt sáng.",
+      "Chân trụ nén, thân ghìm thấp."
+    ],
+    "motion": "tap",
+    "cue": "Lặp âm móng của Hào người, ngắt trước khi lao.",
+    "fx": "Dùng ánh nến bắt cạnh nhẫn, tránh quầng sáng.",
+    "enter": "Đã nhận ra Minh ở tầm nhìn rõ.",
+    "next": [
+      [
+        "08E",
+        "Hết nhịp gõ và đường trống"
+      ],
+      [
+        "08I",
+        "Then, hương hoặc cận cảnh chặn đòn"
+      ],
+      [
+        "08G",
+        "Mất dấu 3 giây"
+      ]
+    ],
+    "src": "NV Hào · GP §5 · MP 08",
+    "note": "Mỗi lần lao đều phải có dấu báo. Tay trái mang xích, tay phải đeo nhẫn.",
+    "prop": "ring"
+  },
+  {
+    "id": "08E",
+    "ch": "4",
+    "name": "Lao dọc hiên",
+    "place": "Hiên trước",
+    "mode": "AI",
+    "camera": "Góc nhìn Minh lùi dọc hiên, giữ thấy mép cửa thoát.",
+    "duration": 1.6,
+    "beats": [
+      "Hông nhả khỏi chân trụ.",
+      "Vai phải xé đường chéo.",
+      "Tay vươn, xích bật căng.",
+      "Gót ghì nền, xích vượt lên."
+    ],
+    "motion": "lunge",
+    "cue": "Mõ dồn, gỗ rền, thoáng một tiếng “của tao”.",
+    "fx": "Nước bắn thấp sau gót. Giảm rung vẫn đọc được cú lao.",
+    "enter": "Đã gõ móng. Truy đuổi ở 2,8 m/s.",
+    "next": [
+      [
+        "08J",
+        "Chạm Minh ngoài vùng an toàn"
+      ],
+      [
+        "08I",
+        "Cửa bị chốt hoặc có bảo hộ"
+      ],
+      [
+        "08F",
+        "Vướng xà"
+      ],
+      [
+        "08G",
+        "Mất dấu 3 giây"
+      ],
+      [
+        "08D",
+        "Còn thấy, chuẩn bị lao tiếp"
+      ]
+    ],
+    "src": "GP §5 · NV Hào · KT §2",
+    "note": "Minh chạy 3 m/s. Không tăng tốc để ép bắt, không xuyên cửa đã cài.",
+    "prop": "chain"
+  },
+  {
+    "id": "08F",
+    "ch": "4",
+    "name": "Luồn qua xà thấp",
+    "place": "Cửa Gian Hữu",
+    "mode": "AI",
+    "camera": "Ngang cửa, giữ đủ xà trên và ngưỡng dưới.",
+    "duration": 2.4,
+    "beats": [
+      "Hạ gáy, xoay vai.",
+      "Hạ hông, co chân trước qua ngưỡng.",
+      "Rễ lướt sát mặt dưới xà.",
+      "Chân sau bước qua, thân mới mở."
+    ],
+    "motion": "crouch",
+    "cue": "Đầu rễ quệt lim, xích gõ vào ngưỡng.",
+    "fx": "Bụi rơi lệch sau bờ vai, không xuyên xà.",
+    "enter": "Trên đường tuần hoặc đuổi qua khung thấp.",
+    "next": [
+      [
+        "08B",
+        "Qua cửa khi tuần"
+      ],
+      [
+        "08D",
+        "Mục tiêu còn rõ sau khi qua cửa"
+      ],
+      [
+        "08G",
+        "Mất dấu 3 giây"
+      ],
+      [
+        "08I",
+        "Cửa kịp cài"
+      ]
+    ],
+    "src": "HS Quỷ Trùng · KT §2 · GP §5",
+    "note": "Kiểm tra độ hở của rễ và mắt xích trên mô hình cửa thực tế.",
+    "prop": "chain"
+  },
+  {
+    "id": "08G",
+    "ch": "4",
+    "name": "Lục sau bình phong",
+    "place": "Gian Hữu",
+    "mode": "AI",
+    "camera": "Máy thấp sau chõng, nhìn qua mép giấy dó của bình phong.",
+    "duration": 4,
+    "beats": [
+      "Bóng dừng tại điểm mất dấu.",
+      "Tay phải hé bình phong.",
+      "Cúi nhìn sang gầm chõng.",
+      "Buông khung, ngoái về hiên."
+    ],
+    "motion": "reach",
+    "cue": "Khung gỗ cót két, xích rê thành cung.",
+    "fx": "Giữ bóng tách khỏi các chữ ghép trên giấy.",
+    "enter": "Mất dấu 3 giây. Xét hai chỗ nấp gần nhất.",
+    "next": [
+      [
+        "08C",
+        "Có tín hiệu mới"
+      ],
+      [
+        "08H",
+        "Không thấy sau 20 giây"
+      ],
+      [
+        "08G",
+        "Chưa hết thời gian, đổi chỗ kiểm tra"
+      ],
+      [
+        "08N",
+        "Rải thuốc sau khi đã dập đủ nến"
+      ]
+    ],
+    "src": "GP §5 · KT 30,33",
+    "note": "Không xét trùng hai lần liền. Đánh dấu nơi người chơi dùng quá hai lần.",
+    "prop": "wood"
+  },
+  {
+    "id": "08H",
+    "ch": "4",
+    "name": "Rút sau tiếng chiêng",
+    "place": "Gian Giữa",
+    "mode": "AI",
+    "camera": "Giữ khoảng trống giữa hạc đồng và cột, máy đứng yên.",
+    "duration": 3.8,
+    "beats": [
+      "Quay vai che đôi mắt.",
+      "Xích rời khỏi vệt trăng.",
+      "Bóng khuất sau hạc đồng.",
+      "Chiêng ngừng rung."
+    ],
+    "motion": "fade",
+    "cue": "Giảm tiếng sắt theo khoảng cách rồi trả về im lặng.",
+    "fx": "Giữ vệt sáng cố định khi bóng rút.",
+    "enter": "Đã 20 giây không tìm thấy Minh.",
+    "next": [
+      [
+        "08B",
+        "Sau ít nhất 3 phút yên nếu vừa truy đuổi"
+      ],
+      [
+        "08K",
+        "Khi vào pha dập nến, giữ thời gian yên còn lại"
+      ]
+    ],
+    "src": "GP §5 · KT 44",
+    "note": "Không đổi vị trí đột ngột trước mắt người chơi.",
+    "prop": "chain"
+  },
+  {
+    "id": "08I",
+    "ch": "4",
+    "name": "Bị chặn ngoài tầm tay",
+    "place": "Cửa gian",
+    "mode": "AI",
+    "camera": "Cận then phía Minh, bóng tay đổ qua khe.",
+    "duration": 2.8,
+    "beats": [
+      "Tay in bóng trên ván.",
+      "Then rung sát rãnh.",
+      "Đầu móng trượt dọc khe.",
+      "Bàn tay rút khỏi mép."
+    ],
+    "motion": "pull",
+    "cue": "Ván rền ở cửa. Khi có hương chỉ còn xích xa.",
+    "fx": "Nếu dùng hương, khói vạch ranh giới thay cho cánh cửa.",
+    "enter": "Minh ghì then, dùng hương dự trữ hoặc đang ở màn giải đố cận cảnh.",
+    "next": [
+      [
+        "08G",
+        "Đã mất dấu 3 giây"
+      ],
+      [
+        "08C",
+        "Hết bảo hộ, còn tín hiệu"
+      ],
+      [
+        "08I",
+        "Vẫn giải đố hoặc hương còn hiệu lực"
+      ]
+    ],
+    "src": "GP §2,3,5",
+    "note": "Hương bảo vệ 10 giây. Trong cận cảnh chỉ báo động. Có thể tắt thao tác ghì then.",
+    "prop": "door"
+  },
+  {
+    "id": "08J",
+    "ch": "4",
+    "name": "Bắt Minh",
+    "place": "Hiên trước",
+    "mode": "AI",
+    "camera": "Góc nhìn Minh. Bàn tay quỷ che ống kính rồi cắt đen.",
+    "duration": 1.2,
+    "beats": [
+      "Cánh tay ngang lối.",
+      "Mắt xích rơi vào tiền cảnh.",
+      "Lòng tay che kín khung.",
+      "Trả cảnh tại mốc lưu."
+    ],
+    "motion": "hold",
+    "cue": "Xích chạm nền rồi ngắt sạch.",
+    "fx": "Che bằng bóng áo, không chớp trắng.",
+    "enter": "Tay quỷ chạm Minh khi không có bảo hộ.",
+    "next": [
+      [
+        "08B",
+        "Tải mốc trước cuộc đuổi thường"
+      ],
+      [
+        "08K",
+        "Tải lại khi đang dập nến"
+      ]
+    ],
+    "src": "GP §4–5 · CT §8",
+    "note": "Đây là lần bắt dẫn tới tải lại. Giữ các vòng đã dập, không tính là kết thúc.",
+    "prop": "chain"
+  },
+  {
+    "id": "08K",
+    "ch": "5",
+    "name": "Săn lúc dập nến",
+    "place": "Gian Giữa",
+    "mode": "AI",
+    "camera": "Từ hương án nhìn ra, chừa lối về Gian Hữu.",
+    "duration": 3,
+    "beats": [
+      "Nến vòng cuối sáng đủ.",
+      "Bóng rễ tách đôi trên cột.",
+      "Đầu xoay theo vệt đèn.",
+      "Xích quét ngang hạc đồng."
+    ],
+    "motion": "turn",
+    "cue": "Chiêng gần, móng chỉ gõ khi thấy rõ Minh.",
+    "fx": "Mỗi vòng tắt để lại sáp ấm, giữ đường đi đọc được.",
+    "enter": "Vòng 5 sáng sau khi đặt đúng bài vị Hào. Dập 5 → 1 qua Gian Giữa, Gian Hữu, Gian Tả, Chái Đông rồi Chái Tây.",
+    "next": [
+      [
+        "08C",
+        "Có tín hiệu trong pha săn mạnh nhất"
+      ],
+      [
+        "08B",
+        "Chưa thấy Minh, giữ pha săn"
+      ],
+      [
+        "08N",
+        "Dập đủ và rải thuốc quanh cột"
+      ]
+    ],
+    "src": "GP §1,4–5 · CT §8 · KT 38,42,44",
+    "note": "Giữ luật báo đòn, cự ly và bảo hộ. Tăng áp lực bằng bố cục âm thanh, tránh tự tăng tốc.",
+    "prop": "candle"
+  },
+  {
+    "id": "08L",
+    "ch": "4",
+    "name": "Bóng áo dưới giếng",
+    "place": "Sân Giếng",
+    "mode": "Hậu cảnh",
+    "camera": "Máy nhìn xuống giếng, giữ một viền đá ong làm mốc.",
+    "duration": 3.6,
+    "beats": [
+      "Mặt nước hứng trăng.",
+      "Gợn tách bóng của Minh.",
+      "Vạt áo mục hiện sát vai bóng.",
+      "Chỉ còn vành giếng và trăng."
+    ],
+    "motion": "look",
+    "cue": "Nước nhỏ từ dây gầu, một mắt xích vọng sâu.",
+    "fx": "Giới hạn bóng vào mặt nước, tránh dựng thêm thực thể ở sân.",
+    "enter": "Minh soi giếng sau Chương 4.",
+    "next": [
+      [
+        "08B",
+        "Rời giếng khi vẫn đang khám phá"
+      ]
+    ],
+    "src": "KT 2 · CT §8 · MP 08",
+    "note": "Phân biệt với kết Mượn Xác, khi người phản chiếu mang mặt Hào.",
+    "prop": "well"
+  },
+  {
+    "id": "08M",
+    "ch": "K",
+    "name": "Đòi người thế chỗ",
+    "place": "Hương án",
+    "mode": "Kết thúc",
+    "camera": "Góc nhìn Minh hạ về sát ván, cắt sang bài vị trống.",
+    "duration": 3.5,
+    "beats": [
+      "Ngọn cuối bắt lửa.",
+      "Cột toác dọc thân.",
+      "Bóng bàn tay quét xuống.",
+      "Minh khuất, bài vị còn lại."
+    ],
+    "motion": "pull",
+    "cue": "Lim tách mạnh rồi chìm xuống âm đất trầm.",
+    "fx": "Khe nứt ăn mất ánh nến. Không dùng ánh lửa bao trùm.",
+    "enter": "Xác nhận thắp vòng 5 khi chưa đặt bài vị đúng tên.",
+    "next": [],
+    "src": "CT §8 · GP §4,7",
+    "note": "Mệnh Nối Mệnh. Kế cảnh Khải viết tên Minh, mốc lặp 2056. Không tải lại như lúc bị bắt.",
+    "prop": "candle"
+  },
+  {
+    "id": "08N",
+    "ch": "K",
+    "name": "Dừng ở vòng thuốc",
+    "place": "Cột Trấn",
+    "mode": "Đề xuất",
+    "camera": "Cận tay phải dưới chân cột, lấy nét vào chiếc nhẫn.",
+    "duration": 3.8,
+    "beats": [
+      "Bột thuốc chạm nền.",
+      "Tay trụ thoáng co.",
+      "Móng út dừng trên mặt gỗ.",
+      "Xích lắng, cắt sang bình minh."
+    ],
+    "motion": "freeze",
+    "cue": "Ngưng trước tiếng gõ cuối. Thay bằng gió sân.",
+    "fx": "Vệt sáng trời bò lên đường nứt, chưa lộ toàn thân.",
+    "enter": "Nghịch Trận đã dập đủ năm vòng và rải thuốc.",
+    "next": [],
+    "src": "CT §8,10 · GP §4",
+    "note": "Đề xuất điểm cắt để ngỏ Hào được thả hay bị giam. Không tự kết luận số phận.",
+    "prop": "medicine"
+  },
+  {
+    "id": "10A",
+    "ch": "1",
+    "name": "Phủ vạt áo lên người giấu mặt",
+    "place": "Khe vách bếp",
+    "mode": "Ký ức",
+    "camera": "Qua mắt Mận. Khung dọc hẹp chỉ thấy tay và vạt áo.",
+    "duration": 3.6,
+    "beats": [
+      "Ngón nhuộm đỏ lướt qua khe.",
+      "Vạt vải mở ngang cổ tay.",
+      "Bàn tay vuốt phẳng nếp áo.",
+      "Vải khuất sau mép vách."
+    ],
+    "motion": "left",
+    "cue": "Vải sột soạt, guốc mộc lại gần.",
+    "fx": "Gạch sạch hắt đèn ấm, viền khe tối.",
+    "enter": "Mận trụ được tới lúc thấy Mợ Hai trong ký ức.",
+    "next": [],
+    "src": "CT §4,7 · NV Lụa · MP 10",
+    "note": "Giấu mặt, nhẫn và gáy người nhận áo. Cảnh Lụa đổi bát cho Hào say chỉ dựng lại sau cú lật Chương 4 (07C).",
+    "prop": "thread"
+  },
+  {
+    "id": "10B",
+    "ch": "2",
+    "name": "Đưa thoi hai nhịp",
+    "place": "Khung cửi",
+    "mode": "Ký ức",
+    "camera": "Nhìn qua mặt gương, cận chéo bàn tay và lược dệt.",
+    "duration": 3.2,
+    "beats": [
+      "Bàn tay giữ mép khung.",
+      "Thoi lướt qua sợi dọc.",
+      "Lược ép, đầu ngón đỏ dừng.",
+      "Đường chỉ khớp mẫu trong gương."
+    ],
+    "motion": "reach",
+    "cue": "Thoi gõ thành cặp, một hơi ru đứt quãng.",
+    "fx": "Trong gương gỗ lim còn mới. Ngoài gương sợi đứt rủ xuống.",
+    "enter": "Minh soi khung bằng gương đồng. Hồi ức chỉ hiện trong mặt gương.",
+    "next": [
+      [
+        "10C",
+        "Nghiêng về phía bàn phấn"
+      ],
+      [
+        "10B",
+        "Cần xem lại mẫu"
+      ],
+      [
+        "10M",
+        "Dệt được chữ Oan và thắp vòng 2"
+      ]
+    ],
+    "src": "GP §4 · KT 16,18 · NV Lụa",
+    "note": "Chương 2 xem ký ức qua gương. Lụa còn sống vấn tóc, giữ tay ở khung cửi.",
+    "prop": "thread"
+  },
+  {
+    "id": "10C",
+    "ch": "2",
+    "name": "Móng tay trong gương",
+    "place": "Bàn phấn",
+    "mode": "Vật chứng",
+    "camera": "Đặc tả mặt gương nghiêng, lấy nét từ cổ tới đầu ngón.",
+    "duration": 4.2,
+    "beats": [
+      "Tóc rủ thành hai dải tối.",
+      "Cằm hé vệt dây ở cổ.",
+      "Ngón nhuộm chỉ tì lên mép đồng.",
+      "Móng lành hiện trọn, bóng rút."
+    ],
+    "motion": "mirror",
+    "cue": "Âm gương chạm gỗ, hơi ru hụt giữa chừng.",
+    "fx": "Bắt sáng rất mảnh trên móng, dấu cổ chỉ là vệt hằn.",
+    "enter": "Minh tìm dấu vết trên gương. Lưng gương có mật thư tùy chọn.",
+    "next": [
+      [
+        "10D",
+        "Mở hầm khi có chìa"
+      ],
+      [
+        "10B",
+        "Soi khung cửi"
+      ],
+      [
+        "10E",
+        "Trở ra khỏi cảnh soi"
+      ]
+    ],
+    "src": "NV Lụa · CT §6–7 · MP 10",
+    "note": "Gợi chuyện dựng hiện trường. Tên trong thư vẫn nhòe đến sau Chương 4.",
+    "prop": "mirror"
+  },
+  {
+    "id": "10D",
+    "ch": "2",
+    "name": "Đôi chân ở bậc thứ hai",
+    "place": "Hầm Bếp",
+    "mode": "Trực diện",
+    "camera": "Góc Minh xuống thang, cắt khuôn từ gối trở xuống.",
+    "duration": 1.8,
+    "beats": [
+      "Đèn rọi bậc gỗ trống.",
+      "Hai bàn chân lạnh chắn sáng.",
+      "Gấu quần lĩnh chạm bậc hai.",
+      "Vệt sáng trở lại, bậc đã trống."
+    ],
+    "motion": "freeze",
+    "cue": "Bậc kêu trước khi đôi chân lộ, rồi lặng.",
+    "fx": "Da chân cùng sắc lạnh với mặt. Vải đen bắt một đường phản quang.",
+    "enter": "Mở cửa sập Bếp bằng chìa Chương 2 rồi xuống lấy chỉ.",
+    "next": [
+      [
+        "10B",
+        "Mang chỉ đỏ về khung"
+      ],
+      [
+        "10E",
+        "Rời hầm"
+      ]
+    ],
+    "src": "KT 9, Hầm Bếp · GP §7 · MP 10",
+    "note": "Không cho chân bước. Chỉ hù một lần, không trộn với cú lao do nhìn thẳng.",
+    "prop": "none"
+  },
+  {
+    "id": "10E",
+    "ch": "2",
+    "name": "Tuần quanh khung cửi",
+    "place": "Chái Đông",
+    "mode": "AI",
+    "camera": "Toàn từ cuối giường, để thấy khoảng trống giữa tóc và nền.",
+    "duration": 3.8,
+    "beats": [
+      "Bóng đứng sau màn gai.",
+      "Tóc đổ thẳng tới gạch.",
+      "Vệt trăng bò qua gương trái.",
+      "Dáng người vẫn thẳng đứng."
+    ],
+    "motion": "idle",
+    "cue": "Lời ru rất khẽ, thoi xa đều hai nhịp.",
+    "fx": "Trăng sọc trên áo nâu, yếm sen, quần lĩnh đen.",
+    "enter": "Từ Chương 2, giới hạn trong buồng trước khi vòng 2 cháy.",
+    "next": [
+      [
+        "10F",
+        "Ánh đèn lọt trong 5 m"
+      ],
+      [
+        "10G",
+        "Người chơi nhìn thẳng"
+      ],
+      [
+        "10H",
+        "Khuất mắt và có đích hợp lệ"
+      ],
+      [
+        "10M",
+        "Thắp vòng 2"
+      ]
+    ],
+    "src": "GP §1,5 · KT 16–18 · MP 10",
+    "note": "Cố định gót và thân. Tay trái ôm sát cán gương. Không thêm bước hay nhịp thở người sống.",
+    "prop": "mirror"
+  },
+  {
+    "id": "10F",
+    "ch": "2",
+    "name": "Dò ánh đèn",
+    "place": "Chái Đông",
+    "mode": "AI",
+    "camera": "Trung qua khe màn, lấy mặt đồng làm tín hiệu.",
+    "duration": 1.6,
+    "beats": [
+      "Đốm vàng chạm rèm.",
+      "Tiếng ru dứt, mặt đồng lóe.",
+      "Tóc che nửa gò má.",
+      "Ánh mắt hướng về đèn."
+    ],
+    "motion": "listen",
+    "cue": "Im ngay giữa hơi ru, còn tiếng vải chạm gỗ.",
+    "fx": "Hắt vàng trên đồng cũ, tránh chớp toàn hình.",
+    "enter": "Đèn Minh lọt bán kính 5 m. Dùng ánh và tiếng thay cho bước quay người.",
+    "next": [
+      [
+        "10G",
+        "Minh nhìn thẳng"
+      ],
+      [
+        "10H",
+        "Thấy rõ hơn 1 giây khi Minh quay đi"
+      ],
+      [
+        "10L",
+        "Minh tắt đèn, soi gương và lùi"
+      ],
+      [
+        "10J",
+        "Mất dấu 3 giây"
+      ]
+    ],
+    "src": "GP §5 · NV Lụa · KT 17",
+    "note": "Chỉ đổi vị trí ngoài tầm nhìn trực tiếp. Không dùng luật một giây để ghi đè ngưỡng nhìn thẳng.",
+    "prop": "lantern"
+  },
+  {
+    "id": "10G",
+    "ch": "2",
+    "name": "Bất động khi chạm mắt",
+    "place": "Buồng Thêu",
+    "mode": "AI",
+    "camera": "Cận vừa chính diện. Không rung máy hay tự ép người chơi nhìn.",
+    "duration": 2,
+    "beats": [
+      "Ánh mắt gặp nhau.",
+      "Đốm sáng bám trên viền đồng.",
+      "Sợi chỉ tiền cảnh căng dần.",
+      "Đến hai giây bóng vẫn đứng."
+    ],
+    "motion": "freeze",
+    "cue": "Khoảng im kéo dài, sợi dệt bật khẽ sát ngưỡng.",
+    "fx": "Vệt phản trên gương thu nhỏ dần. Nhân vật giữ nguyên dáng.",
+    "enter": "Minh nhìn trực tiếp. Chỉ đếm khi đường nhìn liên tục.",
+    "next": [
+      [
+        "10I",
+        "Nhìn trực tiếp quá 2 giây"
+      ],
+      [
+        "10H",
+        "Rời mắt và để lộ vị trí"
+      ],
+      [
+        "10L",
+        "Chuyển qua gương, tắt đèn và lùi"
+      ]
+    ],
+    "src": "GP §5 · HS Lụa",
+    "note": "Đúng 2 giây vẫn đứng. Nhìn qua gương không cộng vào thời gian nhìn trực tiếp.",
+    "prop": "mirror"
+  },
+  {
+    "id": "10H",
+    "ch": "2",
+    "name": "Đổi chỗ ngoài tầm nhìn",
+    "place": "Chái Đông",
+    "mode": "AI",
+    "camera": "Khóa vị trí hai mốc bằng cột giường và mép màn.",
+    "duration": 1.4,
+    "beats": [
+      "Bóng đứng sát cột giường.",
+      "Rèm kín khung khi Minh quay.",
+      "Bóng hiện ở điểm mới ngoài tầm mắt.",
+      "Mở khung, dáng cũ gần hơn 2 m."
+    ],
+    "motion": "fade",
+    "cue": "Tiếng lụa chuyển hướng đột ngột, không tiếng bước.",
+    "fx": "Cắt kín dưới vật che, giữ chiều chiếu trăng trước và sau.",
+    "enter": "Tầm nhìn trực tiếp bị cắt, đích cách 2 m nằm trên nền trống.",
+    "next": [
+      [
+        "10G",
+        "Minh nhìn lại"
+      ],
+      [
+        "10H",
+        "Vẫn khuất, còn đường đuổi"
+      ],
+      [
+        "10L",
+        "Minh dùng gương để lùi"
+      ],
+      [
+        "10J",
+        "Mất dấu 3 giây"
+      ],
+      [
+        "10N",
+        "Bắt kịp ngoài cận cảnh"
+      ]
+    ],
+    "src": "GP §5 · NV Lụa",
+    "note": "Không nội suy trượt trên nền, không xuyên vách. Nếu thiếu đích hợp lệ, giữ nguyên chỗ.",
+    "prop": "mirror"
+  },
+  {
+    "id": "10I",
+    "ch": "2",
+    "name": "Lao khi bị nhìn lâu",
+    "place": "Chái Đông",
+    "mode": "AI",
+    "camera": "Từ chính diện tĩnh tới cận sát, chừa khe lùi bên phải.",
+    "duration": 1.2,
+    "beats": [
+      "Đầu vẫn thẳng trong màn tóc.",
+      "Mặt gương chúc xuống.",
+      "Cả dáng đổ tới không lấy đà.",
+      "Tóc phủ viền khung hình."
+    ],
+    "motion": "lunge",
+    "cue": "Một nhịp vải quất, tiếng ru tắt hẳn.",
+    "fx": "Vệt trăng lướt ngược trên tóc, không chớp trắng.",
+    "enter": "Đã vượt 2 giây nhìn thẳng. Đây là ngoại lệ của luật đứng yên.",
+    "next": [
+      [
+        "10N",
+        "Đòn chạm ngoài vùng bảo vệ"
+      ],
+      [
+        "10L",
+        "Lùi khỏi đường lao hoặc đang giải đố"
+      ],
+      [
+        "10J",
+        "Mất dấu 3 giây"
+      ]
+    ],
+    "src": "GP §5 · MP 10",
+    "note": "Lao thẳng, không chạy. Dừng trước điểm chạm khi Minh giải đố ở góc cận.",
+    "prop": "mirror"
+  },
+  {
+    "id": "10J",
+    "ch": "2",
+    "name": "Lục sau màn gai",
+    "place": "Buồng Thêu",
+    "mode": "AI",
+    "camera": "Từ gầm giường, màn chia khung thành hai nơi nấp.",
+    "duration": 4,
+    "beats": [
+      "Vải khẽ phồng lên.",
+      "Tóc rủ ở chân màn.",
+      "Khung tối khi rèm khép.",
+      "Tóc hiện phía gầm giường."
+    ],
+    "motion": "look",
+    "cue": "Hai tiếng vải cọ gỗ khác phía, kế đó im.",
+    "fx": "Bóng mờ sau màn thay cho động tác bước.",
+    "enter": "Mất dấu 3 giây. Kiểm tra hai chỗ nấp hợp lệ gần nhất.",
+    "next": [
+      [
+        "10F",
+        "Có đèn mới"
+      ],
+      [
+        "10G",
+        "Bị nhìn thẳng"
+      ],
+      [
+        "10K",
+        "Không thấy sau 20 giây"
+      ],
+      [
+        "10J",
+        "Đổi nơi tìm trong thời gian còn lại"
+      ]
+    ],
+    "src": "GP §5 · KT 17",
+    "note": "Chỉ dịch khi khuất mắt. Không lục trùng hai lượt liền, nhớ nơi đã dùng quá hai lần.",
+    "prop": "thread"
+  },
+  {
+    "id": "10K",
+    "ch": "2",
+    "name": "Rút khỏi màn",
+    "place": "Chái Đông",
+    "mode": "AI",
+    "camera": "Cố định máy ở khung cửi, giữ vệt trăng ngang nền.",
+    "duration": 2.8,
+    "beats": [
+      "Tóc in trên rèm.",
+      "Vải buông che kín bóng.",
+      "Khung rèm hé ra trống rỗng.",
+      "Sợi chỉ ngừng rung."
+    ],
+    "motion": "fade",
+    "cue": "Hơi ru mỏng dần, trả lại im lặng.",
+    "fx": "Gương chỉ còn phản khung cửa, không để bóng sót.",
+    "enter": "Đã 20 giây không tìm thấy Minh.",
+    "next": [
+      [
+        "10E",
+        "Sau ít nhất 3 phút yên nếu vừa truy đuổi"
+      ]
+    ],
+    "src": "GP §5 · KT 16–17",
+    "note": "Từ Chương 3, tấm vải đỏ dài dần dù người dệt đã khuất.",
+    "prop": "thread"
+  },
+  {
+    "id": "10L",
+    "ch": "2",
+    "name": "Theo dõi qua gương",
+    "place": "Buồng Thêu",
+    "mode": "AI",
+    "camera": "Gương của Minh ở góc dưới, giữ lối lùi ngoài vành.",
+    "duration": 3.4,
+    "beats": [
+      "Minh đưa gương vào khung.",
+      "Bóng Lụa nằm gọn trong đĩa.",
+      "Đèn tắt, viền đồng lạnh đi.",
+      "Minh lùi, bóng nhỏ dần."
+    ],
+    "motion": "mirror",
+    "cue": "Tiếng bấc tắt và nhịp lùi, Lụa không bước.",
+    "fx": "Trăng bạc giữ hình phản chiếu đủ đọc trong tối.",
+    "enter": "Minh dùng gương để theo dõi hoặc cận cảnh đang chặn bắt.",
+    "next": [
+      [
+        "10J",
+        "Mất dấu 3 giây"
+      ],
+      [
+        "10F",
+        "Bật lại đèn trong 5 m"
+      ],
+      [
+        "10G",
+        "Bỏ gương, nhìn thẳng"
+      ],
+      [
+        "10L",
+        "Vẫn giải đố, chỉ báo động"
+      ]
+    ],
+    "src": "GP §5 · KT 18",
+    "note": "Gương giúp quan sát gián tiếp. Phân biệt gương Minh cầm với bóng gương của Lụa.",
+    "prop": "mirror"
+  },
+  {
+    "id": "10M",
+    "ch": "2",
+    "name": "Vượt ngưỡng ra hiên",
+    "place": "Hiên Chái Đông",
+    "mode": "Trực diện",
+    "camera": "Nhìn từ mâm nến dọc cửa ra hiên chung.",
+    "duration": 3.6,
+    "beats": [
+      "Nến thứ năm bắt sáng.",
+      "Bóng đứng còn ở trong nhà.",
+      "Cánh cửa quét kín khung.",
+      "Bên ngoài hiện một dải tóc."
+    ],
+    "motion": "fade",
+    "cue": "Then Gian Tả bật, tiếng ru vọng dọc hiên.",
+    "fx": "Ánh nến chỉ chạm ngưỡng, bóng ra ngoài dưới trăng.",
+    "enter": "Thắp đủ vòng 2 sau khi dệt chữ Oan.",
+    "next": [
+      [
+        "10E",
+        "Mở rộng vùng tuần ra hiên"
+      ],
+      [
+        "10F",
+        "Đèn Minh ở trong 5 m"
+      ]
+    ],
+    "src": "GP §1 · KT 22 · CT §7",
+    "note": "Giữ luật khuất mắt tại ngưỡng. Không cho Lụa ra hiên trước vòng 2.",
+    "prop": "candle"
+  },
+  {
+    "id": "10N",
+    "ch": "2",
+    "name": "Bóng che lối",
+    "place": "Chái Đông",
+    "mode": "Đề xuất",
+    "camera": "Cận viền đồng, giữ khung tròn đến điểm cắt.",
+    "duration": 1.2,
+    "beats": [
+      "Dáng chắn cửa.",
+      "Mặt đồng che đèn.",
+      "Tóc tối kín khung.",
+      "Cắt về mốc lưu."
+    ],
+    "motion": "hold",
+    "cue": "Đồng gõ khô một tiếng, trả về âm buồng.",
+    "fx": "Dùng bóng che thay cho ánh lóe.",
+    "enter": "Đã chạm ngoài cận cảnh và không có vùng an toàn.",
+    "next": [
+      [
+        "10E",
+        "Tải mốc trước cuộc đuổi"
+      ]
+    ],
+    "src": "GP §5,8",
+    "note": "Đề xuất cách chuyển về mốc lưu khi Lụa bắt được Minh, chờ duyệt.",
+    "prop": "mirror"
+  },
+  {
+    "id": "13A",
+    "ch": "2",
+    "name": "Ba trang của Thầy Bảy",
+    "place": "Hầm Bếp · Gác Mái · Huyết Huyệt",
+    "mode": "Vật chứng",
+    "camera": "Cận trang vừa nhặt. Chỉ hiện nét mực của người viết.",
+    "duration": 3.6,
+    "beats": [
+      "Nếp giấy bung khỏi mép gấp.",
+      "Ánh đèn bắt một hàng chữ.",
+      "Mực lộ nét kết bút riêng.",
+      "Gấp trang cất vào sổ."
+    ],
+    "motion": "write",
+    "cue": "Sợi giấy giòn, tiếng móng tay vuốt nếp.",
+    "fx": "Góc giấy che phần chưa soi, không dựng bóng thầy.",
+    "enter": "Nhặt tùy chọn tại hốc sau giá tre, xà phụ hoặc hốc vách Huyệt.",
+    "next": [
+      [
+        "13A",
+        "Còn trang khác và tìm được hốc mới"
+      ]
+    ],
+    "src": "CT §6,8 · KT Hầm Bếp, Gác Mái, Huyết Huyệt",
+    "note": "Chìa Hầm Bếp ở Chương 2. Nhặt tại ba điểm riêng, chỉ đủ ba trang mới hiện chữ khế ước.",
+    "prop": "letter"
+  },
+  {
+    "id": "13B",
+    "ch": "3",
+    "name": "Buộc chỉ quanh Cột Trấn",
+    "place": "Gian Giữa",
+    "mode": "Đề xuất",
+    "camera": "Cận ngang hông, nối cuộn chỉ với cột bằng một đường chéo.",
+    "duration": 4.8,
+    "beats": [
+      "Bốn màu ở đai lộ dưới tay áo.",
+      "Rút sợi đỏ khỏi cuộn bên hông.",
+      "Siết sợi vòng qua lim.",
+      "Ngón giữ nút trước khi buông."
+    ],
+    "motion": "pull",
+    "cue": "Tiếng tơ căng chìm dưới tiếng tụng đều.",
+    "fx": "Đèn dầu 1906 hắt lên gỗ mới. Chỉ đỏ rời khỏi đai.",
+    "enter": "Tư liệu diễn xuất cho cảnh dựng trận năm 1906.",
+    "next": [
+      [
+        "13C",
+        "Đã chọn tên Tín"
+      ]
+    ],
+    "src": "CT §3–4 · NV Thầy Bảy · MP 13",
+    "note": "Góc hồi tưởng chờ duyệt. Đai có lục, vàng, chàm, trắng. Chỉ đỏ ở cuộn riêng.",
+    "prop": "thread"
+  },
+  {
+    "id": "13C",
+    "ch": "3",
+    "name": "Ép Cẩn sắc bát thuốc",
+    "place": "Gian Tả",
+    "mode": "Ký ức",
+    "camera": "Góc Đồ Cẩn nhìn từ siêu thuốc lên bàn tay chỉ xuống.",
+    "duration": 3.4,
+    "beats": [
+      "Miệng bát còn trống.",
+      "Bóng tay ép ngang mặt bàn.",
+      "Thầy chỉ đúng bát cho cậu Tín.",
+      "Rút tay, mắt không chớp."
+    ],
+    "motion": "point",
+    "cue": "Giọng đều, tiếng siêu sôi lấn vào khoảng ngắt.",
+    "fx": "Than đỏ hắt thấp lên ống tay bạc mép.",
+    "enter": "Ký ức mở từ cân tiểu ly, tái hiện sức ép lên Đồ Cẩn.",
+    "next": [
+      [
+        "13D",
+        "Sau khi lộ mối liên hệ giữa thuốc và Lụa"
+      ]
+    ],
+    "src": "CT §4,7 · GP §6 · KT 25",
+    "note": "Không để thầy nhìn thấy việc tráo bát. Giữ niềm tin sai rằng người trong áo là Tín.",
+    "prop": "bowl"
+  },
+  {
+    "id": "13D",
+    "ch": "3",
+    "name": "Tuần theo tiếng mõ",
+    "place": "Gian Tả",
+    "mode": "AI",
+    "camera": "Toàn người từ sau án thư, lấy cạnh sập làm đường dẫn.",
+    "duration": 3.2,
+    "beats": [
+      "Hài cỏ lướt trên gạch.",
+      "Tay trái nâng mõ ngang ngực.",
+      "Một nhịp gõ, chuông phải rung.",
+      "Trở về trục thẳng đứng."
+    ],
+    "motion": "pray",
+    "cue": "Mõ đều, tiếng chuông rạn ngắn dưới lời tụng.",
+    "fx": "Lửa bếp viền áo tràng, khóa rõ đai thiếu màu đỏ.",
+    "enter": "Thầy Bảy săn trong ký ức của Cẩn ở Gian Tả.",
+    "next": [
+      [
+        "13D",
+        "Tiếp tục khi chưa thấy dấu"
+      ],
+      [
+        "13E",
+        "Có chạy trong 8 m hoặc bóng trong 6 m"
+      ]
+    ],
+    "src": "GP §5–6 · HS Thầy Bảy · MP 13",
+    "note": "Giữ mắt sâu không chớp, bước êm. Dùng khoảng ngắt để người chơi đọc trước trạng thái nghe.",
+    "prop": "bell"
+  },
+  {
+    "id": "13E",
+    "ch": "3",
+    "name": "Ngừng tụng để nghe",
+    "place": "Gian Tả",
+    "mode": "AI",
+    "camera": "Trung cận ba phần tư, cả mắt lẫn chuông đều rõ.",
+    "duration": 1.8,
+    "beats": [
+      "Môi khép giữa âm.",
+      "Chuông dừng trong tay phải.",
+      "Cổ hơi nghiêng về tiếng chạy.",
+      "Cằm quay thẳng về nguồn."
+    ],
+    "motion": "listen",
+    "cue": "Lời tụng và mõ cùng ngắt, còn tiếng siêu thuốc.",
+    "fx": "Ánh đồng đứng yên trên đường nứt của chuông.",
+    "enter": "Có dấu người trong tầm nhìn 6 m hoặc tiếng chạy trong 8 m.",
+    "next": [
+      [
+        "13F",
+        "Thấy rõ hơn 1 giây"
+      ],
+      [
+        "13G",
+        "Mất dấu 3 giây"
+      ],
+      [
+        "13E",
+        "Đang ở cận cảnh, chỉ báo động"
+      ]
+    ],
+    "src": "GP §5 · NV Thầy Bảy",
+    "note": "Âm báo nguy chính là khoảng lặng. Phụ đề cần báo hướng thầy ngừng tụng.",
+    "prop": "bell"
+  },
+  {
+    "id": "13F",
+    "ch": "3",
+    "name": "Đuổi vòng sập gụ",
+    "place": "Gian Tả",
+    "mode": "AI",
+    "camera": "Máy ở tầm mắt Cẩn, mép sập che chân theo từng góc cua.",
+    "duration": 2.6,
+    "beats": [
+      "Tà áo dịch trước bước dài.",
+      "Thân cao lướt dọc cạnh sập.",
+      "Hông ôm góc, vai giữ thẳng.",
+      "Chuông hất theo quán tính."
+    ],
+    "motion": "run",
+    "cue": "Mõ dồn, hài cỏ quệt gạch ở góc cua.",
+    "fx": "Bóng đổ dài chạy theo vách, không xuyên vật chắn.",
+    "enter": "Nhìn rõ Cẩn hơn 1 giây. Đuổi ở 2,7 m/s.",
+    "next": [
+      [
+        "13G",
+        "Mất dấu 3 giây"
+      ],
+      [
+        "13J",
+        "Bắt kịp ngoài cận cảnh"
+      ],
+      [
+        "13E",
+        "Cẩn đang thao tác cận cảnh"
+      ],
+      [
+        "13F",
+        "Còn thấy, tiếp tục đuổi"
+      ]
+    ],
+    "src": "GP §5–6 · KT 24,27",
+    "note": "Cho vòng qua sập để khuất sau tủ chè. Không cho tay bắt xuyên cạnh gỗ.",
+    "prop": "bell"
+  },
+  {
+    "id": "13G",
+    "ch": "3",
+    "name": "Rà tủ chè và gầm sập",
+    "place": "Gian Tả",
+    "mode": "AI",
+    "camera": "Qua kính mờ của tủ chè, giữ được cả mép sập ở xa.",
+    "duration": 4.6,
+    "beats": [
+      "Bóng dừng tại dấu cuối.",
+      "Nhìn qua khe tủ, chuông tì tay.",
+      "Quay hông về gầm sập.",
+      "Ngón đặt sát cạnh gỗ."
+    ],
+    "motion": "look",
+    "cue": "Chén sứ chạm nhau, lời tụng chưa trở lại.",
+    "fx": "Kính mờ chia đường viền đầu thành hai mảng.",
+    "enter": "Mất dấu 3 giây, chọn hai chỗ nấp gần nhất.",
+    "next": [
+      [
+        "13H",
+        "Lần đầu rà mép sập nếu đã đến nhịp hù"
+      ],
+      [
+        "13E",
+        "Có tín hiệu"
+      ],
+      [
+        "13I",
+        "Không thấy sau 20 giây"
+      ],
+      [
+        "13G",
+        "Còn thời gian, đổi nơi kiểm tra"
+      ]
+    ],
+    "src": "GP §5,7 · KT 24,27",
+    "note": "Không rà cùng một nơi hai lần liền. Nhớ nơi đã dùng quá hai lần. Không hù ở ngăn thuốc sai.",
+    "prop": "wood"
+  },
+  {
+    "id": "13H",
+    "ch": "3",
+    "name": "Đầu rủ ngược ở mép sập",
+    "place": "Gầm sập gụ",
+    "mode": "AI",
+    "camera": "Điểm nhìn sát nền từ dưới sập cao 35 cm. Mép gỗ chắn nửa trên.",
+    "duration": 2.2,
+    "beats": [
+      "Chỉ thấy hai hài cỏ.",
+      "Tay tì mép, thân gập từ hông.",
+      "Đầu cúi qua mép, đôi mắt hiện ngược.",
+      "Thân kéo lên, đầu biến khỏi khe."
+    ],
+    "motion": "bow",
+    "cue": "Ván chịu lực kêu cộc, một tiếng chuông rạn.",
+    "fx": "Khuôn mặt bắt ánh bếp trong khoảnh khắc, không chớp sáng.",
+    "enter": "Đến nhịp hù Chương 3, khi Cẩn ẩn dưới sập.",
+    "next": [
+      [
+        "13E",
+        "Thấy bóng trong khe"
+      ],
+      [
+        "13G",
+        "Chưa thấy, bỏ qua lần hù sau"
+      ]
+    ],
+    "src": "GP §7 · HS Thầy Bảy · KT 24",
+    "note": "Hạ trọng tâm và gập hông, không bẻ ngược cổ. Tách cú hù khỏi kiểm tra va chạm.",
+    "prop": "bell"
+  },
+  {
+    "id": "13I",
+    "ch": "3",
+    "name": "Rút khỏi phòng thuốc",
+    "place": "Gian Tả",
+    "mode": "AI",
+    "camera": "Máy giữ mặt bàn, thân thầy khuất dần sau tủ thuốc.",
+    "duration": 3,
+    "beats": [
+      "Bàn tay nhấc khỏi sập.",
+      "Cằm quay ra hiên.",
+      "Đuôi đai mất sau tủ.",
+      "Siêu thuốc trở lại trong khung trống."
+    ],
+    "motion": "turn",
+    "cue": "Chuông không ngân lại. Chỉ còn siêu nước.",
+    "fx": "Giữ đường sáng nhỏ từ bếp tới án thư.",
+    "enter": "Không tìm thấy sau 20 giây.",
+    "next": [
+      [
+        "13D",
+        "Sau ít nhất 3 phút yên nếu vừa đuổi"
+      ],
+      [
+        "13J",
+        "Đến nhịp kết ký ức khi toa đã giấu"
+      ]
+    ],
+    "src": "GP §5–6 · KT 23,26",
+    "note": "Chừa đường cho Cẩn tới đáy nghiên. Không kết ký ức khi chưa có toa.",
+    "prop": "bell"
+  },
+  {
+    "id": "13J",
+    "ch": "3",
+    "name": "Chặn đường Đồ Cẩn",
+    "place": "Án thư",
+    "mode": "Ký ức",
+    "camera": "Góc Cẩn, mặt nghiên ở tiền cảnh để đọc kết quả.",
+    "duration": 2.4,
+    "beats": [
+      "Ống tay đen lấp mép án.",
+      "Bàn tay hạ trước lối ra.",
+      "Ánh đèn lướt qua đáy nghiên.",
+      "Cắt khi bóng tay kín khung."
+    ],
+    "motion": "reach",
+    "cue": "Một tiếng mõ dứt. Giấy sột soạt nếu đã cất.",
+    "fx": "Vệt sáng trên nghiên làm mốc giữa hai thời.",
+    "enter": "Bắt kịp ngoài cận cảnh hoặc tới cuối ký ức sau khi Cẩn giấu toa.",
+    "next": [
+      [
+        "13K",
+        "Đáy nghiên đã giữ toa"
+      ],
+      [
+        "13D",
+        "Chưa giấu toa, đề xuất tải lại từ mốc trước đuổi"
+      ]
+    ],
+    "src": "GP §5–6,8 · CT §7",
+    "note": "Chỉ cho kết ký ức sau khi giấu xong. Cách thử lại khi bị bắt sớm là đề xuất.",
+    "prop": "letter"
+  },
+  {
+    "id": "13K",
+    "ch": "3",
+    "name": "Sợi chỉ im tiếng",
+    "place": "Gian Tả",
+    "mode": "Ký ức",
+    "camera": "Đặc tả bóng tay và sợi chỉ trên giấy, giữ khuôn mặt ngoài khung.",
+    "duration": 3.8,
+    "beats": [
+      "Sợi chỉ đỏ nằm chùng.",
+      "Bóng bàn tay lướt qua tờ toa.",
+      "Chỉ căng, tiếng Cẩn đứt.",
+      "Trở về nghiên đá ở hiện tại."
+    ],
+    "motion": "pull",
+    "cue": "Tiếng tơ rít nhẹ, nối sang tiếng ngăn thuốc.",
+    "fx": "Khói bếp ấm tan vào nền tối của phòng năm 2026.",
+    "enter": "Cẩn đã giấu toa dưới nghiên trước khi bị bắt.",
+    "next": [],
+    "src": "CT §7 · GP §6 · NV Đồ Cẩn",
+    "note": "Gợi việc khâu miệng qua âm và bóng. Chỉ sau nhịp này Minh mới lấy được toa.",
+    "prop": "thread"
+  },
+  {
+    "id": "14A",
+    "ch": "1",
+    "name": "Tuần bếp bằng guốc mộc",
+    "place": "Chái Tây",
+    "mode": "AI",
+    "camera": "Thấp ngang vai Mận, vệt đèn xuất hiện trước thân người.",
+    "duration": 3.2,
+    "beats": [
+      "Quầng vàng lướt qua kệ.",
+      "Guốc phải đặt bẹt trên gạch.",
+      "Hông lắc trái, chân cong mở vòng.",
+      "Đèn tay trái đuổi theo nhịp vai."
+    ],
+    "motion": "walk",
+    "cue": "Guốc gõ hai nhịp lệch nhau, tiếng then chạm hông.",
+    "fx": "Đèn lồng giấy ấm in nan tre lên gạch sạch năm 1906.",
+    "enter": "Mận vừa vào ký ức ở bếp, lão tuần dọc lối giữa chum và chạn.",
+    "next": [
+      [
+        "14B",
+        "Mảnh sành kêu trong 5 m phía tai phải"
+      ],
+      [
+        "14C",
+        "Ánh đèn quét thấy bóng trong 4 m"
+      ],
+      [
+        "14E",
+        "Mận khom lách bên trái lão"
+      ],
+      [
+        "14A",
+        "Chưa phát hiện"
+      ]
+    ],
+    "src": "GP §5 · KT 10–11 · MP 14",
+    "note": "Dáng thấp đậm, một mắt sụp, chân vòng kiềng. Dạy người chơi đo vị trí từ guốc và quầng đèn.",
+    "prop": "lantern"
+  },
+  {
+    "id": "14B",
+    "ch": "1",
+    "name": "Nghiêng tai phải",
+    "place": "Bếp và kho",
+    "mode": "AI",
+    "camera": "Trung cận lưng chéo, để thấy tai phải và nền sành.",
+    "duration": 1.7,
+    "beats": [
+      "Guốc dừng nửa bước.",
+      "Cằm xoay trái, tai phải đưa ra.",
+      "Đèn chao thêm một nhịp.",
+      "Vai xoay về tiếng sành."
+    ],
+    "motion": "listen",
+    "cue": "Mảnh sành lách cách, tiếng guốc tắt ngay.",
+    "fx": "Vùng sáng lệch khỏi hướng đầu trước khi trở về.",
+    "enter": "Có tiếng sành trong 5 m lọt vào phía nghe được.",
+    "next": [
+      [
+        "14C",
+        "Chuyển đèn về nguồn động"
+      ],
+      [
+        "14E",
+        "Mận đã khom lách sang phía tai điếc"
+      ],
+      [
+        "14F",
+        "Mất dấu 3 giây"
+      ]
+    ],
+    "src": "GP §5 · HS Quản Gia · MP 14",
+    "note": "Dàn theo phía của lão. Tai trái điếc, mắt trái sụp, tai phải là phía tìm tiếng.",
+    "prop": "bowl"
+  },
+  {
+    "id": "14C",
+    "ch": "1",
+    "name": "Đưa đèn ngang mặt",
+    "place": "Cạnh kệ bếp",
+    "mode": "AI",
+    "camera": "Qua khe chạn, vùng sáng quét từ sát nền lên mặt.",
+    "duration": 2,
+    "beats": [
+      "Khuỷu trái mở ra.",
+      "Đèn nâng ngang gò má.",
+      "Bóng mũi cắt qua mí sụp.",
+      "Cổ tay khóa khi đèn rọi trúng."
+    ],
+    "motion": "left",
+    "cue": "Nan đèn cót két, lão hít ngắn rồi nín.",
+    "fx": "Luồng đèn dò trong 4 m, ánh hắt từ dưới cho thấy mắt sụp.",
+    "enter": "Có bóng thoáng hoặc vừa nghiêng tai nghe.",
+    "next": [
+      [
+        "14D",
+        "Thấy rõ hơn 1 giây"
+      ],
+      [
+        "14F",
+        "Mất dấu 3 giây"
+      ],
+      [
+        "14E",
+        "Mận lách trái và ngoài vùng sáng"
+      ],
+      [
+        "14C",
+        "Đang cận cảnh, chỉ báo động"
+      ]
+    ],
+    "src": "GP §5 · HS Quản Gia · MP 14",
+    "note": "Chân đứng mở để Mận đọc hướng xoay. Hạ ánh trên tường trước khi quét qua chỗ nấp.",
+    "prop": "lantern"
+  },
+  {
+    "id": "14D",
+    "ch": "1",
+    "name": "Đuổi dọc kệ chum",
+    "place": "Chái Tây",
+    "mode": "AI",
+    "camera": "Góc Mận ngoái qua vai, mặt chum chia lối chạy.",
+    "duration": 2.4,
+    "beats": [
+      "Guốc trước đạp nền.",
+      "Hông thấp lao theo mép kệ.",
+      "Đèn trái văng ra khi ôm cua.",
+      "Lão ghìm vai bên chạn."
+    ],
+    "motion": "run",
+    "cue": "Mõ dồn xen guốc gỗ, gọi kéo dài “Mận ơi”.",
+    "fx": "Quầng hổ phách quét qua vại cà, không nháy liên tục.",
+    "enter": "Thấy rõ hơn 1 giây. Lão đuổi 2,4 m/s.",
+    "next": [
+      [
+        "14E",
+        "Mận khom khuất phía trái"
+      ],
+      [
+        "14F",
+        "Mất dấu 3 giây"
+      ],
+      [
+        "14H",
+        "Bắt kịp khi đã thấy áo"
+      ],
+      [
+        "14K",
+        "Bắt kịp trước lúc thấy áo"
+      ],
+      [
+        "14D",
+        "Còn trên đường đuổi"
+      ]
+    ],
+    "src": "GP §5–6 · NV Quản Gia · KT 10–11",
+    "note": "Giữ chân vòng kiềng khi chạy. Không cho tay bắt xuyên kệ hoặc vào màn cận cảnh.",
+    "prop": "lantern"
+  },
+  {
+    "id": "14E",
+    "ch": "1",
+    "name": "Bỏ lọt bên tai điếc",
+    "place": "Chái Tây",
+    "mode": "AI",
+    "camera": "Từ phía trái lão, sát tường, nhìn dọc mép vùng sáng.",
+    "duration": 2.6,
+    "beats": [
+      "Mận hạ thấp tầm mắt.",
+      "Tai trái lão ở sát khung.",
+      "Lão ngoái về phải, đèn rời vách.",
+      "Mận qua khe khuất vào chỗ nấp."
+    ],
+    "motion": "turn",
+    "cue": "Vải chạm vách rất khẽ, guốc vẫn đều nếu đang tuần.",
+    "fx": "Giữ dải tối sát chân vách cho người chơi nhận ra lối.",
+    "enter": "Mận khom, lách bên trái lão ngoài vùng đèn hoặc chui chum rỗng.",
+    "next": [
+      [
+        "14A",
+        "Chưa bị phát hiện"
+      ],
+      [
+        "14F",
+        "Từng bị đuổi, nay mất dấu 3 giây"
+      ],
+      [
+        "14C",
+        "Trở vào vệt đèn"
+      ],
+      [
+        "14B",
+        "Có tiếng sành bên tai phải"
+      ]
+    ],
+    "src": "GP §5 · NV Quản Gia · KT §4",
+    "note": "Lão vẫn thấy Mận bên trái nếu đèn quét tới.",
+    "prop": "lantern"
+  },
+  {
+    "id": "14F",
+    "ch": "1",
+    "name": "Soi chum và gầm chạn",
+    "place": "Chái Tây",
+    "mode": "AI",
+    "camera": "Thấp trong hốc tối, miệng chum tạo tiền cảnh cong.",
+    "duration": 4.6,
+    "beats": [
+      "Guốc dừng cạnh chạn.",
+      "Đầu gối mở, đèn soi xuống gầm.",
+      "Tay phải nâng hé nắp chum.",
+      "Mặt lão lướt ngang khe rồi khuất."
+    ],
+    "motion": "crouch",
+    "cue": "Gỗ cạ sành, chùm then chạm nhẹ cạnh chum.",
+    "fx": "Bóng tròn trượt quanh miệng chum, giữ hướng đèn trái.",
+    "enter": "Mất dấu 3 giây. Rà hai nơi nấp gần nhất.",
+    "next": [
+      [
+        "14B",
+        "Có tiếng mới"
+      ],
+      [
+        "14C",
+        "Đèn quét thấy bóng"
+      ],
+      [
+        "14G",
+        "Không thấy sau 20 giây"
+      ],
+      [
+        "14F",
+        "Còn thời gian, đổi chỗ lục"
+      ]
+    ],
+    "src": "GP §5 · KT 10 · NV Quản Gia",
+    "note": "Không lục cùng chỗ hai lượt liền. Ghi nhớ nơi đã dùng quá hai lần. Tách nắp chum này khỏi nắp có đinh mới năm 2026.",
+    "prop": "jar"
+  },
+  {
+    "id": "14G",
+    "ch": "1",
+    "name": "Rút về cửa bếp",
+    "place": "Chái Tây",
+    "mode": "AI",
+    "camera": "Giữ khe vách ở giữa khung, đèn lùi về mép cửa.",
+    "duration": 3.4,
+    "beats": [
+      "Lão buông nắp gỗ.",
+      "Vai khuất sau đố cửa.",
+      "Nan đèn trượt khỏi vách.",
+      "Khe nhìn thông ra ngoài."
+    ],
+    "motion": "turn",
+    "cue": "Guốc xa dần rồi im, sợi vải bắt đầu sột soạt.",
+    "fx": "Vệt đèn ấm tắt ở mép, chừa khe đủ sáng để thấy tay áo.",
+    "enter": "Sau 20 giây không tìm thấy Mận.",
+    "next": [
+      [
+        "14A",
+        "Sau tối thiểu 3 phút yên nếu vừa đuổi"
+      ],
+      [
+        "14H",
+        "Đến cảnh kết sau khi đã thấy đủ qua khe"
+      ]
+    ],
+    "src": "GP §5–6 · CT §7",
+    "note": "Không ép bắt khi chưa thấy vạt áo. Giữ khoảng lặng giữa các lượt đuổi.",
+    "prop": "lantern"
+  },
+  {
+    "id": "14H",
+    "ch": "1",
+    "name": "Cười gằn chặn lối",
+    "place": "Khe vách bếp",
+    "mode": "Ký ức",
+    "camera": "Máy ở khe nhìn của Mận. Chỉ để bóng lão che lối.",
+    "duration": 2.4,
+    "beats": [
+      "Tay áo khuất khỏi khe.",
+      "Ánh đèn quay ngược lên vách.",
+      "Một bên khóe miệng lão nhếch.",
+      "Bóng vai che kín khe."
+    ],
+    "motion": "look",
+    "cue": "Tiếng gọi kéo dài khép lại bằng tiếng cười khàn.",
+    "fx": "Đèn từ tay trái rọi xiên lên mắt, bóng vai chiếm khung.",
+    "enter": "Mận đã kịp thấy bàn tay cùng vạt áo và tới điểm kết đuổi.",
+    "next": [
+      [
+        "14I",
+        "Khe tối hẳn"
+      ]
+    ],
+    "src": "CT §7 · GP §6 · HS Quản Gia",
+    "note": "Mận đã kịp làm chứng. Không thêm thao tác giằng co buộc thua.",
+    "prop": "lantern"
+  },
+  {
+    "id": "14I",
+    "ch": "1",
+    "name": "Đậy nắp chum",
+    "place": "Chái Tây",
+    "mode": "Ký ức",
+    "camera": "Máy cố định ngoài chum, chỉ thấy nắp và tay lão.",
+    "duration": 3.2,
+    "beats": [
+      "Mép nắp gỗ lơ lửng.",
+      "Đèn hạ khỏi vành sành.",
+      "Nắp trượt khép đường sáng.",
+      "Cắt sang nắp cũ ở năm 2026."
+    ],
+    "motion": "pull",
+    "cue": "Gỗ chạm sành đục, tiếng gạo chảy nối cảnh.",
+    "fx": "Đèn ấm rút khỏi khung, trở về ánh lạnh ở hiện tại.",
+    "enter": "Kết thúc ký ức sau khi Mận đã nhìn qua khe.",
+    "next": [],
+    "src": "CT §4,7 · KT 10 · GP §6",
+    "note": "Chỉ quay tay lão và nắp chum. Năm đinh mới là dấu của ông Thọ, không cho lão đóng chúng.",
+    "prop": "jar"
+  },
+  {
+    "id": "14J",
+    "ch": "5",
+    "name": "Nghe tiếng bên trong quan",
+    "place": "Gian Giữa",
+    "mode": "Đề xuất",
+    "camera": "Góc diễn thử riêng sau cú lật. Trong game chỉ nghe từ trong quan.",
+    "duration": 3,
+    "beats": [
+      "Guốc dừng bên nắp.",
+      "Tai phải nghiêng về tiếng gõ.",
+      "Khóe miệng thôi cười.",
+      "Lão quay mặt đi."
+    ],
+    "motion": "listen",
+    "cue": "Gõ từ trong lim, guốc khựng rồi lùi.",
+    "fx": "Đèn đổ vệt ngang trên gỗ, không cho thấy người bên trong.",
+    "enter": "Đề xuất minh họa điều lão biết trong đêm chôn năm 1906.",
+    "next": [],
+    "src": "NV Quản Gia · CT §4,7",
+    "note": "Góc diễn thử bổ sung. Trong bản chính, lão chỉ hiện ở Chương 1. Lão không biết tên người nằm trong quan.",
+    "prop": "wood"
+  },
+  {
+    "id": "14K",
+    "ch": "1",
+    "name": "Trở lại trước khe vách",
+    "place": "Chái Tây",
+    "mode": "Đề xuất",
+    "camera": "Khung trước vách, để vùng đèn tràn qua rồi cắt về mốc an toàn.",
+    "duration": 1.5,
+    "beats": [
+      "Quầng đèn chắn lối.",
+      "Nan tre che tầm nhìn.",
+      "Khung hạ tối.",
+      "Trở lại sau kệ."
+    ],
+    "motion": "hold",
+    "cue": "Ngắt guốc giữa bước, trả lại âm nền.",
+    "fx": "Dùng bóng của lồng đèn để chuyển cảnh, không lóe sáng.",
+    "enter": "Lão bắt kịp Mận trước khi cô thấy bàn tay qua khe.",
+    "next": [
+      [
+        "14A",
+        "Tải lại mốc trước cuộc đuổi"
+      ]
+    ],
+    "src": "GP §6,8 · CT §7",
+    "note": "Đề xuất cho thử lại để không mất lời chứng. Không minh họa chấn thương.",
+    "prop": "lantern"
+  }
+]

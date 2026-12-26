@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ngũ Gian Âm Trạch · Lookdev"
+  short_description: "Giữ đúng tạo hình, đạo cụ và ánh sáng Ngũ Gian Âm Trạch"
+  default_prompt: "Dùng $ngu-gian-am-trach-lookdev để soạn prompt và kiểm tra tính nhất quán của nhân vật trong storyboard Ngũ Gian Âm Trạch."

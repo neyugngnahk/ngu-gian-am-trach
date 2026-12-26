@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ngũ Gian Âm Trạch · Duyệt lớp phủ 3D</title>
+<link rel="icon" href="../game02/sigil.svg">
+<link rel="stylesheet" href="review.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="mark" href="#doi-chieu"><img src="../game02/sigil.svg" alt="">Ngũ Gian Âm Trạch</a>
+  <nav><a href="#doi-chieu">Đối chiếu</a><a href="#phan-viec">Phân công</a><a href="#nghien-cuu">Nghiên cứu</a></nav>
+</div></header>
+<main class="wrap">
+<section id="doi-chieu">
+ <div class="top"><div><div class="label">Thử nghiệm 03 &nbsp; / &nbsp; Vật liệu · Ánh sáng</div><h1 id="title">Gian Giữa</h1></div>
+ <div id="choices" role="group" aria-label="Chọn hai hình đối chiếu"></div></div>
+ <div class="review">
+  <div>
+   <div class="stage" id="stage">
+    <img alt="" id="rightPhoto"><img alt="" id="leftPhoto">
+    <span class="badge" id="before"></span><span class="badge" id="after"></span>
+    <div id="line"><i>‹ ›</i></div>
+    <input type="range" min="0" max="100" value="47" id="split" aria-label="Tỷ lệ phần ảnh bên trái">
+   </div>
+   <div class="legend"><a id="fullA" target="_blank" rel="noopener"></a><button id="reset">Kéo để so · Đặt lại 50%</button><a id="fullB" target="_blank" rel="noopener"></a></div>
+  </div>
+  <aside><div class="label">Năm ảnh chuẩn</div><div id="scenes"></div>
+    <p class="small">Hai cảnh nhà có ảnh từ game thử. Ba tạo hình dùng ảnh Blender bản 02 để xác định phần cần làm tiếp.</p>
+  </aside>
+ </div>
+ <div class="note"><div><div class="label" id="tag"></div><h2 id="focus"></h2></div><div><p id="obs"></p><p class="small" id="frame"></p></div></div>
+</section>
+<section>
+ <div class="label">Kiểm tra ngoài góc mẫu · WebGL</div><h2>Khi người chơi đổi vị trí</h2>
+ <div class="still">
+ <a href="qa/shots/yard.jpg"><img src="qa/shots/yard.jpg" alt="Sân Giếng ở tầm mắt">Đứng trong sân</a>
+ <a href="qa/shots/detail.jpg"><img src="qa/shots/detail.jpg" alt="Nhìn gần thớ cột">Tiến sát Cột Trấn</a>
+ <a href="qa/shots/lateral.jpg"><img src="qa/shots/lateral.jpg" alt="Cột che một phần bàn thờ khi dịch ngang">Dịch ngang 60 cm</a>
+ </div>
+ <p class="small">Các ảnh trên chụp riêng cảnh nhà bằng Chrome, không có tay và giao diện. <a href="qa/shots/loads.json">Nhật ký vật liệu và camera</a> ghi ảnh nào được nạp và lệnh vẽ nào đã dùng chúng. Mở <b>Choi-thu.cmd</b> trong thư mục này để đi lại trong game. Máy chủ dùng cổng 8773 và dữ liệu lưu riêng theo địa chỉ.</p>
+ <div id="measured">
+  <h3>Độ sáng theo vùng</h3>
+  <table>
+   <thead><tr><th>Vùng đo</th><th>Concept</th><th>Bản 02</th><th>Thử 03</th></tr></thead>
+   <tbody>
+    <tr><td>Bình phong phải</td><td>74,1</td><td>91,7</td><td>74,4</td></tr>
+    <tr><td>Sàn phải</td><td>52,2</td><td>34,0</td><td>51,9</td></tr>
+    <tr><td>Vôi sau bàn thờ</td><td>117,0</td><td>119,8</td><td>116,3</td></tr>
+    <tr><td>Trụ ngang dây</td><td>51,9</td><td>39,4</td><td>51,0</td></tr>
+    <tr><td>Thân dưới cột</td><td>23,6</td><td>21,3</td><td>33,3</td></tr>
+    <tr><td>Mái trái</td><td>48,1</td><td>82,1</td><td>55,8</td></tr>
+    <tr><td>Mái phải</td><td>81,8</td><td>61,7</td><td>84,7</td></tr>
+    <tr><td>Gạch sân</td><td>78,8</td><td>71,5</td><td>66,4</td></tr>
+    <tr><td>Trời giữa khung</td><td>88,1</td><td>108,2</td><td>107,0</td></tr>
+   </tbody>
+  </table>
+  <p class="small">Trung vị tín hiệu ảnh JPG trên thang 0–255 tại cùng tọa độ, ngày 26/12/2026. Giá trị này chỉ giúp cân sáng. Màu, góc nhìn, hình khối và chi tiết bề mặt vẫn phải duyệt bằng mắt. Thân dưới cột và gạch sân lệch nhiều hơn bản 02. <a href="qa/measure.py">Xem tọa độ và cách tính.</a></p>
+  <p class="small">Kiểm tra chơi nhanh trong Chrome ở chế độ cốt truyện đã hoàn thành 72 bước, 8 lần đổi tầng, 15 câu đố và 4 kết thúc. Bài thử tăng tốc di chuyển và dùng dữ liệu lưu tạm. Chưa đo tốc độ trên điện thoại thật. <a href="qa/in-game.jpg">Xem góc chơi có HUD.</a></p>
+ </div>
+</section>
+<section id="phan-viec">
+ <div class="label">Từ hai cảnh mẫu đến toàn bộ căn nhà</div><h2>Phân công và điều kiện bàn giao</h2>
+ <div class="tasks">
+ <article><h3>Planner</h3><p>Ghép đúng PNG hình khối với JPG phong cách theo <a href="../.agents/skills/ngu-gian-am-trach-lookdev/references/master-prompt-bible.md">Bible</a>. Đối chiếu ảnh có cùng góc máy, lập danh sách sai lệch theo vật liệu, ánh sáng và hình khối. Ghi riêng chi tiết phải suy đoán ở mặt khuất.</p></article>
+ <article><h3>Blender MCP Dev</h3><p>Bàn giao <a href="override/textures/seal-base.png">gỗ Cột Trấn</a> và <a href="override/textures/plaster-base.png">vôi tường</a> kèm độ nhám, pháp tuyến và quy ước UV. Tiếp theo là ngói, gạch, đá ong và ba tạo hình. Giữ khung, xương và đạo cụ ở đúng tay. So cả hai sườn trước khi nhân rộng.</p></article>
+ <article><h3>Dev Core</h3><p>Gắn vật liệu đúng lưới trước khi gộp. Kiểm tra độ ẩm, bóng tiếp xúc và phản xạ khi đèn chuyển động. Giữ va chạm, cửa, vật phẩm và hành vi cũ. Nếu thiếu một ảnh trong cặp, trở về vật liệu thủ tục. Chỉ chỉnh HUD sau khi cảnh thật đã rõ vật tương tác.</p></article>
+ <article><h3>Evaluation Implementer</h3><p>Chụp lại <a href="qa/README.md">năm góc</a> bằng Chrome cùng kích thước 1344 × 756. Bác bỏ hiện tượng trượt vân, bóng bị in trên tường, lớp phủ lấp cửa, điểm sáng cháy hoặc mốc sai vị trí. Kiểm tra thêm bằng cách đi thật với đèn và HUD, tách khỏi ảnh máy cố định.</p></article>
+ <article><h3>Check Commit Push</h3><p>Giữ bản gốc ở nguyên đường dẫn. <a href="README.md">Máy chủ dùng thử</a> ưu tiên các file trong <code>override/</code> rồi mới đọc bản 02. Khi đóng gói cần kèm đủ bản nền và texture. Bản thử này chưa phải gói độc lập.</p></article>
+ </div>
+ <div class="note"><h3>Thứ tự mở rộng</h3><div><p><b>1.</b> Khớp mặt cột, vôi, mái và sân ở hai góc chuẩn cùng ba góc phụ. Sửa từ lớp vật liệu trước khi đổi ánh sáng toàn cảnh.</p><p><b>2.</b> Dùng mẫu nội thất cho các gian, gác và hầm. Chỉ áp dụng tương ứng vật liệu. Mặt bằng, mặt cắt và bộ cấu kiện là bản đối chiếu hình khối.</p><p><b>3.</b> Làm Minh, Quỷ Trùng và Lụa rồi mới mở rộng tới 11 tạo hình còn lại. Duyệt chân dung, cử động và ánh đèn trong WebGL. Sau đó rà menu, HUD, lá thư, sơ đồ và sổ tay trên cảnh thật.</p></div></div>
+</section>
+<section id="nghien-cuu">
+ <div class="label">Ghi chép nghiên cứu · 26.12.2026</div><h2>Cách đưa ảnh mẫu lên mô hình có sẵn</h2>
+ <div class="tasks">
+  <article><h3><a href="https://www.reddit.com/r/aigamedev/comments/1x6xh4v/finally_found_a_way_to_get_my_dream_art_style/">r/aigamedev · Video chiếu ảnh lên khối 3D ↗</a></h3><p>Tác giả lấy ảnh từ khối thô, cho AI vẽ lại theo mẫu rồi chiếu từ đúng camera đó. Khi góc nhìn thay đổi nhiều, vùng bị che làm lộ hình chiếu sai. Với game góc nhìn thứ nhất, cách này hữu ích khi xác định vị trí vết ẩm. Cần đưa chi tiết lên từng bề mặt và xử lý cả mặt khuất.</p></article>
+  <article><h3><a href="https://www.reddit.com/r/vibecoding/comments/1ytlmaq/years_of_threejs_and_i_never_thought_a_browser/">r/vibecoding · Demo kinh dị MORBO ↗</a></h3><p>Tác giả mô tả nhiều lần tự chơi, chỉnh đèn gây lóa và sửa hình thể. Video chạy theo kịch bản và ghi ngoại tuyến. Vì vậy, ưu tiên thử đi với đèn thật và công bố rõ điều kiện chụp thay vì suy ra hiệu năng từ video.</p></article>
+  <article><h3><a href="https://www.youtube.com/watch?v=BoQ8FteZZ6A&amp;t=388s">Level Higher · Từ phác thảo đến Blender ↗</a></h3><p>Theo mô tả video ở phút 6:28, nhóm dùng ảnh từ Codex với GPT-6.3 Astra và đối chiếu mô hình Blender với bản vẽ nhiều hướng. Ở đây, khung PNG và GLB đã có. Các góc khuất cần được đánh dấu là phần suy dựng.</p></article>
+  <article><h3><a href="https://github.com/keijiro/astra-cp-street#how-the-scene-took-shape">Keijiro · Nhật ký dựng cảnh ↗</a></h3><p>Một chỉ dẫn khởi đầu vẫn dẫn tới nhiều lượt render. Tác giả ghi lại việc kiểm tra từng góc, sửa vật che và quay về góc đầu tiên. Dự án mẫu có bốn máy định sẵn. Ngũ Gian cần kiểm tra thêm góc chuyển tiếp.</p></article>
+  <article><h3><a href="https://developers.openai.com/blog/how-to-build-games-with-astra">Void Explorer · Ảnh và trạng thái game ↗</a></h3><p>Đặt tên góc kiểm thử, chờ tài nguyên tải xong, chụp ảnh kèm trạng thái. Sau đó thử luồng tương tác riêng. <a href="https://playwright.dev/docs/test-snapshots">Playwright</a> cũng lưu ý môi trường dựng hình ảnh hưởng tới kết quả so sánh.</p></article>
+ </div>
+ <div class="note"><h3>Chỉ dẫn áp dụng</h3><div>
+ <p>Giữ máy FPS cao 1,65 m, hình khối PNG 09 và vị trí tương tác. Dùng JPG 02 cho vân lim, độ bóng, lớp vôi và hướng sáng. Tách cột, chỉ, nhựa, vách và bình phong. Giữ ánh đèn động. Chụp lại cùng máy, tiến sát, rồi dịch ngang 60 cm. Báo vị trí còn sai và nguyên nhân trước khi sửa tiếp.</p>
+ <p class="small">Chỉ dẫn này do Planner soạn. Cả 1.028 phần lưới trong GLB căn nhà đều thiếu tọa độ UV gốc. Mẫu thử tính tọa độ dán vật liệu theo hình bề mặt và giữ UV có sẵn khi phù hợp. Kênh màu dùng sRGB, ảnh pháp tuyến và độ nhám chứa dữ liệu tuyến tính theo <a href="https://threejs.org/manual/pages/color-management.html">Three.js</a>. Bước tiếp theo cho những mảng cần khớp riêng là chiếu từ camera bằng <a href="https://docs.blender.org/manual/en/5.1/modeling/modifiers/modify/uv_project.html">UV Project</a> trên bản sao, xử lý mặt khuất rồi <a href="https://docs.blender.org/manual/en/5.0/render/cycles/baking.html">ghi kết quả thành ảnh vật liệu</a>.</p></div></div>
+</section>
+</main>
+<footer class="wrap">Ngũ Gian Âm Trạch &nbsp; · &nbsp; Hồ sơ thử lớp phủ 03 <a href="#doi-chieu">Về đầu trang ↑</a></footer>
+<script src="review.js"></script>
+</body>
+</html>
