@@ -274,7 +274,7 @@ KHU = [
     ('Lõi năm gian', (240, 188, 160), 'mái', 'Nóc mái Gian Thờ, cao nhất nhà', 'cột gõ ba tiếng', ['g_hien', 'g_hien_e', 'm_w', 'm_ta', 'm_giua', 'm_huu', 'm_dong', 'b_w', 'b_ta', 'b_giua', 'b_dong']),
     ('Khu sau', (184, 214, 160), 'đa', 'Cây đa cụt', 'chuông nhỏ trên cây đa', ['g_back_w', 'g_back_e', 'g_rear', 'g_herb', 'g_shrine', 'g_grave']),
     ('Khu tây', (172, 204, 232), 'kho', 'Mái Gác Kho Thóc', 'cối xay tự quay', ['g_alleyW', 'g_kyard', 'g_feast', 'g_mill']),
-    ('Khu đông', (210, 190, 228), 'vải', 'Sào vải chàm trên Gác Phơi', 'mõ vọng từ lũy tre', ['g_alleyE', 'g_dye', 'g_servant', 'g_punish'])]
+    ('Khu đông', (210, 190, 228), 'vải', 'Sào vải chàm trên Gác Phơi', 'sào tre va nhau lách cách', ['g_alleyE', 'g_dye', 'g_servant', 'g_punish'])]
 
 def hinh(d, kind, x, y, s=1.0):
     """hình vẽ nhỏ của một khu, tâm (x, y), cỡ 80x80 khi s=1"""
@@ -327,6 +327,36 @@ def mental():
         y += 212
     img.save(os.path.join(HERE, 'ban-do-trong-dau.png'))
 
+def plain():
+    """bản cho người đọc: chỉ số phòng, tên, cửa chính; chữ lớn"""
+    rs = [r for r in M['rooms'] if r['level'] == 0]
+    k = 30
+    minx, minz = min(r['x'] for r in rs), min(r['z'] for r in rs)
+    pw = int((max(r['x'] + r['width'] for r in rs) - minx) * k)
+    ph = int((max(r['z'] + r['depth'] for r in rs) - minz) * k)
+    img = Image.new('RGB', (pw + 660, ph + 150), (250, 248, 243))
+    d = ImageDraw.Draw(img)
+    d.text((40, 20), 'Mặt đất, bản dễ đọc (Bắc ở trên)', font=bold(40), fill=INK)
+    p = Panel(0, k, 40 - minx * k, 100 - minz * k)
+    for r in rs:
+        box = p.rect(r)
+        d.rectangle(box, fill=FILL[r['kind']], outline=INK, width=3)
+        cx, cy = (box[0] + box[2]) / 2, (box[1] + box[3]) / 2
+        d.text((cx, cy), str(NUM[r['id']]), font=bold(34), fill=INK, anchor='mm')
+    for l in L:
+        a, b = R[l['from']], R[l['to']]
+        if l['type'] in C.VERTICAL or a['level'] != 0 or b['level'] != 0: continue
+        x, y = p.pt(*P[l['id']])
+        vertical = abs(a['x'] + a['width'] - b['x']) < 1e-6 or abs(b['x'] + b['width'] - a['x']) < 1e-6
+        h = 0.65 * k
+        d.line((x, y - h, x, y + h) if vertical else (x - h, y, x + h, y), fill=(250, 248, 243), width=10)
+    x, y = pw + 80, 100
+    for r in sorted(rs, key=lambda r: NUM[r['id']]):
+        d.text((x, y), f"{NUM[r['id']]}. {r['name']}", font=font(26), fill=INK); y += 34
+    d.text((x, y + 16), 'Chỗ hở trên tường là cửa hoặc lối đi.', font=font(22), fill=INK)
+    img.save(os.path.join(HERE, 'mat-bang-de-doc.png'))
+
+plain()
 mental()
 floor(0, 'mat-bang-tang-0.png'); floor(1, 'mat-bang-tang-gac.png'); floor(-1, 'mat-bang-tang-ham.png')
 for ch in range(6): chapter(ch)

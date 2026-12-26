@@ -1,6 +1,6 @@
 # NGŨ GIAN ÂM TRẠCH — Kịch bản bản 5 (nhà tối ưu 39 không gian)
 
-Mã trong ngoặc như (m_w) là mã phòng trên bản đồ. Trong Phụ lục đường đi ở cuối tài liệu, dòng bắt đầu bằng mũi tên là đi tiếp từ phòng cuối của dòng trên. Chữ lạ được giải thích ở mục “Bảng thuật ngữ” cuối tài liệu.
+Tên phòng ứng với mã trên bản đồ ở bảng “Mã phòng” cuối tài liệu. Trong Phụ lục đường đi ở cuối tài liệu, dòng bắt đầu bằng mũi tên là đi tiếp từ phòng cuối của dòng trên. Chữ lạ được giải thích ở mục “Bảng thuật ngữ” cuối tài liệu.
 
 ## Chuyện kể trong 15 dòng
 
@@ -62,7 +62,7 @@ Kể theo thứ tự người chơi gặp. Đọc phần này là biết hết b
 
 0. Tháng Giêng 1906, Tín có con trai là Phúc; mẹ đứa bé mất sau khi sinh. Lụa, chị dâu, may áo và chăm cháu.
 1. Trùng tang (tục tin rằng trong họ chết nối nhau). Thầy Bảy bảo: chôn sống một người con mang đúng tên dưới cột thì dứt. Cụ Tước chọn Tín.
-2. Từ trước, Hào ghen, bỏ lá ngón liều nhỏ vào thuốc của vợ. Đồ Cẩn (thầy thuốc) bắt mạch là biết, nhưng bị dọa phải im.
+2. Từ trước, Hào ghen: Lụa dành cả ngày bế con của Tín và may áo cho nó, còn Hào là con cả “giữ lửa” mà không có con. Hắn ghen với em vì có con, ghen với vợ vì thương con người khác, và bỏ lá ngón liều nhỏ vào thuốc của vợ. Đồ Cẩn (thầy thuốc) bắt mạch là biết, nhưng bị dọa phải im.
 3. Đồ Cẩn bị ép sắc một bát thuốc mê “cho cậu Tín”.
 4. Chiều 14, Lụa đổi bát ấy sang cho Hào đang say, rồi mặc áo liệm màu huyết dụ cho Hào.
 5. Mận, người làm 16 tuổi, thấy bàn tay và vạt áo, không thấy mặt.
@@ -73,9 +73,15 @@ Kể theo thứ tự người chơi gặp. Đọc phần này là biết hết b
 10. Năm 1908, cụ Tước ép “Hào” (là Tín) cưới vợ kế; bà đứng tên mẹ của Phúc, ngày sinh của Phúc bị sửa thành 1908 cho khớp.
 11. Năm 1936, Tín tự xuống huyệt trả nợ. Đêm trước đó ông khắc cách giải lên mảnh gỗ cạnh xích.
 
-**Luật siêu nhiên.** Người dưới cột bị chôn bằng cái tên Tín, nên đất vẫn đòi người mang dấu của Tín, tức bớt đỏ sau gáy. Cứ 30 năm phải nộp một người có bớt (1936, 1966, 1996, 2026); đến kỳ, người ấy phát bệnh. Quá rằm mà người có bớt không xuống, cột đòi lần lượt người khác trong nhà, bắt đầu từ người nhỏ tuổi nhất. Minh và Thảo đều có bớt: Thảo đang phát bệnh, đưa Minh xuống thì Thảo khỏi. Vì thế chú Khải gọi Minh về. Vòng nến thứ 5 chỉ an toàn khi bài vị ghi đúng tên đã nằm trên hương án. Muốn phá: viết đúng tên, đặt bài vị, thắp vòng 5, dập 5 → 1, rải thuốc.
+**Luật siêu nhiên.** Người dưới cột bị chôn bằng cái tên Tín, nên đất vẫn đòi người mang dấu của Tín, tức bớt đỏ sau gáy. Cứ 30 năm phải nộp một người có bớt (1936, 1966, 1996, 2026); đến kỳ, người ấy phát bệnh. Quá rằm mà người có bớt không xuống, cột đòi lần lượt người khác trong nhà, bắt đầu từ người nhỏ tuổi nhất. Trong số người có bớt, người nhỏ tuổi nhất phát bệnh trước và nặng nhất; người lớn hơn bị nhẹ (Minh chỉ thấy gáy nóng, rồi sốt tăng dần theo từng vòng nến: rét sau vòng 2, hoa mắt sau vòng 3, sốt cao sau vòng 4). Minh và Thảo đều có bớt: Thảo đang phát bệnh, đưa Minh xuống thì Thảo khỏi. Vì thế chú Khải gọi Minh về. Vòng nến thứ 5 chỉ an toàn khi bài vị ghi đúng tên đã nằm trên hương án. Muốn phá: viết đúng tên, đặt bài vị, thắp vòng 5, dập 5 → 1, rải thuốc.
 
 **Vì sao biết nến là mở khóa mà vẫn thắp vòng 5.** Bốn vòng mở chốt cho nó thò lên. Vòng năm kéo nó ra hẳn. Nó phải ra hẳn mới nghe được tên mình; nghe đúng tên rồi thì dập ngược mới khóa được.
+**Cái bẫy của chú Khải chạy thế nào.** Khải không cần bê Minh xuống huyệt. Đủ bốn vòng thì Quỷ Trùng chui được ra khỏi cột (còn vướng chốt cuối) và tự đi bắt người có bớt. Khải chỉ cần nhốt Minh trong nhà và để Minh thắp.
+
+**Vì sao trước Minh không ai phá được.** Có một luật thứ hai: mực chu sa chỉ ăn gỗ bài vị khi người viết mang bớt đỏ, vì đất chỉ nghe người nó đang đòi.
+- Ông nội Thọ và chú Khải không có bớt, có biết cũng không viết được.
+- Cụ Tín năm 1936 đã viết một lần. Trâm của Mận còn bịt kín trong chum, mật thư còn giấu sau lưng gương: thiếu người thấy và thiếu lời người đổi bát, mực không ăn. Rằm đã tới, cụ xuống huyệt để cột khỏi đòi đến đứa cháu nội mới sinh là Sen.
+- Bố Minh có bớt và biết cách làm (băng 5), nhưng gãy chân, không có đủ đồ, không tới được hương án.
 
 **Năm 1996.** Trong nhà chỉ Hưng có bớt. Khải, 24 tuổi, là người nhỏ tuổi nhất: nếu Hưng không xuống thì quá rằm cột đòi đến Khải trước. Vì thế Khải sợ mà khóa cửa. Sau rằm, khi cột đã yên, ông nội Thọ một mình đưa con từ huyệt lên, chôn ở mộ thứ ba sau nhà, không dám khắc tên, chỉ vạch năm và hai chữ “Q.H.”.
 
@@ -117,46 +123,95 @@ Ba tầng: tầng ngầm (hầm, huyệt), mặt đất (sân, năm gian, buồn
 
 **Trong game:** Minh có một cuốn sổ tay, đi qua phòng nào thì cậu tự vẽ phòng ấy vào, kèm hình nhớ của khu. Không có bản đồ cho sẵn. Ngõ Đông và Ngõ Tây rộng 3 m, có rào hoặc đống gạch xếp so le che tầm nhìn; hai ngõ hậu có máng xối đổ, chum vỡ, giàn củi sập.
 
+## Minh làm được gì và không làm được gì
+
+Minh không có vũ khí và không đánh trả được ai. Cậu chỉ có chạy, nấp, đánh lạc hướng và giải đố.
+
+| Việc | Cách làm | Giới hạn |
+|---|---|---|
+| Đi, ngồi thấp | Đi thường; ngồi thấp thì gần như không kêu | Ngồi thấp rất chậm |
+| Chạy | Giữ phím chạy | Khoảng 5 giây là hụt hơi, thở to thêm vài giây; không chạy được khi vác chân nến |
+| Nấp | Trong chum, dưới gầm phản, sau vải, trong cửa ngách, dưới giàn nong | Kẻ săn nhìn thấy lúc chui vào thì nấp vô ích |
+| Nín thở | Giữ phím khi kẻ săn đứng sát | Tối đa khoảng 6 giây, rồi thở hắt ra thành tiếng |
+| Tắt đèn bão | Làm kẻ săn theo ánh sáng mất dấu | Không thấy đường, Lý trí tụt |
+| Gõ vào vách | Nhà đáp ở đầu kia, kéo kẻ săn đi chỗ khác | Chỉ sau “Năm cánh cửa”; không lừa được Thầy Bảy khi ông đang tụng |
+
+| Lý trí | Người chơi thấy và nghe | Hệ quả |
+|---|---|---|
+| Vững (trên 60) | Bình thường | Không |
+| Lung lay (30 đến 60) | Mép màn hình tối, tim đập, thỉnh thoảng nghe bước chân giả | Nín thở còn 4 giây |
+| Sắp vỡ (dưới 30) | Nghe giọng bố hoặc Khải giả, tay cầm đèn run | Thở to, kẻ săn nghe xa gấp đôi; không tự làm chết người chơi |
+
+**Bị bắt thì thấy gì.**
+- Lão Quản Gia: đầu gậy móc cổ áo, mặt ông ghé bên tai phải (tai còn nghe được), màn hình đen.
+- Oán hồn Lụa: đèn tắt, hai bàn tay lạnh ôm sau gáy, đúng chỗ bớt.
+- Thầy Bảy: tiếng tụng dứt ngay trên đầu, một bàn tay bịt miệng.
+- Chú Khải: đèn pin dí vào mắt, ông giật máy băng.
+- Quỷ Trùng: ba gõ nhanh, một gõ chậm, áo huyết dụ trùm kín màn hình. Không cho thấy mặt.
+
+## Ngân sách hù dọa
+
+Sợ chủ yếu đến từ việc người chơi tự nhận ra điều gì đó. Cú giật mạnh (hình hoặc tiếng ập đến bất ngờ) bị giới hạn:
+
+| Phần | Tối đa | Đặt ở đâu |
+|---|---|---|
+| Mở đầu | 1 | Tiếng gõ thứ năm sau gáy |
+| Chương 1 | 1 | Bàn tay trong gạo nắm cổ tay |
+| Chương 2 | 2 | Cô treo lơ lửng sau lưng; chốt cửa hiên sập |
+| Chương 3 | 1 | Mặt Thầy Bảy rủ ngược |
+| Chương 4 | 2 | Móng thò qua vách; Quỷ Trùng phóng lên xà |
+| Chương 5 | 2 | Cú lao sau vòng 5; một lần trong Nghịch Trận |
+
+- Chơi lại sau khi bị bắt: cảnh giật không lặp y nguyên (đổi phía xuất hiện hoặc chỉ còn tiếng).
+- Không giật bằng tiếng to khi người chơi đang đọc, đang nghe băng hoặc đang giải đố.
+
+**Quỷ Trùng lộ dần.** Chương 1: chỉ có một vạt áo trong ký ức. Chương 3: móng tay phải của Hào khi còn sống. Chương 4: trước vòng 4 chỉ có rễ có móng thò qua kẽ; sau vòng 4 thấy lưng áo và các khớp bò dưới trần. Chương 5: sau vòng 5 mới đứng thẳng, thấy trọn thân và mặt một lần duy nhất, lúc nó nghe tên mình.
+
 ## Mở đầu — Nhà đếm người
 
 **Người chơi đang tin:** bố bỏ đi; lễ Giải Từ là để tổ tiên được siêu thoát; cụ Hào là người giữ lửa cho họ. **Mục tiêu:** vào được trong nhà. **Thời lượng:** khoảng 20–25 phút.
 
 **Đường đi (nói thường):** Đi một vòng quanh sân trước để lấy đèn, kìm, thanh tre rồi mở cửa vào bếp. (Đường đi từng phòng: Phụ lục cuối tài liệu.)
 
-### g_yard — Sân Giếng và Cổng
+### Sân Giếng và Cổng
 
 - **Phải làm:** mở thư chú Khải trên bàn cúng; lấy ảnh bố và bảng Thiên Can.
-- **Chuyện:** cổng treo dải vải tang mới. Bàn cúng có 25 cây nến xếp thành năm cụm. Ba nén nhang cắm quay lưng ra cổng, khói bay ngược gió về phía sau nhà. Ảnh bố đứng đúng cạnh giếng này, mặc sơ mi kẻ xanh, đề rằm tháng Bảy 1996. Tờ chép gia phả kẹp dưới đĩa: “Cụ Tín, mất năm Bính Ngọ. Cụ Hào nối dõi, giữ lửa cho họ.” Đây là lời nói dối mà cả game sẽ gỡ.
+- **Chuyện:** cổng treo dải vải tang mới. Bàn cúng có 25 cây nến xếp thành năm cụm. Ngoài cổng còn mâm cúng cô hồn đã nguội của rằm tháng Bảy: cháo trắng múc ra lá đa, đĩa gạo muối, xấp vàng mã chưa hóa. Trong nhà, chú Khải đã dọn cho lễ Giải Từ (lễ riêng của họ Đặng, do game đặt ra: thắp năm vòng nến, khấn từng đời, “giải” cho người đã khuất khỏi vướng lại dương gian). Ba nén nhang cắm quay lưng ra cổng, khói bay ngược gió về phía sau nhà. Ảnh bố đứng đúng cạnh giếng này, mặc sơ mi kẻ xanh, đề rằm tháng Bảy 1996. Tờ chép gia phả kẹp dưới đĩa: “Cụ Tín, mất năm Bính Ngọ. Cụ Hào nối dõi, giữ lửa cho họ.” Đây là lời nói dối mà cả game sẽ gỡ.
 - **Gieo trước:** soi xuống giếng, bóng trong nước đưa tay lên gáy trước Minh nửa nhịp; đúng chỗ cái bớt, ngứa rát. Trong tàn hương có vỏ miếng dán hạ sốt trẻ em.
 - **Thoại:** MẸ (tin nhắn thoại, đứt giữa chừng): “Con về đấy làm gì. Nhớ che cái gáy...” — MINH: “Con chỉ muốn nghe người ta nói tại sao bố đi.” — THƯ KHẢI: “Ông mất được bốn chín ngày. Ông để lại cho cháu một thứ của bố. Thắp đủ nến, chú đưa.”
+- **Minh là ai (độc thoại khi nhặt đồ trên bàn):** MINH: “Mình sửa đài, sửa loa cả ngày. Băng rối kiểu gì cũng gỡ được. Có cái chuyện nhà mình là không.” — MINH (nhìn ảnh bố): “Lớp hai, cô bảo vẽ bố. Con vẽ cái lưng áo kẻ, vì trong ảnh nào mẹ cất bố cũng đang quay đi.”
 
-### g_tank — Sân Bể Mưa và Vườn Cau
+### Sân Bể Mưa và Vườn Cau
 
 - **Phải làm:** lấy đèn bão và diêm cạnh bể.
 - **Chuyện:** đèn khắc “Q.H.” bằng mũi dao. Mở nắp bể, mặt nước hiện một người đàn ông sơ mi kẻ xanh đứng sau lưng.
 - **Đổi cảnh nhìn thấy được:** vừa nhấc đèn, giàn mướp đổ sập ngang sân, cổng tre lộ ra phía bờ ao. Phải vòng đường ấy.
 - **Thoại:** MINH: “Q.H... Quốc Hưng?”
 
-### g_pond — Bờ Ao Sen
+### Bờ Ao Sen
 
 - **Phải làm:** bò ra cầu ao mất hai ván, mò kìm rỉ ở bậc rửa thuốc; tháo cổng tre cài phía bờ ao để về sân.
 - **Chuyện:** mảnh siêu thuốc vỡ dưới bùn (nhà này từng sắc rất nhiều thuốc). Bên kia sân, cửa chớp Gian Hữu tự khép. Ếch đang kêu thì im bặt, sau đó có tiếng kéo xích rất khẽ.
 - **Thoại:** MINH: “Nhà bỏ hoang. Mà ai quét lá ở đây?”
 
-### g_pomelo — Vườn Bưởi, Chuồng Trâu và Lũy Tre
+### Vườn Bưởi, Chuồng Trâu và Lũy Tre
 
 - **Phải làm:** dùng kìm cạy thùng đinh, lấy thanh tre.
 - **Sự kiện:** đinh vừa bật, tiếng mõ trong lũy tre nổi lên, mỗi tiếng gần hơn. Đi hết lũy tre tìm người gõ, cuối đường chỉ có chiếc mõ treo còn đung đưa. Quay lại, chiếc đèn bão đặt cạnh thùng đã bị ai nhấc đi vài bước.
 - **Gieo trước:** trên xà chuồng trâu có bình dầu dán nhãn viết tay “dầu thắp, đủ năm đêm”. Cùng nét chữ ấy sẽ hiện trên nhãn băng và thư trên mái: chữ ông nội.
 - **Thoại:** thanh tre khắc: “Nước nuôi cây, cây nuôi lửa, lửa thành đất. Lấy người anh.” — MINH: “Lấy người anh... để làm gì?”
 
-### g_hien — Hiên Tây (hành lang chính)
+### Hiên Tây (hành lang chính)
 
 - **Vai trò chơi:** trục đi trước mặt nhà; nơi đặt các cửa gian, nơi nhìn thấy điều chưa với tới.
 - **Phải làm:** xoay ổ khóa Thiên Can ở cửa Chái Tây.
 - **Chuyện:** qua khe cửa Gian Thờ, một bài vị đặt lộ trên bàn thờ đề “Đặng Công Tín”. Người chơi tin Tín đã chết.
-- **CẢNH LỚN, “Năm cánh cửa trả lời”:** khóa vừa nhả, người chơi tự bấm gõ một tiếng xem có ai không. Im. Rồi cửa gian xa nhất bên đông gõ đáp. Đến cửa thứ hai, gần hơn. Cửa thứ ba làm giấy niêm đỏ phồng lên như có người thở phía trong. Cửa thứ tư rung cả ván hiên, và trên giấy dán cửa hiện một bàn tay áp từ bên trong, ngang tầm gáy người. Đèn chỉ soi được một đoạn, người chơi phải quay theo tiếng. Minh quay hẳn lưng khỏi cửa Chái Tây để nhìn bàn tay ấy. Tiếng thứ năm gõ đúng sau gáy, trên chính cánh cửa cậu vừa mở khóa. Quay lại: cửa hé sẵn, tối, và trên mép cửa còn hơi ấm của một bàn tay. Ngoài sân, xích quấn vào cổng và chùm chìa khóa xa dần. Từ giây này, mỗi lần Minh gõ vào bất cứ đâu, nhà đều đáp.
-- **Cách dựng:** năm tiếng gõ đặt tại năm cửa, rung nhẹ bản lề; không cần mô hình ma.
+**CẢNH LỚN, “Năm cánh cửa trả lời”:**
+- khóa vừa nhả, người chơi tự bấm gõ một tiếng xem có ai không. Im. Rồi cửa gian xa nhất bên đông gõ đáp. Đến cửa thứ hai, gần hơn. Cửa thứ ba làm giấy niêm đỏ phồng lên như có người thở phía trong.
+- Cửa thứ tư rung cả ván hiên, và trên giấy dán cửa hiện một bàn tay áp từ bên trong, ngang tầm gáy người. Đèn chỉ soi được một đoạn, người chơi phải quay theo tiếng. Minh quay hẳn lưng khỏi cửa Chái Tây để nhìn bàn tay ấy.
+- Tiếng thứ năm gõ đúng sau gáy, trên chính cánh cửa cậu vừa mở khóa. Quay lại: cửa hé sẵn, tối, và trên mép cửa còn hơi ấm của một bàn tay. Ngoài sân, xích quấn vào cổng và chùm chìa khóa xa dần.
+- Từ giây này, mỗi lần Minh gõ vào bất cứ đâu, nhà đều đáp.
+- **Cách dựng:** năm tiếng gõ đặt đúng tại năm cửa, bản lề rung, ván hiên võng theo từng nhịp, giấy niêm phồng như có hơi thở, đèn bão chao theo luồng gió. Cố ý không hiện ma.
 - **Thoại:** MINH: “Chú Khải? Chú ơi!” — Không ai đáp.
 
 **Câu đố: Ổ khóa Thiên Can.** Manh mối 1: thanh tre. Manh mối 2: bốn hình khắc trên đố cửa (giọt nước, lá, lửa, đất) và bảng Thiên Can trên bàn cúng (mỗi hành có can anh, can em). **Lời giải: Nhâm – Giáp – Bính – Mậu.** Sai thì vòng khóa trả về, mõ gần thêm một nhịp.
@@ -167,28 +222,29 @@ Ba tầng: tầng ngầm (hầm, huyệt), mặt đất (sân, năm gian, buồn
 
 **Đường đi (nói thường):** Lên gác kho lấy thừng, rơi xuống nhà xay, vòng qua sân về bếp; mở chum, sống lại ký ức của Mận, rồi thắp vòng 1. (Đường đi từng phòng: Phụ lục cuối tài liệu.)
 
-### m_w — Gian Chái Tây, Bếp
+### Gian Chái Tây, Bếp
 
 - **Phải làm:** đếm nút lạt trên ba vại cà và vạch cào trên vách; mở rương mây lấy xà beng gãy.
 - **Chuyện:** cạnh bếp dựng một cây búa, đầu búa còn dính vụn đinh mới. Sau cửa Buồng Thóc có tiếng móng tay cào lên sành.
 - **Gieo trước:** cán búa quấn vải tang, cùng loại vải treo ở cổng.
 - **Thoại:** MINH (cầm xà beng cụt): “Ngắn thế này thì cạy được gì.”
+- **Minh là ai (tin nhắn chưa gửi trong điện thoại, hiện khi mở sổ tay):** “Mẹ, con đến nơi rồi. Con không giận mẹ chuyện giấu. Con giận là hai mươi chín năm mẹ vẫn để phần cơm ông ấy ngày rằm.”
 
 **Việc nhỏ (không tính là câu đố):** đếm nút lạt trên ba vại theo thứ tự ba cụm vạch cào, ra mã rương.
 
-### g_kyard — Sân Bếp và Kho Thóc
+### Sân Bếp và Kho Thóc
 
 - **Phải làm:** tìm thang lên gác kho (hiện tại); lách Lão Quản Gia (trong ký ức).
 - **Chuyện:** trong bồ thóc mục có đôi guốc con gái xếp ngay ngắn. Trong ký ức, chính đôi guốc ấy còn mới, ở chân Mận.
 - **Thoại:** MINH: “Ai cất guốc trong bồ thóc?” — LÃO QUẢN GIA (gõ gậy từng nhịp): “Mận ơi-i. Vo gạo gì mà lâu thế?”
 
-### a_granary — Gác Kho Thóc
+### Gác Kho Thóc
 
 - **Phải làm:** đi khom gỡ cuộn thừng treo ở ròng rọc.
 - **Chuyện:** qua lỗ thông gió phía bắc thấy ba đốm nhang đỏ sau nhà, nơi không ai ở. Trên xà khắc tên “Mận” và từng vạch ngày công. Vạch dừng ở ngày 14 tháng Bảy. Thừng vừa rời móc thì thang đổ, chỉ còn lỗ trút thóc để nhảy xuống.
 - **Thoại:** MINH (nhìn ra lỗ gió): “Ai thắp ở ngoài đó?” — (đọc xà) “Mười bốn. Rồi thôi.”
 
-### g_mill — Nhà Xay và Chuồng Lợn
+### Nhà Xay và Chuồng Lợn
 
 - **Phải làm:** nhảy qua lỗ thóc xuống, chèn cọc hãm cối đang tự quay, nhấc then tre để ra Sân Bể Mưa (từ đây thành đường tắt), rồi vòng qua sân, hiên về bếp.
 - **Chuyện:** bát cơm cúng mốc xanh đặt trên cối, không có bài vị: nhà này cúng một người làm không tên. Một mảnh áo nâu mắc trên đinh chuồng. Về qua giếng: gầu lúc trước khô nay đầy nước đục màu gạch cua.
@@ -196,32 +252,39 @@ Ba tầng: tầng ngầm (hầm, huyệt), mặt đất (sân, năm gian, buồn
 
 **Thao tác:** chày giã ba nhanh một chậm; canh nhịp chậm mới cắm được cọc hãm, hãm xong mới nhấc được then.
 
-### b_w — Buồng Thóc Nếp
+### Buồng Thóc Nếp
 
 - **Phải làm:** nhổ năm đinh trên nắp chum, kéo nắp, lấy trâm và băng 1; thắp hương trước trâm; trong ký ức, chạy về nấp trong chum.
 - **Chuyện:** bàn tay xám trong gạo nắm cổ tay Minh rồi dúi về phía cây trâm: nó đưa đồ, không kéo người. Nhãn băng viết “1 — nghe trước”.
+- **Ba đời cùng đứng một chỗ:** cặp tóc nhôm kiểu cũ (1966) kẹt khe ván chân chum; vạch phấn 1996 đè lên vạch than 1936.
 - **Thoại:** BĂNG 1 (giọng bố, toàn văn trong tài liệu thoại): “Tôi là Đặng Quốc Hưng...” — MINH (tắt máy, rất lâu): “Bố.”
 
 **Câu đố: Nắp chum.** Đinh nhổ được bằng xà beng cụt, nhưng nhổ xong nắp lim vẫn kẹt cứng, hai tay không nhấc nổi. Manh mối 1: hai quai sắt trên nắp. Manh mối 2: xà nhà ngay trên chum mòn một rãnh dây. **Lời giải:** buộc thừng vào hai quai, vắt qua rãnh xà, quấn đầu kia vào cán chày rồi quay như tời. Người chơi tự chọn thứ tự nhổ đinh, và game ghi nhớ thứ tự đó.
 
-### g_feast — Bếp Cỗ và Sân Vại Tương (trong ký ức)
+### Bếp Cỗ và Sân Vại Tương (trong ký ức)
 
 - **Phải làm:** ghé mắt qua khe vách; xem sơ đồ ngũ hành vẽ cạnh khe. Sơ đồ ghi mỗi hành một màu, một vị: Mộc vị chua, Hỏa vị đắng, Thổ vị ngọt, Kim vị cay, Thủy vị mặn. Trước đó, lão quản gia miệng đầy bã trầu, không nói mà chỉ ra hiệu cho đứa ở năm việc buổi sáng, đúng thứ tự: chụm môi thổi vào ống rồi quạt tay; vun tro đắp xuống nền, giậm cho chặt; miết giẻ lên một vật tròn rồi soi mặt mình vào; hạ vai như gánh, người đung đưa; ngắt từng lá, xếp thành miếng. Cuối cùng ông xoa bụng rồi lắc đầu: sai một việc thì nhịn.
 - **Chuyện:** một bàn tay đàn bà khoác chiếc áo huyết dụ lên người phủ mặt. Không thấy mặt ai. Đây là lần đầu người chơi thấy màu ấy. Dưới một vại tương có nắp hầm khép không kín (Chương 2 sẽ chui lên từ đây).
 - **Gieo trước:** Mận đang tập viết chữ tên mình lên tro bếp bằng que. MẬN (lẩm bẩm): “Cậu Tín dạy con cầm que tay trái như cậu, bà mắng mãi.”
-- **Thoại:** MẬN: “Con không thấy mặt... con thề con không thấy mặt.” — Hát ru vọng: “À ơi... con cò đi đón cơn mưa / Thấy chum gạo kín thì đừng mở ra.”
+- **Không khí rằm 1906:** ngoài sân người ở đang gói oản, chẻ giấy tiền cho lễ xá tội vong nhân và Vu Lan ngày mai; một nhà sắp cúng vong lạ ngoài cổng mà đang may áo liệm cho người trong nhà.
+- **Thoại:** MẬN: “Con lạy cụ, con không thấy mặt... con thề con không thấy mặt.” — Hát ru vọng: “À ơi... con cò đi đón cơn mưa / Thấy chum gạo kín thì đừng mở ra.”
 
-**CẢNH LỚN, “Năm cây đinh, từ hai phía”.** Lão Quản Gia tìm thấy Mận trong chum. Người chơi ngồi trong lòng chum, chỉ còn một vệt sáng tròn. Nắp đậy xuống. Năm nhát búa, đúng năm vị trí và **đúng thứ tự ngược** với lúc nãy Minh vừa cạy: cây đinh cuối Minh nhổ là cây đầu tiên đóng vào Mận. Mỗi nhát tắt một phần ánh sáng, gạo dâng cao thêm một nấc. Người chơi vẫn cử động được tay, cào được nắp, và nghe ra đó chính là tiếng cào mình đã nghe lúc ở bếp. Nhát thứ năm: tối hẳn, chỉ còn tay cào. Tỉnh lại, mười đầu ngón tay đầy cám, nắp chum đang dựng cạnh Minh lật mặt trong lên: đầy vết cào cũ đã đen, **trùng khít đường tay người chơi vừa cào** (game ghi lại đường tay rồi vẽ lên nắp). Cậu không nghe tiếng của ai cả. Tiếng cào đêm nay là của chính cậu, sớm một trăm hai mươi năm.
+**CẢNH LỚN, “Năm cây đinh, từ hai phía”.**
+- Lão Quản Gia tìm thấy Mận trong chum. Người chơi ngồi trong lòng chum, chỉ còn một vệt sáng tròn. Nắp đậy xuống. Năm nhát búa, đúng năm vị trí và **đúng thứ tự ngược** với lúc nãy Minh vừa cạy: cây đinh cuối Minh nhổ là cây đầu tiên đóng vào Mận.
+- Mỗi nhát tắt một phần ánh sáng, gạo dâng cao thêm một nấc. Người chơi vẫn cử động được tay, cào được nắp, và nghe ra đó chính là tiếng cào mình đã nghe lúc ở bếp. Nhát thứ năm: tối hẳn, chỉ còn tay cào.
+- Tỉnh lại, mười đầu ngón tay đầy cám, nắp chum đang dựng cạnh Minh lật mặt trong lên: đầy vết cào cũ đã đen, **trùng khít đường tay người chơi vừa cào** (game ghi lại đường tay rồi vẽ lên nắp).
+- Cậu không nghe tiếng của ai cả. Tiếng cào đêm nay là của chính cậu, sớm một trăm hai mươi năm.
 
 - **Cách dựng:** một góc nhìn trong chum, một nguồn sáng thu dần, năm âm búa theo thứ tự đã lưu, một đường vẽ lại vệt tay lên nắp.
 
-### m_w — Ban Táo Quân, vòng nến 1
+### Ban Táo Quân, vòng nến 1
 
-- **Phải làm:** rải gạo vào năm bát trên ban Táo; thắp vòng nến 1.
+- **Phải làm:** rải gạo lần lượt từng bát trên ban Táo, theo thứ tự năm việc của lão quản gia; thắp vòng nến 1.
 - **Chuyện:** gạo sai bát hóa đen, ông đầu rau trên ban quay mặt đi. Nến cháy thì cột giữa nhà co gỗ răng rắc, hàng loạt then bật: cửa sau Buồng Thóc, ngõ quanh Sân Bếp. Nhà mở đường cho người thắp.
-- **Thoại:** MINH: “Một vòng. Còn bốn.”
+- **Thoại:** MINH: “Một vòng. Còn bốn.” — (sờ gáy) “Nóng. Chắc đứng gần nến.”
+- **Mốc hạn rằm:** qua khe mái bếp thấy trăng mới nhô trên ngọn cau. Mỗi vòng nến sau, trăng đứng cao hơn một nấc; không có đồng hồ đếm.
 
-**Câu đố: Năm bát gạo.** Trên ban Táo có năm bát không tô màu. Cạnh mỗi bát là một thứ trong bếp: hạt muối, lát gừng, quả khế khô, cục đường phên, nhúm tim sen. Manh mối 1: chữ trên ban “Ông chấm công con ở, đúng việc thì được ăn. Nếm rồi hãy đặt.” Manh mối 2: năm cử chỉ của lão quản gia và sơ đồ ngũ hành trong ký ức; lời và đồ vật không hề được nói ra. Người chơi phải suy hai bước: cử chỉ là việc gì, việc ấy thuộc hành nào; rồi vật cạnh bát có vị gì, vị ấy thuộc hành nào. **Lời giải:** nhóm lửa (Hỏa) bát tim sen đắng, đắp tro (Thổ) bát đường ngọt, đánh mâm đồng (Kim) bát gừng cay, gánh nước (Thủy) bát muối mặn, hái trầu (Mộc) bát khế chua. Sổ tay vẽ lại năm cử chỉ để không phải nhớ.
+**Câu đố: Năm bát gạo.** Trên ban Táo có năm bát không tô màu. Cạnh mỗi bát là một thứ trong bếp: hạt muối, lát gừng, quả khế khô, cục đường phên, nhúm tim sen. Manh mối 1: chữ trên ban “Ông chấm công con ở, đúng việc thì được ăn. Nếm rồi hãy đặt.” Manh mối 2: năm cử chỉ của lão quản gia và sơ đồ ngũ hành trong ký ức; lời và đồ vật không hề được nói ra. Người chơi phải suy hai bước: cử chỉ là việc gì, việc ấy thuộc hành nào; rồi vật cạnh bát có vị gì, vị ấy thuộc hành nào. **Thao tác:** rải từng bát một, theo thứ tự năm việc của lão quản gia; sai bát hoặc sai thứ tự thì gạo hóa đen, làm lại từ đầu. **Lời giải:** nhóm lửa (Hỏa) bát tim sen đắng, đắp tro (Thổ) bát đường ngọt, đánh mâm đồng (Kim) bát gừng cay, gánh nước (Thủy) bát muối mặn, hái trầu (Mộc) bát khế chua. Sổ tay vẽ lại năm cử chỉ để không phải nhớ.
 
 ## Chương 2 — Rừng vải
 
@@ -229,13 +292,13 @@ Ba tầng: tầng ngầm (hầm, huyệt), mặt đất (sân, năm gian, buồn
 
 **Đường đi (nói thường):** Vòng ra ngõ sau, leo gác phơi vải sang gác xép và buồng cưới; xuống hầm bếp, chui lên sân vại, qua ngõ tây và vườn thuốc về lại khung cửi. (Đường đi từng phòng: Phụ lục cuối tài liệu.)
 
-### g_back_w — Ngõ Hậu Tây
+### Ngõ Hậu Tây
 
 - **Vai trò chơi:** trục rẽ phía sau, nối Buồng Thóc, Buồng Sách, Vườn Thuốc, Sân Sau; then giữa (gỡ từ phía đông) thành đường tắt.
 - **Sự kiện:** tiếng guốc đi sau lưng, Minh dừng thì guốc dừng.
 - **Thoại:** MINH: “Đi trước đi. Tôi không quay lại đâu.” (Guốc im. Rồi đi lùi ra xa.)
 
-### g_rear — Sân Sau
+### Sân Sau
 
 - **Phải làm:** lần theo tiếng chuông, tháo dây chuông đang buộc chặt cửa Nhà Nhuộm.
 - **Chuyện:** lần đầu thấy cả khu sau: Từ Đường khóa, bãi mộ sau cổng, Vườn Thuốc um tùm. Chuông trên cây đa rung khi không có gió.
@@ -243,81 +306,93 @@ Ba tầng: tầng ngầm (hầm, huyệt), mặt đất (sân, năm gian, buồn
 
 **Thao tác:** trong chùm chuông chỉ một chiếc kêu; lần sợi chỉ của nó xuống gốc đa rỗng rồi tháo nút.
 
-### g_dye — Nhà Nhuộm
+### Nhà Nhuộm
 
 - **Phải làm:** đọc ngày ghi trên chum nhuộm, kê chum làm bậc leo lên gác.
 - **Chuyện:** trên chum ghi một ngày giữa tháng Sáu năm Bính Ngọ: áo liệm được nhuộm trước hơn một tháng. Đáy chum còn một vệt thuốc nhuộm đã đen, giữ nguyên hình một vạt áo. Không ai “lỡ tay” chôn người; việc này được tính từ lâu.
 - **Thoại:** MINH: “Họ may áo cho người còn đang ăn cơm cùng mâm.”
 
-### a_dye — Gác Phơi Vải
+### Gác Phơi Vải
 
 - **Phải làm:** vén từng hàng vải, lần theo đôi chân trần; khi bị săn, kéo ba dây sào theo đúng thứ tự để nâng ba hàng vải, mở lối sang Gác Xép.
-- **CẢNH LỚN, “Rừng vải và đôi chân trần”**, ba nhịp. **Nhịp 1, theo:** cả gác là những tấm vải chàm và vải mộc dài chạm gần sàn, xếp thành lối ngoằn ngoèo. Đèn hắt bóng Minh lên vải, và có một bóng thứ hai đi song song, dừng khi cậu dừng. Dưới gấu vải luôn thấy được sàn, và thấy hai bàn chân trần cùng ống quần lĩnh đen đang đi trước. Vén vải thì không có ai, chân lại hiện sau tấm kế. **Nhịp 2, bị săn:** đến tấm cuối, đôi chân quay mũi về phía Minh rồi rời khỏi sàn. Một luồng gió làm đèn lụi còn một đốm, mọi tấm vải quật tung. Lụa không còn dẫn đường mà đi tìm: cô chỉ tiến khi không bị nhìn, nên người chơi phải ngồi thấp, giữ đôi chân cô trong mắt qua khe dưới gấu vải, vừa lùi vừa mò dây. Ngẩng lên tìm dây là mất chân, và chân hiện lại gần hơn. **Nhịp 3, mở lối:** ba dây sào phải kéo theo thứ tự xa trước gần sau, kéo sai thì một tấm vải ướt đổ ụp lên đầu. Hàng cuối vừa nâng, đèn sáng lại: cô đang đứng sát sau lưng, treo lơ lửng, mặt ngang mặt cậu. Người chơi phải lách ngang qua cô để sang gác xép.
-- **Cách dựng:** vải là các tấm phẳng đung đưa; “ma” chỉ cần hai ống chân, đến cuối mới cần cả người. Chỗ nấp sau vải phơi dùng khi bị ép sát.
+**CẢNH LỚN, “Rừng vải và đôi chân trần”**
+- , ba nhịp.
+- **Nhịp 1, theo:** cả gác là những tấm vải chàm và vải mộc dài chạm gần sàn, xếp thành lối ngoằn ngoèo. Đèn hắt bóng Minh lên vải, và có một bóng thứ hai đi song song, dừng khi cậu dừng.
+- Dưới gấu vải luôn thấy được sàn, và thấy hai bàn chân trần cùng ống quần lĩnh đen đang đi trước. Vén vải thì không có ai, chân lại hiện sau tấm kế.
+- **Nhịp 2, bị săn:** đến tấm cuối, đôi chân quay mũi về phía Minh rồi rời khỏi sàn. Một luồng gió làm đèn lụi còn một đốm, mọi tấm vải quật tung. Lụa không còn dẫn đường mà đi tìm: cô chỉ tiến khi không bị nhìn, nên người chơi phải ngồi thấp, giữ đôi chân cô trong mắt qua khe dưới gấu vải, vừa lùi vừa mò dây.
+- Ngẩng lên tìm dây là mất chân, và chân hiện lại gần hơn.
+- **Nhịp 3, mở lối:** ba dây sào phải kéo theo thứ tự xa trước gần sau, kéo sai thì một tấm vải ướt đổ ụp lên đầu. Hàng cuối vừa nâng, đèn sáng lại: cô đang đứng sát sau lưng, treo lơ lửng, mặt ngang mặt cậu.
+- Người chơi phải lách ngang qua cô để sang gác xép.
+- **Cách dựng:** mỗi tấm vải phản ứng theo thời gian thực với gió, với vai Minh và với người đi phía sau (hằn hình người qua vải); đèn đổ bóng thật lên vải. Chỗ nấp sau vải phơi dùng khi bị ép sát.
 - **Thoại:** MINH: “Cô muốn tôi xem cái gì?”
 
-### a_loft — Gác Xép Hồi Môn
+### Gác Xép Hồi Môn
 
 - **Phải làm:** hắt ánh đèn qua gương đồng vào hòm hồi môn, gỡ chìa con bướm; cầm theo túi kim chỉ.
 - **Chuyện:** của hồi môn còn nguyên dây buộc. Trên cùng là đôi áo trẻ sơ sinh may dở, kèm mảnh giấy “cho thằng cu, mẹ nó không còn”, và một túi kim chỉ thêu chữ “Tín”. Minh bỏ túi vào túi áo, chưa hiểu để làm gì.
-- **Gieo trước:** mũi khâu trên túi đi từ trái sang phải, ngược tay người thường: túi do người thuận tay trái tự khâu, và đường nào mũi kim cuối cũng đâm tới từ bên trái. Đôi áo là may cho con của Tín, đứa bé mất mẹ.
+- **Gieo trước:** mũi khâu trên túi đi từ trái sang phải, ngược tay người thường: túi do người thuận tay trái tự khâu, và đường nào mũi kim cuối cũng đâm tới từ bên trái. Đôi áo là may cho con của Tín, đứa bé mất mẹ. Một trong hai chiếc bị rạch một đường dài rồi được khâu lại rất kỹ (ai rạch thì chưa biết).
+- **Đè lên đồ 1906:** cặp tóc và vở học trò ghi “Sen, 1966”; cô Sen đã từng lục hòm này, trang cuối bỏ dở.
+- **Trang giấy của Lụa (gài trong nếp áo, chữ Nôm, cụ Tín chú Quốc ngữ bên lề):** “Ba năm làm dâu, chị chưa có con. Thằng cu không phải con chị mà nó nín khi chị bế. Chị chỉ muốn một mùa được nghe nó gọi. Tối nào bát thuốc cũng đắng hơn hôm trước, chị sợ. Nếu chị phải đi, chị còn chọn được một điều: ai ở lại với nó...” (dòng cuối nhòe).
+- **Lời ghi của Lụa kẹp trong túi kim chỉ:** “Hàng cuối chị dệt theo tay chú Tín.”
 - **Thoại:** MINH: “Cô ấy may áo cho con người khác. Con của ai?”
 
-### m_dong — Gian Chái Đông, Buồng Thêu
+### Gian Chái Đông, Buồng Thêu
 
 - **Phải làm:** nhặt gương đồng; vén tranh tố nữ xem bài vị Lụa. Tùy chọn: tách lưng gương lấy mật thư.
 - **Chuyện:** lần đầu chạm mặt oán hồn Lụa. Bài vị ghi cô sinh mùng 9 tháng 9. Mật thư viết bằng máu, chỗ tên người bị nhòe.
 - **Thoại:** MINH (giơ gương): “Đứng yên. Tôi đang nhìn cô đây.”
 
-### b_dong — Buồng Cưới Trong
+### Buồng Cưới Trong
 
 - **Phải làm:** xoay ổ số mở hộp trang điểm, lấy chìa Hầm Bếp và băng 2.
 - **Đổi cảnh nhìn thấy được:** nắp hộp vừa bật thì ở Buồng Thêu bên cạnh, nắp gác xép sập xuống, khung cửi tự chạy, hồn Lụa đứng giữa buồng. Đường lên gác mất.
 - **Chuyện:** tóc rất dài trên gối, bát thuốc cạn còn cặn đen. Trong gương, người đàn bà có vết dây ở cổ mà móng tay lành lặn: bị treo sau khi đã chết. Mở hộp xong, then cửa sau tự rơi: đường tắt ra ngõ.
-- **Đường về:** ra Ngõ Hậu Đông, gỡ then giữa (đường tắt sang Ngõ Hậu Tây), cắt qua Buồng Thóc về bếp.
+- **Đường về:** đẩy một chum vỡ chắn ngõ, ra Ngõ Hậu Đông, gỡ then giữa (đường tắt sang Ngõ Hậu Tây), cắt qua Buồng Thóc về bếp.
 - **Thoại:** BĂNG 2: “...đừng tin người đứng ngoài cửa. Kể cả khi người ấy là người nhà.”
 
 **Thao tác:** ổ hai vòng số; ngày sinh trên bài vị cho một nửa, khăn thêu hai khóm cúc cho biết số ấy lặp hai lần. Băng 2 nằm trong hộp nên người chơi nghe nó trước khi gặp chú Khải.
 
-### Trên đường về bếp: Buồng Thóc Nếp (b_w), Gian Chái Tây (m_w)
+### Trên đường về bếp: Buồng Thóc Nếp, Gian Chái Tây
 
 - **Chuyện:** cạnh chum có đầu lọc thuốc còn ấm và vết dép da ướt: người sống vừa vào đây kiểm tra. Cửa sập dưới chiếu bếp đã được tra dầu từ trước. Có người dọn đường sẵn cho Minh.
 - **Thoại:** MINH: “Ma đâu có hút thuốc.”
 
-### u_kcellar — Hầm Bếp và Hầm Rễ
+### Hầm Bếp và Hầm Rễ
 
 - **Phải làm:** mở cửa sập dưới bếp bằng chìa; đọc chữ than; đẩy giá tre mở lối. Tùy chọn: trang sổ 1 trong hốc sau giá.
 - **Chuyện:** rễ cột xuyên trần như mạch máu, một nhánh phập phồng theo nhịp thở của Minh. Chữ than nét đàn bà: “Ba lạng cho cậu. Một bát cho tôi.” Người chơi tưởng cô mua thuốc mê để hại Tín; thật ra cô đang tính bát nào đến miệng ai.
 - **Thoại:** MINH: “Một bát cho tôi. Cô biết mình sắp chết.”
 
-### u_rice — Hầm Thóc và Hầm Vại
+### Hầm Thóc và Hầm Vại
 
 - **Phải làm:** vớt cuộn chỉ ngâm chu sa (bột đỏ dùng vẽ bùa).
 - **Chuyện:** quay lại thì đôi chân Lụa đứng ở bậc thang, chắn lối. Phía trên có tiếng bồ thóc kéo lê, chèn kín cửa từ Sân Vại sang Sân Bếp: đường cũ mất. Không nhìn đi đâu khác được, phải lùi dần về phía thang lên Sân Vại Tương, đúng cái nắp Mận từng thấy.
 - **Thoại:** hát ru vọng trong vại, mỗi vại hát một chữ.
 
-### g_feast — Bếp Cỗ và Sân Vại Tương (trở lại)
+### Bếp Cỗ và Sân Vại Tương (trở lại)
 
 - **Phải làm:** đẩy nắp hầm từ dưới lên, ngoi ra giữa dãy vại.
 - **Chuyện:** chui lên đúng khe vách Mận từng ghé mắt. Qua khe, bên trong tối đen, có một con mắt đang nhìn ra. Rồi nó nhắm lại.
 
-### g_alleyW — Ngõ Tây
+### Ngõ Tây
 
 - **Vai trò chơi:** lối duy nhất còn lại từ Sân Vại (cửa sang Sân Bếp đã bị chèn), dẫn ra Vườn Thuốc.
 - **Sự kiện:** vệt gạo rơi dọc ngõ. Giữa ngõ, Lụa đứng quay lưng, lần đầu cô không tiến lại. Cô chỉ tay về phía Buồng Thêu.
 - **Thoại:** MINH: “Được. Tôi dệt cho cô.”
 
-### Vòng về Buồng Thêu: Vườn Thuốc (g_herb), Sân Sau (g_rear), Ngõ Hậu Đông (g_back_e), Buồng Cưới (b_dong)
+### Vòng về Buồng Thêu: Vườn Thuốc, Sân Sau, Ngõ Hậu Đông, Buồng Cưới
 
+- **Việc mới trên đường:** chui dưới một giàn nong đổ ở Vườn Thuốc; trèo qua rễ cây đa vừa đội lên ở Sân Sau.
 - **Chuyện:** đi ngang Vườn Thuốc trong đêm, giàn nong phơi đầy những lá đã mủn (Chương 3 người chơi sẽ biết đường ở đây). Chuông cây đa ở Sân Sau lặng thinh. Qua Ngõ Hậu Đông và buồng cưới là tới khung cửi.
 
-### m_dong — Khung cửi, chú Khải ngoài cửa, vòng nến 2
+### Khung cửi, chú Khải ngoài cửa, vòng nến 2
 
 - **Phải làm:** dệt xong chữ “Oan”; trả lời chú Khải; thắp vòng 2.
 - **Cản trở:** Lụa đi giữa Buồng Thêu và buồng cưới; cô chỉ tiến khi không bị nhìn. Người chơi vừa phải giữ cô trong gương, vừa phải rời mắt để thao tác khung cửi.
-- **Chuyện:** chữ hiện đủ, thoi tự đưa thêm một nhịp, tiếng hát vọng rồi đứt: “Gương đồng soi bóng người ta / Áo ai nhuộm đỏ, hồn ai lìa cành.” Lụa đứng yên lần đầu tiên, được nhìn mà không lao tới. Cô cúi xuống tấm vải vừa dệt, đặt tay lên chữ “Oan”, và lần đầu người chơi thấy mặt cô: trẻ hơn Minh.
+- **Chuyện:** chữ hiện đủ, thoi tự đưa thêm một nhịp, tiếng hát vọng rồi đứt: “Gương đồng soi bóng người ta / Áo ai nhuộm đỏ, hồn ai lìa cành.” Trăng qua cửa sổ đã ngang đầu hồi. Lụa đứng yên lần đầu tiên, được nhìn mà không lao tới. Cô cúi xuống tấm vải vừa dệt, đặt tay lên chữ “Oan”, và lần đầu người chơi thấy mặt cô: trẻ hơn Minh.
 
 **Câu đố: Khung cửi.** Trên khung có năm con thoi đã mắc chỉ đỏ, mỗi con ứng một hàng, người chơi bấm chọn kéo nó **từ trái** hoặc **từ phải**. Manh mối 1: gương đồng soi vào khung hiện năm dấu thoi của mẫu dệt cũ, nhưng hàng thứ năm đã sờn mất; mà gương thì lật ngược trái phải, nên thấy “phải” nghĩa là kéo từ trái. Manh mối 2: túi kim chỉ mang từ gác xép. Trên túi kim chỉ, đường khâu nào mũi kim cuối cũng đâm tới từ bên trái. Vậy con thoi cuối (hàng 5) cũng đưa từ bên trái, tức là kéo từ trái. **Lời giải:** trong gương thấy Phải, Trái, Trái, Phải, nên kéo Trái, Phải, Phải, Trái; hàng cuối kéo Trái. Mỗi hàng đúng thì một phần chữ hiện ra; sai một hàng thì sợi bung hết và Lụa đứng gần thêm một bước. Sổ tay ghi nghĩa chữ, không cần biết chữ Hán.
+- Nếu kẹt: đọc lại lời ghi “Hàng cuối chị dệt theo tay chú Tín”, rồi xem mũi khâu trên túi để biết tay chú Tín đi từ phía nào.
 
 **CẢNH LỚN, “Đúng câu trong băng”.** Ngay khi Lụa được minh oan, ba tiếng gõ ở cửa Hiên Đông.
 
@@ -337,37 +412,38 @@ Người chơi biết là bẫy mà chỉ còn một việc làm được: thắ
 
 **Đường đi (nói thường):** Ra mộ tổ bằng Ngõ Đông, xuyên Nhà Nhuộm vào buồng sách; hái thuốc ngoài vườn, mang về Gian Tả cân và giã, chạy trốn Thầy Bảy. (Đường đi từng phòng: Phụ lục cuối tài liệu.)
 
-### g_alleyE — Ngõ Đông
+### Ngõ Đông
 
 - **Vai trò chơi:** trục dọc bên hông đông, mở từng khúc theo vòng nến. Sau khi thắp nhang ba mộ, then lối về buồng cưới sập sau lưng, buộc đi nhờ Nhà Nhuộm; then cửa hông gỡ từ phía ngõ thành đường tắt.
 - **Sự kiện:** cuối ngõ có người đứng, sơ mi kẻ xanh. Đi tới thì không còn. Dải vải tang vắt tường.
 - **Thoại:** MINH: “Bố?” (Lần đầu tiên cậu gọi tiếng ấy mà không giận.)
 
-### g_grave — Vườn Mộ Tổ
+### Vườn Mộ Tổ
 
 - **Phải làm:** thắp nhang ba ngôi mộ không tên; khói mộ thứ ba kéo về một mảnh bùa rách, mảnh bùa vẽ lối vào Gian Tả.
 - **Chuyện:** ba bia phủ rêu kín, cả ba đều có chân nhang mới. Mộ thứ ba mới hơn hai mộ kia, có đế nến nhựa và vỏ pin kiểu cũ. Khói nhang của nó không bay lên mà quấn lấy cổ tay Minh, kéo về phía mảnh bùa.
 - **Thoại:** MINH: “Mộ không tên mà năm nào cũng có người thắp. Thôi thì tôi thắp hộ, chẳng biết là ai.”
 
-### Đi nhờ Nhà Nhuộm (g_dye) và Sân Sau (g_rear)
+### Đi nhờ Nhà Nhuộm và Sân Sau
 
+- **Việc mới trên đường:** đẩy một chum nhuộm (giờ đầy nước, nặng) khỏi cửa, trèo qua bó sào đổ.
 - **Chuyện:** gỡ then cửa hông từ phía ngõ rồi đi xuyên Nhà Nhuộm. Các chum lúc trước khô nay đầy nước, mặt nước chum nào cũng có một vạt áo đang chìm. Chuông cây đa rung một tiếng khi Minh đi qua, rồi Ngõ Hậu dẫn vào Buồng Sách.
 
-### m_ta — Gian Tả, Sắc Thuốc
+### Gian Tả, Sắc Thuốc
 
 - **Phải làm:** gỡ then vách sang bếp và then ra hiên (hai đường tắt); mở tủ chè đọc thư xé dở; dâng hương trước cân, nhập hồn Đồ Cẩn.
 - **Chuyện:** tủ thuốc 36 ngăn kín một vách. Thư: “...con dặn nó nghe cho đủ năm...”. Người chơi chưa biết ai viết.
 - **Thoại:** MINH: “Năm cái gì?”
 
-### b_ta — Buồng Sách Thuốc
+### Buồng Sách Thuốc
 
 - **Phải làm (trong ký ức):** bắt mạch cho Lụa; giấu toa dưới nghiên. **(Hiện tại):** nâng nghiên lấy toa.
 - **Chuyện:** mạch có độc lá ngón, liều nhỏ, nhiều ngày: Hào đang đầu độc vợ. Hào ngồi quay lưng, gõ móng tay **phải** rất dài lên mặt bàn, ba tiếng nhanh một tiếng chậm.
 - **Gieo trước (quan trọng nhất game):** tiếng gõ móng ấy, Chương 4 Quỷ Trùng sẽ gõ y hệt trước khi vồ. Sổ bắt mạch ghi thêm: “Cậu Tín thuận tay trái, xin bắt mạch tay trái.”
-- **Thoại:** ĐỒ CẨN: “Cậu cho mợ uống cái gì, tôi bắt mạch là biết.” — HÀO (giọng ngọt): “Cụ biết thì cụ giữ. Nhà cụ còn mấy miệng ăn.” — THẦY BẢY: “Một thang. Cho cậu Tín.” — LỤA (vọng): “Thuốc đắng sắc tới canh ba / Bát này ai uống, ai là người say.”
+- **Thoại:** ĐỒ CẨN: “Bẩm cậu Cả, mợ đang uống thứ gì, con bắt mạch là rõ.” — HÀO (giọng ngọt): “Cụ lang biết thì cụ giữ lấy. Nhà cụ còn mấy miệng ăn.” — THẦY BẢY: “Bẩm cụ, một thang. Cho cậu Tín.” — LỤA (vọng): “Thuốc đắng sắc tới canh ba / Bát này ai uống, ai là người say.”
 - **Toa lấy được:** năm vị và lời dặn liều (xem câu đố Toa Ngũ Vị). Cuối toa một dòng viết dở: “bát ấy không đến đúng...”.
 
-### a_herb — Gác Thuốc
+### Gác Thuốc
 
 - **Phải làm:** leo gác đối chiếu sách vẽ, rồi đứng ở cửa gác nhìn xuống chỉ ra đúng luống Sinh địa.
 - **Sự kiện:** đang ở trên gác thì giàn ngoài Ngõ Hậu đổ rầm, bít lối từ ngõ vào Vườn Thuốc. Từ đây phải vòng qua Ngõ Tây.
@@ -376,15 +452,21 @@ Người chơi biết là bẫy mà chỉ còn một việc làm được: thắ
 
 **Câu đố: Cây Sinh địa.** Đứng dưới đất hai loại cây giống hệt. Manh mối 1: sách vẽ cho thấy lá Sinh địa xếp thành hình hoa thị khi nhìn từ trên. Manh mối 2: trang lá ngón gấp mép, bên lề ghi cây thế thân mọc lá so le. **Lời giải:** từ cửa gác, chỉ đúng luống lá xếp hoa thị. Chỉ sai thì xuống hái tê tay, mất Lý trí.
 
-### g_herb — Vườn Thuốc và Sân Phơi
+### Vườn Thuốc và Sân Phơi
 
 - **Phải làm:** xuống hái ở luống đã đánh dấu từ trên gác; trong ký ức, chạy trốn Thầy Bảy qua Ngõ Tây và giấu gói bùa dưới giàn nong.
 - **Chuyện:** ba dãy giàn nong tre cao quá đầu (ngải, lá ngón, Sinh địa) thành một mê lộ nhỏ; lá khô báo bước chân của cả hai bên.
 
-### m_ta — Cân, giã, vòng nến 3
+### Cân, giã, vòng nến 3
 
 - **Phải làm:** giải toa, mở năm ngăn đúng; cân Ngũ Vị (tùy chọn: cân dư một gói); giã; xin keo (tung hai đồng tiền hỏi ý thần) phá bùa; thắp vòng 3; nghe băng 3.
-- **CẢNH LỚN, “Đầu treo ngược”**, ba nhịp. **Nhịp 1, giã:** nhịp chày kéo Minh về thân xác Đồ Cẩn. Tiếng tụng kinh đang đều thì dứt. Im. Một mái tóc buông xuống mép cối, rồi cả khuôn mặt Thầy Bảy rủ ngược từ trên xà, cách mặt cậu một gang, mở mắt. Người chơi **không được ngừng giã**: chày lỡ nhịp là ông biết Cẩn đang sợ. Phải bấm đúng “ba nhanh một chậm” trong khi mặt ông trôi quanh. **Nhịp 2, chạy:** ông rụt lên xà, cuộc chạy bắt đầu: vòng sập gụ, qua Buồng Sách, ra Ngõ Hậu; ngoái lại thấy 36 ngăn tủ bật mở lần lượt như có người bò trên nóc. Qua Ngõ Tây, gạch đổ so le buộc phải luồn lách. **Nhịp 3, giấu:** giữa các giàn nong, gấu áo ông lướt qua hàng bên cạnh. Đẩy được một nong để chặn lối, nhưng lá khô rơi báo chỗ. Ông tụng là đang đi, ông ngừng là đang nghe: chỉ bước khi có tiếng tụng. Cẩn kịp giấu gói bùa dưới giàn nong rồi mới bị bắt và bị khâu miệng; người chơi nghe kim xuyên, màn hình chỉ thấy tay mình bấu chiếu. Minh tỉnh ngay tại Gian Tả, tay còn nắm lá khô, môi đau nhói, cả 36 ngăn tủ đang hé.
+**CẢNH LỚN, “Đầu treo ngược”**
+- , ba nhịp.
+- **Nhịp 1, giã:** nhịp chày kéo Minh về thân xác Đồ Cẩn. Tiếng tụng kinh đang đều thì dứt. Im. Một mái tóc buông xuống mép cối, rồi cả khuôn mặt Thầy Bảy rủ ngược từ trên xà, cách mặt cậu một gang, mở mắt.
+- Người chơi **không được ngừng giã**: chày lỡ nhịp là ông biết Cẩn đang sợ. Phải bấm đúng “ba nhanh một chậm” trong khi mặt ông trôi quanh.
+- **Nhịp 2, chạy:** ông rụt lên xà, cuộc chạy bắt đầu: vòng sập gụ, qua Buồng Sách, ra Ngõ Hậu; ngoái lại thấy 36 ngăn tủ bật mở lần lượt như có người bò trên nóc. Qua Ngõ Tây, gạch đổ so le buộc phải luồn lách.
+- **Nhịp 3, giấu:** giữa các giàn nong, gấu áo ông lướt qua hàng bên cạnh. Đẩy được một nong để chặn lối, nhưng lá khô rơi báo chỗ. Ông tụng là đang đi, ông ngừng là đang nghe: chỉ bước khi có tiếng tụng.
+- Cẩn kịp giấu gói bùa dưới giàn nong rồi mới bị bắt và bị khâu miệng; người chơi nghe kim xuyên, màn hình chỉ thấy tay mình bấu chiếu. Minh tỉnh ngay tại Gian Tả, tay còn nắm lá khô, môi đau nhói, cả 36 ngăn tủ đang hé.
 - **Thoại:** BĂNG 3: “Nến này không giải cho ai cả. Nến này đang mở khóa.” — Ngoài cửa, chùm chìa xa dần. — MINH (nhìn ba vòng nến): “Vậy nãy giờ mình mở cái gì ra?”
 
 **Câu đố: Toa Ngũ Vị.** Toa không ghi số mà ghi kiểu thầy lang, gọi vị thuốc bằng tên lóng: “Ông Ngọt một phần làm gốc. Hạt Cay gấp đôi ông Ngọt. Máu Rồng hơn Hạt Cay hai. Đất Sống bớt Máu Rồng một. Nấm Thông bằng Hạt Cay và Đất Sống gộp lại.” Manh mối 1: toa. Manh mối 2: sách thuốc ghi tên lóng cạnh từng hình. **Lời giải:** Cam thảo 1, Xuyên tiêu 2, Huyết giác 4, Sinh địa 3, Phục linh 5 (đồng cân). Ngăn dán bùa là bẫy.
@@ -397,18 +479,19 @@ Người chơi biết là bẫy mà chỉ còn một việc làm được: thắ
 
 **Đường đi (nói thường):** Qua Hậu Tẩm vào buồng giam, theo Ngõ Đông xuống khu gia nhân lấy chân nến, mang về, rồi đi trên hai gác mái. (Đường đi từng phòng: Phụ lục cuối tài liệu.)
 
-### g_back_e — Ngõ Hậu Đông
+### Ngõ Hậu Đông
 
 - **Vai trò chơi:** nối Hậu Tẩm, buồng cưới, Gian Hữu; gỡ then giữa là thông thẳng về Ngõ Hậu Tây.
 - **Sự kiện:** vết dép da ướt giống hệt ngoài cổng, đi vào mà không thấy đi ra. Một tờ biên lai ướt rơi cạnh trụ: khoa Nhi, “sốt không rõ nguyên nhân”; tên và tuổi đã nhòe hết.
 
-### b_giua — Hậu Tẩm
+### Hậu Tẩm
 
 - **Phải làm:** soi đèn đọc bản gia phả nháp; hơ cho hiện nét bị cạo.
+- **Không gian:** một vách lửng chắn ngang buồng, chừa lối bên đông, che khuất ngai; phải đi gấp khúc mới tới được.
 - **Chuyện:** hai chữ “Tín” và “Hào” bị cạo đi viết lại nhiều lần đến thủng giấy. Lần viết đầu nghiêng kiểu tay trái. Dòng dưới cũng bị cạo: “Phúc, sinh tháng Giêng Bính Ngọ” sửa thành “Mậu Thân, con bà kế”. Người chơi chưa biết vì sao một đứa trẻ cần bị trẻ đi hai tuổi.
 - **Thoại:** MINH: “Ghi nhầm thì sửa một lần. Sao phải sửa đến thủng giấy?”
 
-### m_huu — Gian Hữu, Buồng Giam (lần đầu)
+### Gian Hữu, Buồng Giam (lần đầu)
 
 - **Phải làm:** vào bằng cửa sau; lấy băng 4 trong ống tre; thắp hương bên xích, nghiêng mảnh gương nhìn gáy. Tùy chọn: mảnh gỗ khắc cạnh chân chõng.
 - **Mảnh gỗ:** khắc cách giải bằng dao, nét nghiêng kỳ lạ. Cuối mảnh chỉ có “Bính Tý, đêm trước khi xuống” và một nét phẩy hất ngược. Không tên. (Chữ ký chỉ đọc được sau cảnh Hai cái bóng.)
@@ -416,56 +499,67 @@ Người chơi biết là bẫy mà chỉ còn một việc làm được: thắ
 - **Chuyện:** nền mòn thành một vòng tròn đúng tầm xích: ba mươi năm. Trong ký ức, người bị xích nghiêng mảnh gương thấy bớt đỏ trên gáy, rồi tập viết tên anh bằng tay trái, viết xong lấy tay áo xóa. Tỉnh lại, Minh soi chính mảnh gương ấy: gáy mình có bớt y hệt. Lần đầu cậu hiểu lời mẹ dặn.
 - **Thoại:** BĂNG 4: “Gia phả nhà này có một chỗ nói dối.” (cuối băng, bố nghe tiếng ho bên dưới: “Bố ơi.” Người kia đứng lại, rồi đi.) — CỤ TƯỚC: “Hào. Ta gọi mà con không thưa?” — NGƯỜI BỊ XÍCH (ngập ngừng rất lâu): “...Con đây.”
 
-### g_hien_e — Hiên Đông
+### Hiên Đông
 
 - **Vai trò chơi:** nửa hiên bị đống ngói sập chặn hẳn khỏi Hiên Tây; nối cửa Gian Hữu, chốt ngoài Chái Đông và cổng sang Ngõ Đông.
+- **Phải làm (bắt buộc, trước câu đố bình phong):** gỡ lọn chỉ chuông bạc, xem vết tay trên then, thử then cửa Chái Đông từ phía ngoài.
 - **Sự kiện:** nay ra được tới đây, Minh đứng đúng chỗ chú Khải đã đứng. Trên then còn hằn vết tay; cạnh đó là một lọn chỉ đỏ buộc chuông bạc của trẻ con. Vết dép chạy sang cổng Ngõ Đông, nơi ổ khóa mới còn treo trên bản lề đã bung: chú ra vào bằng lối này, giờ cột vặn làm khóa của chú thành vô dụng.
 - **Thoại:** MINH (tay đặt trên then): “Đứng ở đây thì gài cửa dễ thật.”
 
-### g_servant — Nhà Ngang Gia Nhân
+### Nhà Ngang Gia Nhân
 
 - **Phải làm:** chui xuống gầm phản khi nghe tiếng chìa khóa; nằm im; nhặt chìa Buồng Phạt.
 - **CẢNH NHỎ, “Chú biết cháu ở đấy”:** đèn pin quét ngang sàn. Đôi dép da dừng cách mặt Minh một gang. Khải đang nghe điện thoại thì có móng gõ ngoài vách: một nhánh rễ có móng thò qua kẽ, thứ dưới cột chưa ra được nhưng đã với tới. Khải nín thở y như Minh. Rồi ông đặt chùm chìa xuống sàn, đẩy nhẹ vào gầm phản, và đi.
 - **Thoại:** KHẢI: “Ừ, sắp xong rồi. Đừng cho mở cửa sổ.” (Gõ ngoài vách. Im rất lâu. Ông nói về phía gầm phản.) “Chìa đấy. Buồng trong cùng. Nhanh lên. Chú không giữ được nó đâu. Còn mấy cái băng, đừng nghe nữa.”
 
-### g_punish — Buồng Phạt
+### Buồng Phạt
 
 - **Phải làm:** mở buồng bằng chìa vừa nhặt; gỡ năm chân nến đồng khỏi năm cột trói, gỡ then trong (mở đường tắt ra Ngõ Đông); sau vòng 3 rào tre phía Lũy Tre cũng đã sập thành lối phụ.
 - **Chuyện:** gông cỡ nhỏ và bát vỡ: nơi giữ những người “biết chuyện”, có cả trẻ con. Mang năm chân nến thì nặng, không chạy được. Qua kẽ vách, những ngón tay như rễ gõ: ba nhanh một chậm (trước vòng 4 nó chỉ thò được tay). Người chơi đã nghe nhịp này ở đâu đó.
 - **Thoại:** MINH: “Cụ Cẩn, lão quản gia, ai nhìn thấy cũng vào đây.”
 
-### g_alleyE — Trở về qua Ngõ Đông
+### Trở về qua Ngõ Đông
 
 - **Phải làm:** mang chân nến về, lách được Khải.
-- **CẢNH LỚN, “Người nhà đi tìm”:** chú Khải quay lại, không còn nói dịu. Ông muốn lấy năm cuộn băng, thứ duy nhất có thể khiến cháu không chịu xuống. Ngõ bị ba lớp rào tre chia so le; ông đi khúc này, Minh ở khúc kia, đèn pin lọt qua kẽ tre. Chân nến đeo trên lưng va nhau leng keng mỗi bước vội: phải đi chậm, hoặc đặt cả bó xuống, nấp vào cửa ngách bịt rồi quay lại lấy. Ông gọi: “Minh. Đưa chú mấy cái băng, chú đưa cháu về.” Đúng giọng người dạy cậu đi xe đạp. Gõ một tiếng vào vách thì nhà đáp ở đầu kia ngõ (luật học từ Mở đầu), ông giật mình chạy theo tiếng, và người chơi lẻn ra Hiên Đông. Bị bắt thì ông giật máy băng, tải lại từ cửa Buồng Phạt.
+**CẢNH LỚN, “Người nhà đi tìm”:**
+- chú Khải quay lại, không còn nói dịu. Ông muốn lấy năm cuộn băng, thứ duy nhất có thể khiến cháu không chịu xuống. Ngõ bị ba lớp rào tre chia so le; ông đi khúc này, Minh ở khúc kia, đèn pin lọt qua kẽ tre.
+- Chân nến đeo trên lưng va nhau leng keng mỗi bước vội: phải đi chậm, hoặc đặt cả bó xuống, nấp vào cửa ngách bịt rồi quay lại lấy. Ông gọi: “Minh. Đưa chú mấy cái băng, chú đưa cháu về.” Đúng giọng người dạy cậu đi xe đạp.
+- Gõ một tiếng vào vách thì nhà đáp ở đầu kia ngõ (luật học từ Mở đầu), ông giật mình chạy theo tiếng, và người chơi lẻn ra Hiên Đông. Bị bắt thì ông giật máy băng, tải lại từ cửa Buồng Phạt.
 - **Thoại:** KHẢI (một mình, tưởng không ai nghe): “Anh Hưng, anh bảo nó đừng nghe tôi. Thế con tôi thì ai nghe?”
 
-### m_huu — Gian Hữu (trở lại), vòng nến 4
+### Gian Hữu (trở lại), vòng nến 4
 
 - **Phải làm:** đặt năm chân nến vào vệt sáp, xoay ba bình phong, thắp vòng 4.
 - **Vì sao vẫn phải châm:** chữ vừa hiện thì một thanh ngang hạ xuống từ phía ngoài cửa hiên (chú Khải bám theo cậu từ Ngõ Đông). Điện thoại của ông gọi tới: tiếng trẻ co giật, giọng ông vỡ ra “Chú không đợi được nữa.” Cửa sau đã sập từ lúc lấy băng 4, thang lên mái chỉ hạ khi vòng 4 cháy: trong buồng không còn lối nào khác. Ông bỏ đi qua cổng Ngõ Đông; thanh ngang nằm nguyên tới sáng, muốn quay lại Gian Hữu phải đi thang gác mái hoặc từ Huyệt.
 
-**Câu đố: Bóng bình phong.** Mỗi bình phong sơn son khoét thủng vài nét rời, nhìn riêng chỉ là hoa văn. Nến chiếu qua cả ba, các nét chồng lên vách mới thành chữ Quốc ngữ. Manh mối 1: năm vệt sáp chỉ chỗ đặt nến. Manh mối 2: hai cái tên bị cạo trong gia phả nháp ở Hậu Tẩm, đúng kiểu chữ có móc như nét khoét, cho biết phải ghép “HÀO” và “TÍN”. **Lời giải:** bình phong trái cho phần đầu chữ, giữa cho thân, phải cho dấu; xoay đến khi hai chữ đọc được. Chuông gió chỉ ngân một lần, khi cả bộ đã đúng.
+**Câu đố: Bóng bình phong.** Mỗi bình phong sơn son khoét thủng vài nét rời, nhìn riêng chỉ là hoa văn. Nến chiếu qua cả ba, các nét chồng lên vách mới thành chữ Quốc ngữ. Manh mối 1: năm vệt sáp chỉ chỗ đặt nến. Manh mối 2: hai cái tên bị cạo trong gia phả nháp ở Hậu Tẩm, đúng kiểu chữ có móc như nét khoét, cho biết phải ghép “HÀO” và “TÍN”. **Lời giải:** bình phong trái cho phần đầu chữ, giữa cho thân, phải cho dấu; mỗi tấm có bốn vị trí xoay (64 tổ hợp), nhiều tổ hợp cho ra chữ gần đúng (“HAO” mất dấu, “TÍN” sai dấu), nên phải đối chiếu từng nét với chữ trong gia phả. Chuông gió chỉ ngân một lần, khi cả bộ đã đúng.
+- **Vì sao có chữ Quốc ngữ:** gia phả viết chữ Hán, người bị xích tập Quốc ngữ và chú bên lề. Bộ bình phong do con ông, cụ Phúc, đặt thợ khoét năm 1935 theo đúng tờ chữ cha đưa qua khe cửa.
 
-**CẢNH LỚN, “Hai cái bóng đổi chỗ” (CÚ LẬT 1).** Vòng nến 4 là cách duy nhất hạ thang, người chơi biết mình đang mở khóa mà vẫn phải châm, vì một đứa trẻ đang co giật trong máy. Hai chữ bóng cao chạm mái. Chúng trượt vào nhau, chồng lên, rồi tách ra **đã đổi chỗ**: chữ “Hào” rơi xuống nền, chui qua kẽ ván; chữ “Tín” đứng lại trên vách, ngay trên bóng người chơi, nét cuối kéo thành một sợi xích quấn vào cổ chân cái bóng. Từ đó tới rạng đông, Minh đi đâu cũng nghe xích lê theo một nhịp. Các câu đã nghe phát lại nối nhau: “tay trái như cậu”, “Cậu Tín thuận tay trái”, “...Con đây”. Người bị xích là Tín, sống bằng tên anh. Người dưới cột là Hào. Dưới sàn, ba gõ nhanh, một gõ chậm. Ván bật tung, mảnh gỗ cạnh chõng lật ngửa.
+**CẢNH LỚN, “Hai cái bóng đổi chỗ” (CÚ LẬT 1).**
+- Vòng nến 4 là cách duy nhất hạ thang, người chơi biết mình đang mở khóa mà vẫn phải châm, vì một đứa trẻ đang co giật trong máy. Hai chữ bóng cao chạm mái. Chúng trượt vào nhau, chồng lên, rồi tách ra **đã đổi chỗ**: chữ “Hào” rơi xuống nền, chui qua kẽ ván; chữ “Tín” đứng lại trên vách, ngay trên bóng người chơi, nét cuối kéo thành một sợi xích quấn vào cổ chân cái bóng.
+- Từ đó tới rạng đông, Minh đi đâu cũng nghe xích lê theo một nhịp. Các câu đã nghe phát lại nối nhau: “tay trái như cậu”, “Cậu Tín thuận tay trái”, “...Con đây”. Người bị xích là Tín, sống bằng tên anh.
+- Người dưới cột là Hào. Dưới sàn, ba gõ nhanh, một gõ chậm. Ván bật tung, mảnh gỗ cạnh chõng lật ngửa.
 
 - **Đọc lại mảnh gỗ:** nét phẩy hất ngược ở cuối mảnh chính là nét tay trái trên gia phả nháp và sổ bắt mạch: chữ ký của Tín. Ngôi mộ thứ nhất sau nhà là của ông. Người chưa nhặt mảnh gỗ vẫn thấy nó ở đây và còn nhặt được.
 
 - **Thoại:** MINH: “Cụ mình không phải Hào. Mình là cháu người đáng lẽ đã chết.”
 
-### a_mai_tay — Gác Mái Tây
+### Gác Mái Tây
 
 - **Phải làm:** đi xà sang mái tây, thả thang dây xuống Gian Tả. Tùy chọn: trang sổ 2 ở xà phụ.
 - **Cảnh nhìn xuống (tiếp “Trên đầu cả nhà”):** qua kẽ ván thấy tủ thuốc Gian Tả còn hé cả 36 ngăn, rồi bếp Chái Tây và năm bát gạo trên ban Táo. Một người áo kẻ xanh đứng trong Gian Tả ngẩng lên nhìn. Áo Minh màu rêu.
 - **Chuyện:** vạch đếm ba đêm của bố, pin cũ, một manh áo kẻ xanh. Chỗ ván gãy vẫn còn vết máu khô.
 - **Thoại:** MINH: “Bố đã nằm đây ba đêm. Ngay trên đầu mọi người. Họ ăn cơm bên dưới.”
 
-### a_mai_giua — Gác Mái Gian Thờ
+### Gác Mái Gian Thờ
 
 - **Phải làm:** vượt xà khi Quỷ Trùng săn; trên đường quay về gỡ chìa Trung Đường và thư ông nội.
-- **CẢNH LỚN, “Trên đầu cả nhà”:** đi từ đông sang tây qua hai gác mái rồi quay lại, người chơi thấy các gian từ trên xuống. Ở gác này là dây xích Gian Hữu và bàn thờ Gian Thờ có bài vị “Đặng Công Tín” mà giờ cậu biết là đề cho một người sống. Quỷ Trùng bò dưới trần, đi theo đèn của cậu, áo huyết dụ lướt qua từng kẽ. Nó gõ móng trước khi phóng lên: ba nhanh, một chậm. Người chơi đã học luật này từ Chương 3 mà không biết. Tắt đèn thì nó mất dấu, nhưng cậu cũng không thấy xà.
-- **Cách dựng:** khe sàn đặt đúng trên các vật đã có; con quỷ chỉ cần thấy qua khe.
-- **CÚ LẬT 2, thư ông nội đặt cạnh chìa:** “Ông đã đứng dưới đó. Nó gọi “Bố”. Ông đi. Ba mươi năm ông không ngủ được trọn một đêm. Ông đóng năm cây đinh để không ai khác nghe trước cháu. Năm cuộn này ông không nghe nổi. Cháu nghe hộ ông.” Thư dừng ở đó. Người chơi nhận ra nét chữ: nhãn dầu, nhãn băng.
+**CẢNH LỚN, “Trên đầu cả nhà”:**
+- đi từ đông sang tây qua hai gác mái rồi quay lại, người chơi thấy các gian từ trên xuống. Ở gác này là dây xích Gian Hữu và bàn thờ Gian Thờ có bài vị “Đặng Công Tín” mà giờ cậu biết là đề cho một người sống.
+- Quỷ Trùng bò dưới trần, đi theo đèn của cậu, áo huyết dụ lướt qua từng kẽ. Nó gõ móng trước khi phóng lên: ba nhanh, một chậm. Người chơi đã học luật này từ Chương 3 mà không biết.
+- Tắt đèn thì nó mất dấu, nhưng cậu cũng không thấy xà.
+- **Cách dựng:** nhìn qua khe thấy trọn gian bên dưới đúng như người chơi đã để lại (tủ còn mở, gạo trên ban, đồ đã xê dịch), và chú Khải đi lại dưới đó cầm đèn pin. Ván mục kêu thì ông ngẩng lên; bụi ván rơi xuống làm lộ chỗ Minh.
+- **CÚ LẬT 2, thư ông nội đặt cạnh chìa:** “Tay ông không có vết, mực không nhận. Ông chỉ còn cách đợi cháu. Ông đã đứng dưới đó. Nó gọi “Bố”. Ông đi. Ba mươi năm ông không ngủ được trọn một đêm. Ông đóng năm cây đinh để không ai khác nghe trước cháu. Năm cuộn này ông không nghe nổi. Cháu nghe hộ ông.” Thư dừng ở đó. Người chơi nhận ra nét chữ: nhãn dầu, nhãn băng.
 - **Tờ chép riêng, kẹp sau thư:** giấy dó ố vàng, mực cũ hơn thư nhiều, ông chép lại từ mảnh khắc, viết kiểu câu đố: “Muốn trả cho trọn: mắt người đã thấy, lời người đổi bát, tay người bốc thuốc, một thang để dành, gỗ cạnh xích.” Không ghi tên đồ vật nào. Sổ tay chỉ khoanh từng câu khi người chơi đã cầm món tương ứng; câu chưa khoanh là việc người chơi tự suy ra.
 - **Thoại:** MINH: “Ông đóng năm cây đinh để cháu phải tự cạy ra mà nghe.”
 
@@ -484,58 +578,67 @@ Trong đoạn này Quỷ Trùng **chỉ báo hiệu, không rượt và không b
 - **Im hẳn:** khi đang nghe băng, đang giải đố, ở mộ thứ ba và trên đường từ mộ về hương án.
 - **Nhịp:** cách nhau ít nhất 2 phút, càng gần hương án càng thưa; đoạn lặng cuối làm cú lao sau vòng 5 nặng hơn.
 
-### Từ mái xuống: Gian Tả (m_ta), Hiên Tây (g_hien)
+### Từ mái xuống: Gian Tả, Hiên Tây
 
 - **Chuyện:** tụt thang dây qua Gian Tả, ra Hiên Tây. Cửa Trung Đường niêm giấy đỏ đang chờ đúng chiếc chìa trong tay. Ngoài sân, bàn cúng đã thêm một bát hương và một bài vị chưa viết.
 - **Thoại:** MINH: “Lúc đầu mình đến đây để hỏi vì sao bố bỏ đi.”
 
-### m_giua — Gian Giữa, Gian Thờ
+### Gian Giữa, Gian Thờ
 
 - **Phải làm:** mở cửa Trung Đường; đếm bài vị, đọc gia phả; nghe băng 5; đối mặt chú Khải; mở bốn chốt cửa sập.
-- **Chuyện:** ba bài vị vô danh ghi ba năm 1936, 1966, 1996. Chân dung cụ Tước bị cào đúng phần miệng. Cột Trấn đứng lệch.
-- **CẢNH LỚN, “Cuộn cuối”:** mọi âm thanh tắt, kể cả tiếng cột. Chỉ còn tiếng băng. Bố kể: hôm mẹ báo tin có con, bố mừng đến mức dắt xe ra đường rồi mới biết chẳng định đi đâu; bố mẹ định đặt tên con là Minh. Bố dạy cách giải: viết tên thật bằng chu sa, đặt lên hương án rồi mới thắp vòng cuối, sau đó tắt nến ngược thứ tự đã thắp. Bố cũng kể thẳng: “Chú Khải khóa cửa. Chú ấy vừa làm vừa khóc.” và “Còn ông nội con biết hết. Ông không làm gì.” Đó là đòn mạnh nhất của băng. Trong băng: cửa sập mở, tiếng xích. Bố: “Họ lên rồi... Bố không bỏ đi đâu cả... Chào con, Minh.” Băng chạy thêm mười giây rồi tách. Đúng lúc ấy mùi nhang từ sau nhà lùa vào: mùi ba nén cậu đã thấy ngoài cổng và trên mộ.
+- **Chuyện:** ba bài vị vô danh ghi ba năm 1936, 1966, 1996. Chân dung cụ Tước bị cào đúng phần miệng. Lề gia phả có một dòng nét run của chính cụ: “Ba năm mất bốn người. Đêm nào ta cũng đếm hơi thở con cháu. Ta chọn một, để còn đứa thắp hương cho ta.” Cột Trấn đứng lệch.
+**CẢNH LỚN, “Cuộn cuối”:**
+- mọi âm thanh tắt, kể cả tiếng cột. Chỉ còn tiếng băng. Bố kể: hôm mẹ báo tin có con, bố mừng đến mức dắt xe ra đường rồi mới biết chẳng định đi đâu; bố mẹ định đặt tên con là Minh.
+- Bố dạy cách giải: viết tên thật bằng chu sa, đặt lên hương án rồi mới thắp vòng cuối, sau đó tắt nến ngược thứ tự đã thắp. Bố cũng kể thẳng: “Chú Khải khóa cửa. Chú ấy vừa làm vừa khóc.” và “Còn ông nội con biết hết. Ông không làm gì.” Đó là đòn mạnh nhất của băng.
+- Trong băng: cửa sập mở, tiếng xích. Bố: “Họ lên rồi... Bố không bỏ đi đâu cả... Chào con, Minh.” Băng chạy thêm mười giây rồi tách. Đúng lúc ấy mùi nhang từ sau nhà lùa vào: mùi ba nén cậu đã thấy ngoài cổng và trên mộ.
 - **Thoại:** MINH (rất lâu): “Bố không đi. Thế bố nằm đâu?”
 - **CÚ LẬT 3.** Khải bước vào, không cầm gì ngoài chùm chìa, quỳ xuống, mở ví: ảnh một bé gái đeo chuông bạc. Điện thoại reo đúng hồi chuông đã nghe sau cửa.
 - **Thoại:** KHẢI: “Con bé tám tuổi. Nó hỏi chú sao gáy nó nóng.” — MINH: “Năm ấy bố cháu cũng xin chú à?” — KHẢI (rất lâu): “Anh ấy không xin. Anh ấy gọi chú bằng tên.” — THẢO (qua máy): “Bố ơi, có người đứng dưới cái cột.” — MINH: “Chú đứng tránh ra. Cháu không xuống thay. Cháu cũng không để nó xuống.”
+- **Khải đổi ý:** MINH không nói gì, bấm lại băng 2 đúng đoạn “Anh Hưng ơi”. KHẢI nghe giọng mình năm 24 tuổi, lặp theo không thành tiếng. — KHẢI: “Chú nói câu ấy hai lần rồi.” (Ông gỡ từng chiếc chìa khỏi vòng, đặt xuống cạnh hương án, chiếc chìa cổng sau cùng.) — KHẢI: “Viết đi. Nó có lên thì chú giữ. Chú không có bớt, nó không thèm chú đâu, nhưng chú còn hai tay.”
 
-**Câu đố: Bốn chốt cửa sập.** Mỗi chốt chạm một hình: ông đầu rau, con thoi, đĩa cân, tấm bình phong. Manh mối 1: băng 5 (tắt, mở đều đi ngược thứ tự đã thắp). Manh mối 2: người chơi phải nhớ vòng nến nào thắp ở đâu. **Lời giải:** bình phong, cân, thoi, đầu rau. Trước khi mở, game báo “Nhà còn giữ điều bạn chưa tìm” nếu thiếu vật tùy chọn, và đây là điểm không quay lại.
+**Câu đố: Bốn chốt cửa sập.** Mỗi chốt chạm một vật phụ của một vòng nến, không chạm hình chính: bát muối, ống chỉ, quả cân, vệt sáp. Manh mối 1: băng 5 (tắt, mở đều đi ngược thứ tự đã thắp). Manh mối 2: người chơi phải nhớ vòng nến nào thắp ở đâu. **Lời giải:** vệt sáp (vòng 4), quả cân (vòng 3), ống chỉ (vòng 2), bát muối (vòng 1). Trước khi mở, game báo “Nhà còn giữ điều bạn chưa tìm” nếu thiếu vật tùy chọn, và đây là điểm không quay lại.
 
-### u_tomb — Huyết Huyệt
+### Huyết Huyệt
 
 - **Phải làm:** xuống huyệt (thang gãy sau lưng; đốm trời trên đầu là đáy giếng, lưới sắt đã rỉ cứng), lấy bài vị trống; nằm vào quan tài, gõ trả lời. Tùy chọn: trang sổ 3 trong hốc vách. Game báo rõ: đây là điểm không quay lại.
 - **Chuyện:** quan tài bị cậy từ bên trong. Năm đinh, bốn đã bật. Ký ức của Hào: nằm trong tối, bất động vì thuốc, nghe cha gọi nhầm tên.
 - **Thoại:** TƯỚC (qua nắp ván): “Tín. Nằm cho yên. Vì dòng họ.” — HÀO: “Thầy ơi... con đây. Con là Hào!” Tiếng đinh đóng tiếp. — MINH: “Người này đáng ghét. Nhưng ông ta đã gọi bố, mà bố không nghe.”
+- **Ký ức ngắn của Hào (trước tiếng đinh cuối):** giọng cụ Tước nhiều năm trước: “Anh là con cả, anh giữ lửa. Không có con thì lửa tắt ở tay anh.” Rồi tiếng một đứa trẻ khóc ở buồng bên, không phải con hắn, và tiếng móng gõ bốn nhịp không ai đáp. Hắn đáng ghét, nhưng cả đời chỉ được đếm như một cái chân hương.
 
-**Câu đố: Gõ trả lời.** Manh mối 1: nhịp mõ, chày và móng tay suốt game. Manh mối 2: vết móng khắc trong nắp quan: ba gạch ngắn, một gạch dài. **Lời giải:** gõ ba nhanh một chậm.
+**Câu đố: Gõ trả lời.** Manh mối 1: nhịp mõ, chày và móng tay suốt game. Manh mối 2: trong nắp quan chỉ có những cụm bốn vết móng chồng lên nhau, không phân rõ ngắn dài: người chơi biết là bốn tiếng, còn nhịp phải tự nhớ. **Lời giải:** gõ ba nhanh một chậm.
+- **Nhịp ấy nghĩa là gì:** đó là Hào gọi cha. Từ bé hắn gõ móng như thế mỗi khi muốn thầy quay lại: ba tiếng “Con-là-Hào”, một tiếng kéo dài chờ đáp. Gõ trả đúng nhịp nghĩa là “có người nghe”.
 
-### u_crypt — Đường Hầm và Hầm Cốt
+### Đường Hầm và Hầm Cốt
 
 - **Phải làm:** đi theo đường hầm qua các kệ tiểu (hũ đựng cốt), kéo ngăn đề tên mình để bật lẫy phiến đá.
 - **CẢNH NHỎ, “Chỗ của cháu”:** đi ngang mỗi kệ, hũ cốt của năm ấy gõ một tiếng: 1936, 1966. Đến 1996 không có hũ nào, chỉ một khoảng trống: cốt ấy ông nội đã đem chôn ở mộ thứ ba (hai ngôi mộ kia là mộ vọng, cốt thật vẫn ở đây). Kệ cuối có ngăn đề sẵn “Đặng Nhật Minh”, mực còn mới, cạnh đó một giọt sáp của bàn cúng ngoài sân. Lẫy nằm trong đó: muốn đi tiếp phải thọc tay vào chỗ dành cho xác mình. Trong ngăn có chiếc bật lửa của Khải.
 - **Thoại:** MINH: “Chú chuẩn bị cả chỗ cho cháu. Còn chỗ của bố đâu?”
 
-### g_shrine — Từ Đường
+### Từ Đường
 
 - **Phải làm:** lấy mực chu sa.
-- **Chuyện:** sổ họ chép mực đỏ mở sẵn trang 1906. Dòng “Đặng Công Hào” không có ngày mất: trên giấy tờ, ông chưa chết, nên chưa ai cúng ông. Bên lề, chữ viết tay trái: “Đất đòi tên tôi vì anh tôi nằm đó mang tên tôi. Gọi đúng anh thì đất nhả tôi ra.” Dưới nữa: “Viết tên. Đặt lên án. Thắp ngọn năm. Dập năm về một. Rắc thuốc.” Cuối trang, cùng nét tay trái: “Bốn vòng mở chốt cho nó thò lên. Vòng năm kéo nó ra hẳn. Nó phải ra hẳn mới nghe được tên mình; nghe đúng tên rồi thì dập ngược mới khóa được.” Chuông đồng tự đánh một tiếng.
+- **Chuyện:** sổ họ chép mực đỏ mở sẵn trang 1906. Dòng “Đặng Công Hào” không có ngày mất: trên giấy tờ, ông chưa chết, nên chưa ai cúng ông. Trên án còn ba lớp dấu: sáp nến 1936, ảnh thẻ cô Sen 1966, đầu thuốc lá 1996. Bên lề, chữ viết tay trái: “Tôi viết rồi. Mực không ăn. Còn thiếu người thấy và lời người đổi bát.” Ngay dưới: “Đất đòi tên tôi vì anh tôi nằm đó mang tên tôi. Gọi đúng anh thì đất nhả tôi ra.” Dưới nữa: “Viết tên. Đặt lên án. Thắp ngọn năm. Dập năm về một. Rắc thuốc.” Cuối trang, cùng nét tay trái: “Bốn vòng mở chốt cho nó thò lên. Vòng năm kéo nó ra hẳn. Nó phải ra hẳn mới nghe được tên mình; nghe đúng tên rồi thì dập ngược mới khóa được.” Chuông đồng tự đánh một tiếng.
 - **Thoại:** MINH: “Một trăm hai mươi năm. Không ai gọi.”
 
-### g_grave — Mộ thứ ba
+### Mộ thứ ba
 
 - **Phải làm:** cạo rêu mộ thứ ba bằng trâm của Mận, đọc năm và chữ khắc.
-- **Chuyện:** đường về đi ngang bãi mộ. Nhang Minh thắp hôm trước vẫn chưa tàn.
-- **CẢNH LỚN, “Ngôi mộ thứ ba”:** người chơi tự cạo từng đường, từng nét hiện ra: “Bính Tý 1996”. Dưới rêu, sát đất, một dòng khắc vội bằng mũi dao: chữ “Q.H.” giống hệt trên chiếc đèn cậu đang cầm. Đèn đặt xuống, khói nhang đứng thẳng. Trong vòng sáng của đèn, người áo kẻ xanh ngồi xuống cạnh bia, quay lưng, đúng dáng người ngồi đợi ai đã lâu. Xích sau chân Minh im. Không có gì đuổi, không có nhạc; người chơi muốn ngồi bao lâu cũng được, khi đứng dậy thì ông đứng dậy đi trước một đoạn, soi đường về phía Gian Thờ. Đây là chỗ cậu đã đi tìm từ đầu.
+- **Chuyện:** đường về đi ngang bãi mộ. Nhang Minh thắp lúc đầu đêm vẫn chưa tàn.
+**CẢNH LỚN, “Ngôi mộ thứ ba”:**
+- người chơi tự cạo từng đường, từng nét hiện ra: “Bính Tý 1996”. Dưới rêu, sát đất, một dòng khắc vội bằng mũi dao: chữ “Q.H.” giống hệt trên chiếc đèn cậu đang cầm. Đèn đặt xuống, khói nhang đứng thẳng.
+- Trong vòng sáng của đèn, người áo kẻ xanh ngồi xuống cạnh bia, quay lưng, đúng dáng người ngồi đợi ai đã lâu. Xích sau chân Minh im. Không có gì đuổi, không có nhạc; người chơi muốn ngồi bao lâu cũng được, khi đứng dậy thì ông đứng dậy đi trước một đoạn, soi đường về phía Gian Thờ.
+- Đây là chỗ cậu đã đi tìm từ đầu.
 - **Thoại:** MINH: “Con về rồi. Con thắp cho bố mà không biết là bố. Bố đợi con thêm một lúc.”
 
-### Lối về Gian Thờ: Sân Sau (g_rear), Ngõ Hậu Đông (g_back_e), Hậu Tẩm (b_giua)
+### Lối về Gian Thờ: Sân Sau, Ngõ Hậu Đông, Hậu Tẩm
 
 - **Chuyện:** chuông cây đa rung đủ năm tiếng. Trong Hậu Tẩm, tờ gia phả nháp tự lật về trang chưa viết.
 - **Khoảng nghỉ 1–2 phút (từ mộ thứ ba đến hương án):** không kẻ đuổi, không câu đố, không nhạc dồn. Người chơi đi chậm theo bóng bố đang soi đường; chỉ có tiếng chuông, bước chân và tiếng giấy lật. Căng thẳng chỉ trở lại khi mực chạm bài vị.
 
-### m_giua — Hương án, lựa chọn cuối
+### Hương án, lựa chọn cuối
 
 - **Phải làm:** viết một tên lên bài vị trống, đặt lên hương án (bàn đặt đồ cúng chính), rồi mới thắp vòng 5.
-- **Chuyện:** người chơi tự chọn viết tên nào. Viết sai tên: mực chảy tuột khỏi gỗ, cột gõ một tiếng, được viết lại. Viết đúng “Đặng Công Hào” nhưng thiếu trâm, mật thư, gói thuốc dư hoặc mảnh khắc: mực không ăn, trên gỗ hiện hình món còn thiếu; lúc này chỉ còn các kết thúc khác. Châm vòng 5 khi bài vị chưa đặt, game hỏi xác nhận (đó là kết thúc xấu). Khi đã đặt đúng: năm ngọn nến đứng thẳng, cột ngừng rỉ.
+- **Chuyện:** người chơi tự chọn viết tên nào. Viết sai tên: mực chảy tuột khỏi gỗ, cột gõ một tiếng, được viết lại. Người viết là Minh (chỉ người có bớt mới làm mực ăn). Viết đúng “Đặng Công Hào” nhưng thiếu trâm, mật thư, gói thuốc dư hoặc mảnh khắc: mực không ăn, trên gỗ hiện hình món còn thiếu; lúc này chỉ còn các kết thúc khác. Châm vòng 5 khi bài vị chưa đặt, game hỏi xác nhận (đó là kết thúc xấu). Khi đã đặt đúng: năm ngọn nến đứng thẳng, cột ngừng rỉ.
 - **CẢNH LỚN, “Nhà đóng lại”:** mọi cửa gian sập liên tiếp từ đông sang tây, đúng thứ tự năm tiếng gõ ở Mở đầu. Quỷ Trùng khựng lại, nghiêng đầu nghe tên mình, rồi lao đến gắt nhất.
 - **Thoại:** MINH: “Trả tên cho ông. Không phải tha cho ông.” — Hát ru: “Năm vòng nến thắp đã đầy / Tên ai trả lại, nợ này mới thôi.”
 
@@ -545,19 +648,50 @@ Năm cửa gian phía hiên đã sập, nên phải vòng qua huyệt, xà mái,
 
 **Sau vòng 5, nhà đổi trước mắt:** rễ cột đội thành bậc ở Huyết Huyệt; rễ xuyên thủng sàn hai gác mái, ván gãy thành lối hẹp; chuông gió trên gác mái đứt rơi. Nắp gác Chái Đông bật mở lại.
 
-| Vòng | Nơi và đường tới | Cách chơi | Ai giúp |
+| Vòng | Nơi và đường tới | Cách chơi (động từ chính) | Ai giúp |
 |---|---|---|---|
-| 5 | Gian Thờ (m_giua) | Canh khoảnh khắc: chạy tới mâm nến khi Quỷ Trùng bị giữ | Khải ôm giữ nó đúng một nhịp. Không phải để được tha. |
-| 4 | Gian Hữu (m_huu), chui ván từ Huyệt | Giải: xoay bình phong cho bóng “Tín” hiện rồi mới dập | Bóng của Tín gật đầu. |
-| 3 | Gian Tả (m_ta), leo mái rồi tụt thang dây | Chạy: 36 ngăn tủ bật liên tiếp chắn đường | Cụ Cẩn, miệng còn chỉ khâu, ngước mắt chỉ lối. |
-| 2 | Chái Đông (m_dong), qua mái và Gác Xép | Đi lùi, không được nhìn thẳng mâm nến | Lụa đứng chắn, lần này quay lưng về Minh, che cho cậu. Dập xong, ván đầu hồi sập sau lưng. |
-| 1 | Chái Tây (m_w), qua buồng cưới, ngõ hậu, Buồng Thóc | Nhắm mắt, nghe: bước theo nhịp gõ từ trong chum | Mận gõ nhịp và đẩy sẵn nắp hầm. |
+| 5 | Gian Thờ | Dụ rồi chớp thời cơ | Khải ôm giữ nó đúng một nhịp. Không phải để được tha. |
+| 4 | Gian Hữu, chui ván từ Huyệt | Dựng bóng chữ trong lúc bị săn | Bóng của Tín |
+| 3 | Gian Tả, leo mái rồi tụt thang dây | Chạy, trèo, luồn | Cụ Cẩn, miệng còn chỉ khâu |
+| 2 | Chái Đông, qua mái và Gác Xép | Đi lùi, chỉ nhìn qua gương | Lụa |
+| 1 | Chái Tây, qua buồng cưới, ngõ hậu, Buồng Thóc | Nhắm mắt, nghe | Mận |
+
+**CẢNH LỚN, vòng 5, “Người chú giữ cửa”.**
+- **Nhịp 1:** Quỷ Trùng đứng thẳng giữa Gian Thờ, to gần chạm xà, mỗi bước làm một hàng bài vị đổ úp. Minh vòng sau các cột, gõ vách để nhà đáp và kéo nó sang gian bên.
+- **Nhịp 2:** nó nhận ra trò lừa, giật cột làm sàn nghiêng, mâm nến trượt dần về phía huyệt; phải chụp mâm trước khi rơi.
+- **Nhịp 3:** Khải lao vào ôm ngang lưng nó, bị quật vào cột, vẫn không buông. Đúng một nhịp ấy Minh dập. — KHẢI: “Lần này chú không chạy đi tìm chìa.”
+
+**CẢNH LỚN, vòng 4, “Chữ của người bị xích”.**
+- **Nhịp 1:** chui ván lên Gian Hữu, xích cũ tự dựng lên giăng ngang buồng như dây bẫy, ba bình phong bị xô mỗi tấm một góc.
+- **Nhịp 2:** xoay từng tấm để dựng chữ “Tín” trong lúc Quỷ Trùng bò quanh ngoài vách; bóng chữ chưa trọn thì nó còn tìm được Minh, nghe nó gõ móng là phải tắt nến đang cầm và nép sau bình phong.
+- **Nhịp 3:** chữ hiện đủ, bóng một người gầy gật đầu, cầm sợi xích của chính mình quấn vào cổ chân nó. Dập.
+
+**CẢNH LỚN, vòng 3, “Ba mươi sáu ngăn”.**
+- **Nhịp 1:** tụt thang dây xuống Gian Tả, cả vách tủ thở; ngăn thuốc bật ra thành bậc và thành thanh chắn.
+- **Nhịp 2:** trèo, chui, nhảy qua các ngăn đang đóng mở theo nhịp chày tự giã (ba nhanh một chậm: đi ở nhịp chậm).
+- **Nhịp 3:** khói thuốc mù mịt, cụ Cẩn hiện trong khói, môi còn chỉ khâu, chỉ mắt về đúng lối. Dập; toàn bộ ngăn tủ đóng sầm một lượt.
+
+**Khoảng lặng giữa vòng 3 và vòng 2.** Trên Gác Mái Gian Thờ, không kẻ đuổi, không nhạc. Qua lỗ ngói thấy trăng gần đỉnh đầu. Máy băng tự quay lại đoạn bố dắt xe ra đường vì mừng. Người chơi ngồi bao lâu cũng được (30 đến 60 giây là đủ). MINH: “Con đang làm đây, bố.”
+
+**CẢNH LỚN, vòng 2, “Lưng áo của chị”.**
+- **Nhịp 1, vào:** cả Buồng Thêu đã thành một khung cửi khổng lồ: sợi đỏ giăng từ sàn lên mái, áo trẻ sơ sinh treo lủng lẳng. Lụa đứng giữa, quay lưng về Minh, tóc xõa tới đất. Sau vai cô là tiếng móng.
+- **Nhịp 2, đi lùi:** nhìn thẳng mâm nến là nhìn thấy nó, nên Minh giơ gương đồng, đi lùi, rẽ sợi bằng lưng. Gương lật trái phải. Mỗi lần Quỷ Trùng vồ, Lụa bước ngang chắn, sợi đứt từng chùm, vai áo cô rách thêm.
+- **Nhịp 3, dập:** tới mâm nến, trong gương cô quay đầu lần duy nhất và hát câu ru không trọn. Ngọn tắt, sợi đỏ rơi hết, ván đầu hồi sập sau lưng. Cô không còn đó.
+- **Thoại:** LỤA: “Đi đi. Đừng nhìn chị.” — MINH: “Em nhìn thấy chị rồi. Từ lúc ở khung cửi.”
+
+**CẢNH LỚN, vòng 1, “Nhắm mắt mà đi”.**
+- **Nhịp 1, tối:** Quỷ Trùng thổi tắt mọi đèn, kể cả đèn bão. Mở mắt thì nó đứng ngay trước mặt, nên người chơi giữ phím nhắm mắt: màn hình đen, chỉ còn âm thanh định hướng. Cả nhà nghe như ngập gạo: bước chân lạo xạo, vách thở.
+- **Nhịp 2, theo tiếng:** Mận gõ trong chum, ba nhanh một chậm. Khi được đáp nhịp, nó đứng lại nghe (đúng thói quen của Hào): đó là lúc bước. Giữa hai lần gõ, đứng yên và nín thở; móng lướt sát tai trái rồi tai phải.
+- **Nhịp 3, mở mắt:** tay chạm vành chum. Mở mắt thấy bàn tay nhỏ lấm cám đẩy nắp hầm đúng đêm 1906, và trên bếp là năm ngọn cuối. Dập xong, gạo trong chum rút xuống, trong đó trống không. Tiếng cào chấm dứt lần đầu kể từ Chương 1.
+- **Thoại:** MẬN: “Gõ thế này thì cậu ấy đứng lại nghe. Cậu đi đi, con gõ cho.” — MINH: “Xong đêm nay, em được ra.”
+
+**Dễ tiếp cận:** có tùy chọn hiện một vòng sáng mờ chỉ hướng tiếng gõ cho người khó nghe.
 
 Cuối cùng xuống Hầm Bếp, qua Huyệt, leo bậc rễ lên Gian Thờ, rải gói thuốc dư quanh Cột Trấn.
 
 ### Rạng đông
 
-**Cảnh kết.** Lần đầu tiên trong game, Minh được đi một đường thẳng: Gian Thờ, hiên, sân, cổng. Không then, không vòng. Đống đổ nát đã dạt, cửa mở. Xích rơi. Trên giếng, bóng trong nước đi cùng nhịp với cậu. Người đàn ông sơ mi kẻ xanh đứng ở hiên, không lại gần. Khải ngồi bệt bên giếng, điện thoại áp tai: Thảo hạ sốt. Ông nghe con nói xong thì bấm gọi công an: “Tôi muốn khai một việc năm chín sáu.” Minh đặt năm cuộn băng xuống cạnh ông: “Chú nghe đi. Nghe hết.” Lần cuối soi giếng: bóng trong nước đưa tay lên gáy cùng lúc với cậu. Mẹ gọi.
+**Cảnh kết.** Lần đầu tiên trong game, Minh được đi một đường thẳng: Gian Thờ, hiên, sân, cổng. Không then, không vòng. Đống đổ nát đã dạt, cửa mở. Xích rơi, lộ bậc cổng khắc ba năm: 1936, 1966, 1996. Không có năm thứ tư. Trên giếng, bóng trong nước đi cùng nhịp với cậu. Người đàn ông sơ mi kẻ xanh đứng ở hiên, không lại gần. Khải ngồi bệt bên giếng, điện thoại áp tai: Thảo hạ sốt. Ông nghe con nói xong thì bấm gọi công an: “Tôi muốn khai một việc năm chín sáu.” Khải lấy trong ví một phong bì mềm nhàu: ảnh siêu âm của Minh, mặt sau là nét bút bi của Hưng: “Nhật Minh”. — KHẢI: “Đây là thứ của bố cháu. Anh ấy để trong túi áo. Chú giữ ba mươi năm, không dám vứt, cũng không dám đưa.” Minh cầm rất lâu rồi đặt năm cuộn băng xuống cạnh ông: “Chú nghe đi. Nghe hết.” Lần cuối soi giếng: bóng trong nước đưa tay lên gáy cùng lúc với cậu. Mẹ gọi.
 
 - **Thoại:** MẸ: “Con đang ở đâu?” — MINH: “Ở chỗ bố. Mẹ ơi, bố không bỏ mình.”
 
@@ -611,8 +745,8 @@ Vật tùy chọn còn nhặt lại được cho tới khi mở cửa sập.
 | Sinh địa | Gác Thuốc | Sách vẽ | Trang lá ngón | Luống lá hoa thị, nhìn từ trên |
 | Toa Ngũ Vị | Gian Tả - Sắc Thuốc | Lời dặn liều | Tên lóng trong sách | 1, 2, 4, 3, 5 đồng cân |
 | Bình phong | Gian Hữu - Buồng Giam | Vệt sáp | Tên trong gia phả nháp | Bóng “HÀO”, “TÍN” |
-| Bốn chốt | Gian Giữa - Gian Thờ | Băng 5 | Trí nhớ bốn vòng nến | Bình phong, cân, thoi, đầu rau |
-| Gõ trả lời | Huyết Huyệt | Nhịp suốt game | Vết khắc nắp quan | Ba nhanh một chậm |
+| Bốn chốt | Gian Giữa - Gian Thờ | Băng 5 | Trí nhớ bốn vòng nến | Vệt sáp, quả cân, ống chỉ, bát muối |
+| Gõ trả lời | Huyết Huyệt | Nhịp suốt game | Cụm bốn vết móng | Ba nhanh một chậm |
 
 Những việc còn lại (rương mây, cối xay, dây chuông, hộp trang điểm, ngăn cốt) là thao tác ngắn, không tính là câu đố. Kẹt 4 phút thì có gợi ý đầu tiên.
 
@@ -628,29 +762,220 @@ Những việc còn lại (rương mây, cối xay, dây chuông, hộp trang đ
 | Chương 5 | 50–65 | Băng 5, mộ bố | Huyệt, hầm cốt | Dập năm vòng | Rạng đông |
 
 Tổng khoảng 5 đến 6 giờ cho người chơi lần đầu, tính cả lúc lạc đường, giải đố và chơi lại khi bị bắt; phổ biến quanh 5 giờ. Người đã thuộc đường sẽ nhanh hơn nhiều. Đây là ước tính trên giấy: phải dựng khối thô và cho vài người chơi thử, bấm giờ từng chương, rồi mới chốt.
+| Phần | Đỉnh đầu (phút của chương) | Đỉnh sau | Khoảng cách tối thiểu |
+|---|---|---|---|
+| Mở đầu | khoảng 18 | | |
+| Chương 1 | khoảng 30 (ký ức, lách lão) | khoảng 45 (trong chum) | 10 phút |
+| Chương 2 | khoảng 25 (rừng vải) | khoảng 60 (chú Khải ngoài cửa) | 20 phút |
+| Chương 3 | khoảng 50 (đầu treo ngược) | | |
+| Chương 4 | khoảng 25 (Ngõ Đông) | khoảng 40 (bóng đổi chỗ), 55 (trên mái) | 10 phút |
+| Chương 5 | khoảng 15 (huyệt) | khoảng 40 đến 55 (Nghịch Trận) | 15 phút, có mộ bố ở giữa |
 
-## Phần khó làm, phương án rẻ, thứ tự dựng
+## Điểm lưu và độ khó
 
-Phòng nào cũng nằm trên đường bắt buộc nên không cắt phòng; chỉ làm đơn giản cách vận hành.
+Game tự lưu, không lưu tay (để nỗi sợ còn nặng). Tự lưu khi: vào chương; thắp xong mỗi vòng nến; giải xong mỗi câu đố; ngay trước mỗi đoạn đuổi; dập xong mỗi vòng. Trước khi mở Huyệt có một **ô lưu riêng không bị ghi đè**, để chơi lại và xem đủ bốn kết thúc. Thoát game lúc nào cũng quay về điểm tự lưu gần nhất.
 
-| Phải lập trình | Bản đầy đủ | Phương án rẻ |
+| Đoạn đuổi hoặc lẩn | Hồi sinh ở | Được giữ | Mất tối đa |
+|---|---|---|---|
+| Lách Lão Quản Gia (ký ức) | Cửa Chái Tây, đầu ký ức | Mọi đồ, câu đố đã giải | 3 phút |
+| Chạy về chum | Sân Vại, sau khe vách | Như trên | 2 phút |
+| Rừng vải | Đầu Gác Phơi Vải | Dây sào đã kéo đúng | 3 phút |
+| Lụa ở khung cửi | Trước khung cửi | Hàng đã dệt đúng | 2 phút |
+| Trốn Thầy Bảy | Gian Tả, sau đoạn giã | Đoạn giã không phải làm lại | 3 phút |
+| Gầm phản | Cửa Nhà Ngang | Mọi đồ | 2 phút |
+| Ngõ Đông, chú Khải | Cửa Buồng Phạt | Chân nến | 3 phút |
+| Quỷ Trùng trên mái | Đầu thang mái | Thư, chìa nếu đã gỡ | 3 phút |
+| Năm vòng Nghịch Trận | Đầu vòng đang chơi | Các vòng đã dập | 3 phút |
+
+| Kẻ đuổi | Tốc độ so với Minh đi bộ (Minh chạy là 1,75) | Nhìn xa | Nghe bước chạy | Người chơi học được |
+|---|---|---|---|---|
+| Lão Quản Gia (Ch.1) | 0,9 | 6 m | 8 m, tai trái điếc | Nấp |
+| Oán hồn Lụa (Ch.2) | 1,2, chỉ khi không bị nhìn | Không cần nhìn | Không dùng | Giữ mắt |
+| Thầy Bảy (Ch.3) | 1,2 | 8 m | 12 m khi ngừng tụng | Nghe nhịp |
+| Chú Khải (Ch.4) | 1,0 | 10 m trong tia đèn pin | 10 m | Đoán người sống, đi đường vòng |
+| Quỷ Trùng (Ch.4, 5) | 1,4; sau vòng 5 là 1,6 | 8 m, xa gấp đôi nếu đèn sáng | 15 m | Gộp mọi bài học |
+
+Bị bắt ba lần liên tiếp ở cùng một đoạn thì kẻ đuổi chậm đi và nghe gần lại một nấc (khoảng 15%), không báo cho người chơi. Các con số là điểm khởi đầu, phải chỉnh bằng chơi thử.
+
+## Âm thanh và âm thanh 3D
+
+**Giả định (chờ bạn quyết):** game chạy trên máy tính, trong trình duyệt web, dựng bằng three.js (một thư viện làm hình 3D cho web). Âm thanh định vị dùng Web Audio có sẵn của trình duyệt. Trình duyệt chỉ cho phát tiếng sau một cú bấm, nên màn đầu có nút “Bắt đầu” và lời khuyên đeo tai nghe.
+
+| Tiếng | Phát từ đâu | Nghe xa | Qua cửa, vách | Người chơi dùng để |
+|---|---|---|---|---|
+| Cột Trấn gõ, rên | Giữa nhà | Cả nhà | Đục, chỉ còn tiếng trầm | Biết hướng trung tâm |
+| Xích cổng | Cổng | 40 m | Đục | Tìm sân trước |
+| Cối xay tự quay | Nhà Xay | 18 m | Bí một nửa | Tìm khu Tây |
+| Sào tre va nhau | Gác Phơi | 25 m | Bí một nửa | Tìm khu Đông |
+| Chuông cây đa | Sân Sau | 30 m | Bí một nửa | Tìm khu Sau, lần dây chuông |
+| Chày giã ba nhanh một chậm | Gian Tả | 20 m | Còn nghe rõ nhịp | Học luật, giải câu đố |
+| Tiếng gõ đáp của nhà | Cửa hoặc vách gần chỗ gõ | 20 m | Theo lối đi | Đánh lạc hướng |
+| Mận gõ trong chum | Đúng cái chum | 30 m | Không bị bí (chỉ ở vòng 1) | Dẫn đường khi nhắm mắt |
+| Chùm chìa, chuông bạc | Người chú Khải | 12 m | Bí mạnh | Biết người sống đang ở đâu |
+| Máy băng | Trên tay Minh | 4 m | Không dùng | Nghe truyện |
+
+| Mặt nền | Đi (kẻ săn nghe từ) | Chạy (từ) | Ngồi thấp |
+|---|---|---|---|
+| Đất, rêu | 3 m | 8 m | Không nghe |
+| Gạch | 5 m | 12 m | 1 m |
+| Ván gỗ (gác, mái) | 7 m, có cọt kẹt | 15 m | 3 m |
+| Lá khô | 9 m | 18 m | 4 m |
+| Gạo rơi | 8 m | 14 m | 3 m |
+| Nước, bùn, nền dính sau vòng 3 | 10 m | 18 m | 5 m |
+
+| Kẻ đuổi | Đang đi tuần | Nghi ngờ | Thấy người chơi | Mất dấu |
+|---|---|---|---|---|
+| Lão Quản Gia | Gậy gõ đều, nhai trầu | Gậy ngừng, “Ai đấy?” | Gọi “Mận!” | Nhổ bã trầu, lầm bầm |
+| Oán hồn Lụa | Vải sột soạt | Tiếng ru đứt | Im bặt hoàn toàn | Ru lại |
+| Thầy Bảy | Tụng kinh, mõ nhỏ | Ngừng tụng | Một tiếng chũm chọe | Tụng lại từ đầu câu |
+| Chú Khải | Dép da, chìa | Đứng lại, thở | “Minh.” | Gọi điện thoại, lầu bầu |
+| Quỷ Trùng | Xích và rễ vặn | Một móng gõ | Ba nhanh một chậm rồi lao | Gõ chậm dần, xa đi |
+
+**Cách làm cho nghe đúng hướng, đúng xa gần.**
+- Mỗi nguồn là một điểm trong không gian, giả lập tai người (chế độ HRTF) để phân biệt trước, sau, trái, phải.
+- Cửa đóng hoặc khác phòng: lọc bớt tiếng cao và giảm âm lượng. Khoảng cách tính theo đường đi qua cửa trong bản đồ, không xuyên tường thẳng.
+- Trên và dưới sàn: tiếng trên đầu sáng và có bụi ván rơi; tiếng dưới sàn trầm, rung.
+- Vang theo nơi: hầm và huyệt vang dài, buồng kín khô, sân gần như không vang.
+
+**Luật trộn (tiếng nào nhường tiếng nào).**
+1. Đang nghe băng: tắt nhạc, hạ tiếng nền còn một phần tư; riêng tiếng báo kẻ đuổi vẫn nghe (trừ băng 5: chỉ còn tiếng băng).
+2. Đang bị săn: tiếng kẻ đuổi đứng đầu, rồi tiếng chân và thở của Minh, tiếng nền hạ một nửa.
+3. Đang giải đố bằng tai: chỉ còn tiếng thuộc câu đố và tiếng nền rất nhỏ.
+4. Tối đa khoảng 24 tiếng cùng lúc; tiếng xa và nhỏ bị bỏ trước.
+
+**Phụ đề:** mọi manh mối bằng tiếng đều có chữ kèm hướng, ví dụ “[gõ, bên trái, sau lưng]”.
+
+**Cách kiểm.** (1) Người thử đeo tai nghe, nhắm mắt, chỉ đúng hướng nguồn âm ít nhất 8 trên 10 lần. (2) Đứng hai bên một cửa đóng: nghe ra ngay bên nào gần nguồn. (3) Tắt loa, chỉ đọc phụ đề, vẫn giải được mọi câu đố. (4) Chơi trên loa máy tính vẫn nghe được nhịp gõ.
+
+## Âm nhạc
+
+Nhà ở Bắc Bộ nên nền nhạc lấy chất **chèo** (hát sân khấu dân gian miền Bắc) và hát ru. **Cải lương** (sân khấu miền Nam) chỉ xuất hiện qua chiếc đài bán dẫn bố để lại, bắt sóng một bài vọng cổ, vì đài những năm 1990 phát cho cả nước. Toàn bộ nhạc và lời **soạn mới**, thu riêng với nhạc công nhạc cụ dân tộc; nếu mượn làn điệu cổ thì chỉ mượn làn điệu thuộc vốn dân gian và tự thu, không lấy bản ghi có sẵn.
+
+| Chủ đề | Nhạc cụ | Đặc điểm | Gắn với |
+|---|---|---|---|
+| Lời ru của Lụa | Đàn bầu, giọng nữ ngân không lời | Chậm, trượt giọng, hay đứt trước nốt cuối | Lụa; chỉ gần trọn ở vòng 2 |
+| Bốn nhịp | Mõ, trống da trầm, móng gõ gỗ | Ba nhanh một chậm, không giai điệu | Quỷ Trùng, Hào |
+| Câu của bố | Đàn tranh, giọng nam ngâm khẽ | Nét “à ơi” lạc nhịp đúng như băng 1 | Hưng |
+| Nhà | Đàn nhị kéo một nốt dài, sáo trầm | Thêm một lớp lệch sau mỗi vòng nến | Ngôi nhà |
+| Năm 1906 | Đàn đáy, phách, trống chèo | Khô, gần, như đoàn hát tập ở sân bên | Ký ức |
+
+**Vọng cổ trên đài (soạn mới, giọng nam già, nghe rè):**
+“Năm canh đèn lụn, ai còn ngồi đợi cửa /
+Con đi chưa về, cha gọi tiếng chìm sâu... /
+Gọi một tiếng thôi, sao chẳng gọi tên nhau...”
+
+**Đồng dao đếm năm (trẻ con hát, nghe từ xa trong ký ức và từ máy Thảo ở Chương 5):**
+“Một cây nến, mở then nhà /
+Hai cây nến, gọi người xa trở về /
+Ba cây nến, cột tỉ tê /
+Bốn cây nến, chẳng ai che được ai /
+Năm cây, tên đúng tên sai /
+Sai thì ở lại, đúng ai nấy về.”
+
+| Chương | Cảnh | Nhạc | Vào khi | Tắt khi |
+|---|---|---|---|---|
+| Mở đầu | Sân giếng | Nhà, rất nhỏ | Mở thư | Mõ lũy tre nổi |
+| Mở đầu | Năm cánh cửa | Không nhạc, chỉ tiếng gõ | | |
+| 1 | Bếp | Đài trên chạn bếp bắt sóng vọng cổ một lần | Lại gần đài | Tiếng cào sau cửa Buồng Thóc |
+| 1 | Ký ức Mận | 1906 | Bước vào ký ức | Lão gọi “Mận” |
+| 1 | Trong chum | Không nhạc: búa, cào, thở | | |
+| 2 | Rừng vải | Lời ru, đứt quãng | Thấy đôi chân | Chân rời sàn: chuyển Bốn nhịp |
+| 2 | Khung cửi | Lời ru, thêm một câu mỗi hàng đúng | Hàng đầu | Ba tiếng gõ của Khải |
+| 3 | Vườn mộ | Câu của bố, chỉ ba nốt | Khói mộ thứ ba | Rời mộ |
+| 3 | Giã, chạy | Bốn nhịp do chính chày tạo; tụng kinh | Nhịp chày đầu | Cẩn bị bắt |
+| 4 | Ngõ Đông | Nhà, lớp đàn nhị căng | Khải quay lại | Thoát ra Hiên Đông |
+| 4 | Bóng đổi chỗ | Bốn nhịp trên trống lớn, rồi tiếng xích | Hai chữ trượt | Sau câu của Minh |
+| 5 | Băng 5 | Tắt hết | | |
+| 5 | Mộ thứ ba | Không nhạc | | |
+| 5 | Nghịch Trận | Đủ các lớp; mỗi vòng dập bớt một lớp | Vòng 5 | Vòng 1 chỉ còn Mận gõ |
+| 5 | Rạng đông | Câu của bố ghép lời ru, lần đầu trọn vẹn trên đàn tranh và đàn bầu | Ra khỏi cổng | Hết chữ chạy |
+
+## Lồng tiếng
+
+Thoại năm cuộn băng nằm ở mục “Lời năm cuộn băng” cuối tài liệu (lấy từ tệp `thoai-5-cuon-bang.docx`, mã câu B1-01 đến B5-12). Nguyên tắc: giọng Bắc; nói như người thật, không đọc; sợ thể hiện bằng hơi thở và chỗ ngắt trước khi bằng tiếng hét. Người 1906 xưng hô cũ (bẩm, con lạy, cậu, mợ, thầy).
+
+| Nhân vật | Tuổi, chất giọng | Bình thường | Khi sợ | Tuyệt vọng hoặc điên |
+|---|---|---|---|---|
+| Minh | Nam 29, giọng Hà Nội, cộc | Khô, chặn cảm xúc bằng câu đùa | Thở bằng miệng, câu ngắn, lạc cao độ | Không hét; giọng phẳng đi rồi vỡ ở một từ |
+| Hưng (băng) | Nam 28, ấm, nói sát máy | Cười khẽ, tự trấn an | Thì thào, nín giữa câu | Sốt, lẫn tên mình; bình thản ở băng 5 |
+| Khải 2026 | Nam 54, khàn, mềm | Ân cần kiểu chú cháu | Nói nhanh, lặp “sắp xong rồi” | Gằn, rồi nấc khan; không gào kiểu phản diện |
+| Khải 1996 (băng 2) | Nam 24, cùng nét nhả chữ | Vội, ngoan | Run đuôi câu | Vừa nói vừa nén khóc |
+| Lụa | Nữ khoảng 22, nhẹ, gần tai | Ru nhỏ | Hụt hơi như cổ bị chèn | Lặp một chữ, giọng tỉnh bơ |
+| Mận | Nữ 16, giọng quê, nhanh | Lí nhí, hay “con” | Nấc, thề thốt | Cào và gõ thay lời; một câu rất tỉnh ở vòng 1 |
+| Đồ Cẩn | Nam khoảng 55, chậm, chữ nghĩa | Từ tốn | Nuốt giữa chừng | Ú ớ sau khi bị khâu, không còn chữ |
+| Cụ Tước | Nam khoảng 60, nặng, ít hơi | Ra lệnh khẽ | Đếm lẩm nhẩm | Dịu dàng đến đáng sợ khi đóng đinh |
+| Hào | Nam khoảng 26, ngọt, lịch sự | Cười trong câu dọa | Hóa trẻ con, gọi “Thầy ơi” | Gào và gõ móng, lẫn giữa van và nguyền |
+| Tín | Nam khoảng 26, yếu, ngập ngừng | Nói lắp nhẹ | Ho | Im rất lâu rồi đáp |
+| Thầy Bảy | Nam khoảng 50, giọng tụng mũi | Đều như máy | Không sợ | Ngừng tụng, thở ngay bên tai |
+| Lão Quản Gia | Nam khoảng 60, đặc bã trầu | Kéo dài “Mận ơi-i” | Không | Gọi mỗi lúc một ngọt |
+| Thảo (chỉ giọng) | Bé gái 8, mệt vì sốt | Hỏi ngây thơ | Thì thầm | Tỉnh táo lạ thường khi tả người dưới cột |
+| Mẹ | Nữ khoảng 52 | Cằn nhằn để giấu lo | Đứt câu | Nín lâu rồi mới hỏi |
+
+| Tiếng của Minh | Vững | Lung lay | Sắp vỡ |
+|---|---|---|---|
+| Đứng yên | Thở gần như không nghe | Thở rõ, không đều | Rít, có tiếng nấc |
+| Đang nấp | Nín êm | Hơi thở run lọt qua tay bịt | Lẩm bẩm “không, không” |
+| Đang chạy | Thở nặng | Thở hổn hển, một tiếng chửi nén | Rên theo bước |
+| Bị bắt | Hít mạnh | Kêu cụt | Gọi “Bố” |
+
+| Câu đỉnh | Chỉ dẫn diễn |
+|---|---|
+| “...Con đây.” | Người bị xích: im bốn giây, môi mở hai lần mới ra tiếng. Không nhấn; đó là lúc một người bỏ tên mình. |
+| “Thầy ơi... con đây. Con là Hào!” | Bắt đầu lơ mơ vì thuốc, tỉnh dần thành hoảng; chữ “Hào” vỡ cổ. Đinh đóng đè lên chữ cuối. |
+| “Anh ấy gọi chú bằng tên.” | Khải: rất nhỏ, không khóc trước câu; khóc sau chữ “tên”. |
+| “Bố đợi con thêm một lúc.” | Minh: ấm, gần, gần như mỉm cười; lần duy nhất giọng trẻ con lại. |
+| “Chú không đợi được nữa.” | Qua điện thoại, sau tiếng con co giật: không giận, là hoảng; hụt hơi giữa câu. |
+| “Bố ơi, có người đứng dưới cái cột.” | Thảo: tỉnh, đều, không sợ. Chính sự bình thản làm người nghe sợ. |
+
+**Cách kiểm giọng:** thu thử sáu câu trên trước; cho ba người nghe không nhìn chữ, họ phải gọi đúng cảm xúc. Người nghe phải nhận ra Khải trên băng và Khải ngoài cửa là một người.
+
+## Tạo hình nhân vật và ma
+
+| Ai | Dáng nhìn từ xa | Trang phục, màu | Chuyển động | Thấy rõ từ |
+|---|---|---|---|---|
+| Quỷ Trùng | Cao hơn Minh một đầu, cổ ngoẹo, móng tay phải rất dài | Áo liệm huyết dụ (đề xuất #4E0F2E, tím hơn sơn son) | Bò bằng khớp, khựng từng nhịp | Chỉ thấy trọn ở vòng 5 |
+| Lụa | Mảnh, tóc dài quá gối | Áo lụa bạc màu, quần lĩnh đen, chân trần | Không bước khi bị nhìn | 2 m, ở khung cửi |
+| Mận | Nhỏ, ngang ngực Minh | Áo nâu vá, đôi guốc mộc | Rụt rè, nép vách | 3 m |
+| Lão Quản Gia | Lưng còng, gậy | Áo the đen sờn, khăn xếp, môi đỏ trầu | Chậm, nghiêng tai phải về phía tiếng | 4 m |
+| Thầy Bảy | Gầy, rất dài | Áo thầy cúng xám khói, mũ vải | Đi không nhún; rủ ngược từ xà | 1 gang |
+| Chú Khải | Đậm người | Áo gió tối, dép da ướt, đèn pin trắng lạnh | Nặng, hay dừng nghe | 5 m |
+| Bóng bố | Ngang tầm Minh | Sơ mi kẻ xanh, màu duy nhất mát và sạch trong game | Quay lưng, đi trước | Không thấy chính diện cho tới rạng đông |
+
+Luật màu: không đèn ấm nào được làm sơn son trông giống huyết dụ.
+
+## Trí khôn của từng kẻ đuổi
+
+Mỗi kẻ suy nghĩ theo cách riêng; người chơi thắng bằng cách hiểu nó, không phải thuộc đường đi của nó. Tất cả đều tự tìm đường trong nhà, nghe tiếng thật, và không đi xuyên cửa đã sập.
+
+| Kẻ đuổi | Cách nghĩ | Điểm yếu người chơi tự khám phá |
 |---|---|---|
-| Kẻ đuổi (Lão Quản Gia, Thầy Bảy, Quỷ Trùng, chú Khải) | Tự tuần tra, nghe tiếng, rượt | Đi theo đường vẽ sẵn; thấy người chơi trong tầm thì tải lại |
-| Oán hồn Lụa (chỉ đi khi không bị nhìn) | Kiểm tra hướng nhìn liên tục | Đổi chỗ đứng mỗi khi người chơi quay đi, ở vài điểm đặt sẵn |
-| Bóng chữ trên bình phong | Bóng đổ thật ghép nét | Ba ảnh nét chữ, xoay đúng thì ghép |
-| Tời kéo nắp chum | Dây vật lý | Hoạt cảnh dựng sẵn khi buộc đủ hai quai |
-| Khung cửi | Dệt từng sợi | Năm nút chọn trái hoặc phải, sai thì làm lại |
-| Vệt cào trên nắp chum | Ghi đường tay người chơi | Một hình vết cào vẽ sẵn |
-| Năm kiểu dập nến | Mỗi vòng một cách chơi riêng | Cùng thao tác dập, khác nhau ở một âm thanh và một bóng người giúp |
-| Nhìn từ gác xuống | Thấy cả gian bên dưới | Khe ván hẹp chỉ thấy một góc dựng sẵn |
+| Lão Quản Gia | Đi theo thói quen việc nhà (kiểm bếp, chum, kho); thấy đồ bị xê dịch thì quay lại lục đúng chỗ ấy; nghi thì gõ gậy rồi đứng nghe | Điếc tai trái: đi sát bên trái ông |
+| Oán hồn Lụa | Chỉ đi khi ngoài tầm mắt, kể cả tầm nhìn qua gương; chọn đường vòng sau lưng; đoán chỗ người chơi sắp tới (dây sào, khung cửi) và đợi ở đó | Giữ cô trong gương hoặc dưới gấu vải |
+| Thầy Bảy | Đi tuần khi tụng, dừng tụng để nghe; nhớ tiếng nghe lần cuối và lục quanh đó; biết trèo xà, rủ xuống ở lối hẹp | Chỉ bước khi còn tiếng tụng |
+| Chú Khải | Nghĩ như người sống: chặn cổng, khóa lối tắt người chơi hay dùng, tắt đèn, đứng im rình, gọi ngọt để dụ đáp | Tiếng gõ đáp của nhà làm ông giật mình; lúc nghe điện thoại con thì lơ là |
+| Quỷ Trùng | Theo ánh đèn và hơi thở; bò cả sàn, vách, trần; học chỗ nấp người chơi dùng nhiều và lục chỗ ấy trước; luôn gõ bốn nhịp trước khi vồ | Tắt đèn, đổi chỗ nấp; gõ trả đúng nhịp thì nó đứng lại nghe (chỉ được một lần mỗi đoạn) |
 
-**Thứ tự làm bản chơi thử** (dựng bằng khối đơn giản để đi thử trước khi làm đẹp):
+## Các hệ thống phải dựng
+
+| Hệ thống | Phải đạt |
+|---|---|
+| Kẻ đuổi | Năm bộ hành vi ở bảng trên, dùng chung phần tìm đường và nghe |
+| Bóng chữ trên bình phong | Bóng đổ thật, ghép nét theo góc xoay |
+| Tời kéo nắp chum | Dây chạy theo tay quay, nắp nặng nhẹ theo nhịp kéo, buông tay là nắp sập |
+| Khung cửi | Thoi chạy từng hàng, chữ hiện dần theo sợi |
+| Vệt cào trên nắp chum | Ghi đúng đường tay người chơi |
+| Rừng vải | Vải phản ứng với gió và người, hằn hình qua vải |
+| Nhìn từ gác xuống | Thấy trọn các gian bên dưới, đúng trạng thái người chơi để lại |
+| Năm vòng Nghịch Trận | Mỗi vòng một cảnh lớn riêng, cách chơi riêng |
+| Nhà đổi hình | Cửa sập, rễ đội thành bậc, ván gãy diễn ra trước mắt |
+
+**Thứ tự làm bản chơi thử** (dựng bằng khối đơn giản để đi thử trước khi làm đẹp; đây chỉ là thứ tự, không phải danh sách được bỏ):
 
 - Bước 1: Mở đầu và Chương 1, thử cửa, then, đường đi.
-- Bước 2: Chương 2 với cách đuổi rẻ.
+- Bước 2: Chương 2 với đầy đủ hành vi của Lụa.
 - Bước 3: Chương 3 và 4.
 - Bước 4: Chương 5 và bốn kết thúc.
-- Bước 5: nâng từng hệ thống từ bản rẻ lên bản đầy đủ nếu còn sức.
+- Bước 5: hoàn thiện hình, tiếng, hiệu năng và sửa lỗi.
 
 ## Phạm vi bản chơi được đầu tiên
 
@@ -658,29 +983,16 @@ Làm riêng **Mở đầu và Chương 1** cho chơi được trọn vẹn rồi
 
 **Phòng cần dựng (11 trong 39):** Sân Giếng, Sân Bể Mưa, Bờ Ao Sen, Vườn Bưởi, Hiên Tây, Gian Chái Tây - Bếp, Sân Bếp, Gác Kho Thóc, Nhà Xay, Buồng Thóc Nếp, Bếp Cỗ và Sân Vại Tương.
 
-**Hệ thống cần có:** đi, ngồi, nhặt và dùng đồ; cửa, then, khóa; đèn bão; sổ tay tự vẽ phòng; chỗ nấp; một kẻ đuổi (Lão Quản Gia); ba câu đố (Thiên Can, nắp chum, năm bát gạo); tiếng gõ đáp; lưu và tải lại.
+**Hệ thống cần có:** đi, ngồi, chạy, nín thở, nhặt và dùng đồ; cửa, then, khóa; đèn bão; sổ tay tự vẽ phòng; chỗ nấp; Lão Quản Gia với đủ hành vi; ba câu đố (Thiên Can, nắp chum, năm bát gạo); tiếng gõ đáp; âm thanh định hướng và nhạc của hai phần này; điểm tự lưu.
 
-**Giữ hay cắt (cho 5 người chưa biết truyện chơi thử):**
+**Đích đo hiệu năng (đề xuất):** máy tính tầm trung, trình duyệt Chrome hoặc Edge, 1080p, 60 hình mỗi giây, không khung nào chậm quá 33 phần nghìn giây. Chỉ nạp khu đang đứng và khu kề; thường ngày tối đa 3 nguồn sáng đổ bóng, riêng cảnh bình phong và nhìn từ gác được cân ngân sách riêng. Đi hết lộ trình chương trên máy đích, không đạt thì chưa qua mốc.
 
-- Giữ hướng này nếu ít nhất 4 người tự đi hết mà không cần người chỉ, và muốn chơi tiếp.
+**Chơi thử (5 người chưa biết truyện):**
+
+- Đạt nếu ít nhất 4 người tự đi hết mà không cần người chỉ, và muốn chơi tiếp.
 - Sửa bản đồ nếu có người lạc quá 5 phút mà không biết mình cần tìm gì.
 - Sửa câu đố nếu quá nửa số người kẹt quá 10 phút.
-- Cắt hoặc làm rẻ cảnh nào tốn công dựng mà người chơi không nhắc tới.
-
-**Bộ khối dùng lại:** một kiểu buồng (đổi đồ đạc và màu), một kiểu ngõ (đổi vật che), một kiểu cửa then, một bộ sân (tường, gạch, cây, chum).
-
-**Bốn kẻ đuổi dùng chung một bộ hành vi:** đi theo đường vẽ sẵn, nghe tiếng, thấy thì đuổi, mất dấu thì quay về, bắt được thì tải lại.
-
-| Kẻ đuổi | Chỉ khác ở |
-|---|---|
-| Lão Quản Gia | Điếc tai trái; gõ gậy báo trước |
-| Thầy Bảy | Đang tụng là đang đi, ngừng tụng là đang nghe |
-| Quỷ Trùng | Theo ánh đèn; gõ móng ba nhanh một chậm trước khi vồ |
-| Chú Khải | Đi chậm, cầm đèn pin; bị tiếng gõ đánh lạc hướng |
-
-**Nếu thiếu người, cắt theo thứ tự:** (1) kết thúc Khế Ước và ba trang sổ, để làm sau; (2) vệt cào trên nắp chum vẽ sẵn, không ghi đường tay người chơi.
-
-**Giả định số người:** khoảng 3 người (một lập trình, một dựng hình, một lo âm thanh và truyện). Đây chỉ là giả định để chia việc; số người thật chưa biết, bạn là người quyết.
+- Cảnh nào người chơi không nhắc tới thì làm mạnh thêm.
 
 ## Điểm cần bạn quyết
 
@@ -689,7 +1001,8 @@ Làm riêng **Mở đầu và Chương 1** cho chơi được trọn vẹn rồi
 - Thảo có lên hình không, hay chỉ có giọng (đề xuất: chỉ giọng).
 - Khải ra đầu thú ở cảnh kết (đề xuất) hay biến mất.
 - Hào siêu thoát hay bị giữ lại.
-- Đội làm game có mấy người (tài liệu đang giả định khoảng 3).
+- Chi tiết mới cần bạn xác nhận: luật “mực chỉ ăn khi người viết có bớt”; luật “người nhỏ tuổi nhất phát bệnh trước”; Minh làm nghề sửa đồ âm thanh; ảnh siêu âm ghi “Nhật Minh” là thứ của bố; Hào gõ móng để gọi cha; cụ Phúc đặt bộ bình phong; bài vọng cổ, bài đồng dao; mã màu huyết dụ mới.
+- Game chạy ở đâu (tài liệu đang giả định: máy tính, trình duyệt web, three.js).
 
 ## Bảng thuật ngữ
 
@@ -714,6 +1027,152 @@ Làm riêng **Mở đầu và Chương 1** cho chơi được trọn vẹn rồi
 | Mộ vọng | Mộ đắp để thắp nhang, bên trong không có xương. |
 | Tiểu, hũ cốt | Hũ sành đựng xương người đã cải táng. |
 | Đồng cân | Đơn vị cân thuốc xưa, gần 4 gam. |
+
+## Lời năm cuộn băng
+
+Cột “Diễn” là âm thanh và chỉ dẫn, không đọc thành lời. Phụ đề ghi cả tiếng gõ, tiếng xích.
+
+### Băng 1 — Người trông nhà
+
+Phát ở Chương 1, sau khi cạy chum. Trên nhãn băng: “1 — nghe trước”.
+
+| Mã | Diễn | Lời |
+|---|---|---|
+| — | [Tiếng bấm máy. Băng rè. Ai đó thổi vào mic hai lần.] |  |
+| B1-01 | Thử máy, giọng bình thường | Một, hai. Một, hai… Được rồi. |
+| B1-02 | Hơi ngượng | Tôi là Đặng Quốc Hưng. Hôm nay mười hai tháng Bảy âm lịch, năm Bính Tý. |
+| B1-03 |  | Tôi đang ngồi trên gác nhà tổ. Bố tôi bảo về thắp nến. Lễ Giải Từ. Thắp xong thì các cụ được đi. |
+| B1-04 | Cười khẽ | Tôi không tin mấy chuyện này lắm. Nhưng bố tôi chưa nhờ tôi việc gì bao giờ. |
+| — | [Sàn gỗ kêu. Im ba giây.] |  |
+| B1-05 | Hạ giọng | Dưới bếp có cái chum đậy kín. Lúc chiều tôi đi qua, nghe trong đó có tiếng… như móng tay. |
+| B1-06 | Tự trấn an | Chắc là chuột. |
+| B1-07 | Ngân nga, lạc nhịp | “À ơi… con cò đi đón cơn mưa… thấy chum gạo kín…” |
+| B1-08 | Ngừng hẳn | Lạ thật. Tôi có được ai hát cho nghe bài này đâu. |
+| B1-09 | Nghiêm túc | Tôi ghi lại, phòng khi mai tôi quên mất mình đã nghe thấy gì. |
+| — | [Tiếng tắt máy.] |  |
+
+### Băng 2 — Cửa khóa ngoài
+
+Phát ở Chương 2. Nên phát trước lần đầu chú Khải nói qua cửa.
+
+| Mã | Diễn | Lời |
+|---|---|---|
+| — | [Bấm máy. Tiếng mõ xa: ba nhanh một chậm.] |  |
+| B2-01 | Thì thào | Gần sáng rồi. Cửa bị khóa ngoài. |
+| B2-02 |  | Tôi gọi thì thằng Khải trả lời. Nó bảo gió đóng sập, để nó đi tìm chìa. |
+| B2-03 | Ngắt | Nó đi tìm chìa từ lúc mười một giờ. |
+| — | [Tiếng khung cửi lạch cạch hai nhịp. Hưng nín thở.] |  |
+| B2-04 | Rất khẽ | Trong buồng không có ai. Tôi vừa nhìn rồi. |
+| B2-05 | Cố giữ lý trí | Tôi soi cái gương đồng để xem sau lưng. Có người đàn bà. Cổ có vết dây… nhưng tay cô ấy không cào lên dây. Người treo cổ thì phải cào chứ. |
+| — | [Gõ cửa ba tiếng, từ xa.] |  |
+| B2-06 | Giọng Khải, vọng, bị nghẹt | KHẢI: Anh Hưng ơi. Anh thắp nến đi, thắp xong là em mở được. |
+| B2-07 | Im lâu | … |
+| B2-08 | Sát mic, từng chữ | Nếu có ai nghe được cái này: đừng tin người đứng ngoài cửa. |
+| B2-09 | Sau một nhịp | Kể cả khi người ấy là người nhà. Nhất là khi người ấy là người nhà. |
+
+### Băng 3 — Vòng thứ ba
+
+Phát ở Chương 3, sau khi Minh thắp xong vòng 3, để lời cảnh báo đến đúng lúc cột nứt.
+
+| Mã | Diễn | Lời |
+|---|---|---|
+| — | [Bấm máy. Thở gấp. Gỗ gãy còn lạo xạo.] |  |
+| B3-01 | Nén đau | Tôi định chui qua mái. Xà mục. Chân trái… gãy rồi. Tôi nghe tiếng nó gãy. |
+| — | [Rên, cắn vào vải.] |  |
+| B3-02 |  | Được. Nghe này. Nói nhanh. |
+| B3-03 |  | Mỗi lần tôi thắp đủ năm nến, cây cột giữa nhà lại nứt thêm. Vòng một, tôi tưởng gỗ co. Vòng hai, nó rỉ nước đỏ. |
+| B3-04 | Giọng run | Đến vòng ba, có người gõ từ bên trong cột. |
+| B3-05 |  | Nến này không giải cho ai cả. Nến này đang mở khóa. |
+| B3-06 | Đọc chậm, như đọc lại từ giấy | Tôi tìm được đơn thuốc cũ. Người bốc thuốc viết dở một câu: “Bát ấy không đến đúng…” Rồi mực kéo một đường dài. |
+| B3-07 |  | Đúng gì? Đúng người? Đúng giờ? |
+| — | [Tiếng xích kéo trên gạch, ở dưới nhà. Hưng bịt miệng.] |  |
+| B3-08 | Gần như không thành tiếng | Nhà này làm gì có ai đeo xích. |
+
+### Băng 4 — Chỗ nói dối
+
+Phát ở Chương 4, trước khi nhập hồn vào người bị xích.
+
+| Mã | Diễn | Lời |
+|---|---|---|
+| — | [Bấm máy. Pin yếu, giọng méo nhẹ.] |  |
+| B4-01 | Sốt, lơ mơ | Tôi mơ thấy mình bị xích ở gian giam. Ai cũng gọi tôi bằng tên người khác. Gọi mãi… tôi suýt thưa. |
+| — | [Vỗ vào má mình.] |  |
+| B4-02 | Tỉnh lại | Tỉnh. Phải tỉnh. |
+| B4-03 |  | Gia phả ghi cụ Tín chết năm Bính Ngọ. Cụ Hào sống, nối dõi. |
+| B4-04 | Chậm | Vậy mà dưới chân giường xích có chữ khắc. Người khắc ghi năm Bính Tý. Ba mươi năm sau. |
+| B4-05 |  | Ai bị xích ba mươi năm trong nhà của chính mình? Người thừa kế à? |
+| B4-06 | Dứt khoát | Gia phả nhà này có một chỗ nói dối. Tôi chưa dám nói là chỗ nào. |
+| B4-07 | Dặn dò | Mảnh gỗ cạnh chân giường, có khắc chữ. Đừng bỏ lại. Tôi với tay không tới nữa. |
+| — | [Tiếng bước chân trên thang. Dừng. Đi xuống.] |  |
+| B4-08 | Rất lâu sau | Bố tôi vừa đứng ngay dưới. Tôi nhận ra tiếng ho. |
+| B4-09 | Vỡ giọng | Tôi gọi “Bố ơi”. Ông ấy đứng một lúc… rồi đi. |
+
+### Băng 5 — Gửi con
+
+Phát ở Chương 5, tại gian thờ. Tắt toàn bộ nhạc; chỉ còn tiếng băng. Khải bước vào sau câu cuối.
+
+| Mã | Diễn | Lời |
+|---|---|---|
+| — | [Bấm máy. Im năm giây. Một hơi thở dài.] |  |
+| B5-01 | Bình thản, rất mệt | Cuộn này cuối. Pin cũng cuối. |
+| B5-02 |  | Mấy cuộn trước tôi nói với người lạ. Cuộn này… bố nói với con. |
+| B5-03 | Cười, nghẹn | Mẹ con báo tin hôm mùng Hai. Bố mừng quá, dắt xe ra đường rồi mới biết mình chẳng định đi đâu. |
+| B5-04 |  | Bố mẹ định đặt là Minh. Nhật Minh. Trai gái gì cũng được, miễn là sáng. |
+| — | [Ngừng. Nuốt khan.] |  |
+| B5-05 | Rõ ràng, từng ý | Nghe cho kỹ. Cứ ba mươi năm, nhà này đưa một người mang vết đỏ sau gáy xuống dưới cột. Năm nay là bố. |
+| B5-06 |  | Nếu con cũng có vết ấy, thì người ta sẽ gọi con về. Họ sẽ nói đấy là hiếu. |
+| B5-07 | Không oán trách | Chú Khải khóa cửa. Chú ấy vừa làm vừa khóc. Người sợ đến thế thì việc gì cũng làm được, nên con đừng vì chú ấy khóc mà tin. |
+| B5-08 |  | Còn ông nội con biết hết. Ông không làm gì. Bố không biết cái nào đau hơn. |
+| B5-09 | Chậm lại | Người nằm dưới kia đòi nợ vì không ai gọi đúng tên. Chữ khắc bảo: viết tên thật bằng chu sa, đặt lên hương án rồi mới thắp vòng cuối. Sau đó tắt nến ngược lại thứ tự đã thắp. Bố không còn đi được để thử. |
+| — | [Cửa sập bên dưới mở. Tiếng xích.] |  |
+| B5-10 | Gấp nhưng dịu | Họ lên rồi. |
+| B5-11 | Sát mic | Bố không bỏ đi đâu cả. Con nhớ lấy. Bố không bỏ mẹ con con. |
+| B5-12 | Gần như mỉm cười | Chào con, Minh. |
+| — | [Băng chạy tiếp mười giây không lời. Tách. Máy dừng.] |  |
+
+## Mã phòng
+
+| Phòng | Mã |
+|---|---|
+| Sân Giếng và Cổng | g_yard |
+| Sân Bể Mưa và Vườn Cau | g_tank |
+| Bờ Ao Sen | g_pond |
+| Vườn Bưởi, Chuồng Trâu và Lũy Tre | g_pomelo |
+| Hiên Tây | g_hien |
+| Hiên Đông | g_hien_e |
+| Gian Chái Tây - Bếp | m_w |
+| Gian Tả - Sắc Thuốc | m_ta |
+| Gian Giữa - Gian Thờ | m_giua |
+| Gian Hữu - Buồng Giam | m_huu |
+| Gian Chái Đông - Buồng Thêu | m_dong |
+| Buồng Thóc Nếp | b_w |
+| Buồng Sách Thuốc | b_ta |
+| Hậu Tẩm | b_giua |
+| Buồng Cưới Trong | b_dong |
+| Ngõ Hậu Tây | g_back_w |
+| Ngõ Hậu Đông | g_back_e |
+| Sân Sau | g_rear |
+| Vườn Thuốc và Sân Phơi | g_herb |
+| Từ Đường | g_shrine |
+| Vườn Mộ Tổ | g_grave |
+| Nhà Nhuộm | g_dye |
+| Ngõ Đông | g_alleyE |
+| Nhà Ngang Gia Nhân | g_servant |
+| Buồng Phạt | g_punish |
+| Ngõ Tây | g_alleyW |
+| Sân Bếp và Kho Thóc | g_kyard |
+| Bếp Cỗ và Sân Vại Tương | g_feast |
+| Nhà Xay và Chuồng Lợn | g_mill |
+| Gác Kho Thóc | a_granary |
+| Gác Xép Hồi Môn | a_loft |
+| Gác Phơi Vải | a_dye |
+| Gác Thuốc | a_herb |
+| Gác Mái Tây | a_mai_tay |
+| Gác Mái Gian Thờ | a_mai_giua |
+| Hầm Thóc và Hầm Vại | u_rice |
+| Hầm Bếp và Hầm Rễ | u_kcellar |
+| Huyết Huyệt | u_tomb |
+| Đường Hầm và Hầm Cốt | u_crypt |
 
 ## 4. Phụ lục đường đi: Mở đầu
 

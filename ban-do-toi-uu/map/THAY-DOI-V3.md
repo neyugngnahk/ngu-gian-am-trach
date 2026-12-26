@@ -25,24 +25,6 @@
 
 Mặt bằng nay ghi tên vật cản và đánh sao vàng ở vị trí mốc nhìn của từng phòng.
 
-## Bảng cắt giảm (thay cho bảng cũ; phòng nào cũng nằm trên đường bắt buộc nên không cắt phòng)
-| Hệ thống phải lập trình | Bản đầy đủ | Phương án rẻ |
-|---|---|---|
-| Kẻ đuổi (Lão Quản Gia, Thầy Bảy, Quỷ Trùng) | AI tuần tra, nghe tiếng, rượt | Đi theo đường vẽ sẵn; thấy người chơi trong tầm thì tải lại |
-| Oán hồn Lụa (chỉ đi khi không bị nhìn) | Kiểm tra hướng nhìn liên tục | Đổi chỗ đứng mỗi khi người chơi quay đi, ở vài điểm đặt sẵn |
-| Bóng chữ trên bình phong | Bóng đổ thật ghép nét | Ba ảnh nét chữ hiện trên bình phong, xoay đúng thì ghép |
-| Tời kéo nắp chum | Dây vật lý | Hoạt cảnh dựng sẵn khi buộc đủ hai quai |
-| Khung cửi | Dệt từng sợi | Năm nút chọn trái hoặc phải, sai thì làm lại |
-| Năm kiểu dập nến | Mỗi vòng một cách chơi riêng | Cùng thao tác dập, khác nhau ở một âm thanh và một bóng người giúp |
-| Nhìn từ gác xuống | Thấy cả gian bên dưới | Khe ván hẹp chỉ thấy một góc dựng sẵn |
-
-**Thứ tự làm bản chơi thử** (bản chơi thử: dựng bằng khối đơn giản để đi thử trước khi làm đẹp):
-- 1. Khối thô Mở đầu và Chương 1, thử cửa, then, đường đi
-- 2. Chương 2 với cách đuổi rẻ
-- 3. Chương 3 và 4
-- 4. Chương 5 và bốn kết thúc
-- 5. Nâng từng hệ thống từ bản rẻ lên bản đầy đủ nếu còn sức
-
 ## Lộ trình thật theo tên phòng
 
 ### Mở đầu

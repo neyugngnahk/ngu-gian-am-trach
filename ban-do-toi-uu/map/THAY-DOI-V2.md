@@ -41,7 +41,6 @@
 ## Ưu tiên dựng
 - **Bắt buộc dựng trước:** Năm gian, buồng trong, ngõ hậu; Sân giếng, bếp, kho; Hầm bếp và Huyệt; Cửa/then/khóa; Năm vòng nến và bốn kết thúc.
 - **Dựng sau:** Gác Phơi Vải (rừng vải); Vườn Thuốc và cuộc đuổi Thầy Bảy; Hầm cốt và Từ Đường; Khu gia nhân.
-- **Cắt được nếu thiếu người:** Đuổi Quỷ Trùng trên xà mái (thay bằng tiếng móng); Nhìn từ gác xuống (thay bằng khe ván một góc); Bóng chữ động (thay bằng hai ảnh bóng đổi chỗ).
 
 ## Lộ trình thật (đường ngắn nhất; "~phòng" = tỉnh lại ở đó)
 ```

@@ -28,7 +28,7 @@ C. Bản đồ lắt léo mà vẫn nhớ được: mỗi khu có mốc nhìn, m
 D. Không phòng thừa: mỗi phòng có lý do tồn tại.
 E. Câu đố hợp lý, gắn với truyện, đủ hai nguồn manh mối, có lời giải.
 F. Nhịp độ: xen kẽ yên, căng, đỉnh, nghỉ; tổng 5–6 giờ.
-G. Khả thi cho đội nhỏ.
+G. (Đã bỏ theo yêu cầu người đặt hàng: không chấm theo quy mô đội, không giảm độ phức tạp vì nhân lực.)
 H. Người không chuyên đọc hiểu được.
 
 **Đạt khi:** qua hết luật cứng, không mục nào dưới 8,5 và trung bình từ 9. Tối đa 4 vòng duyệt; nếu chưa đạt thì báo đúng điểm thật.
