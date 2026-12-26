@@ -1,0 +1,3135 @@
+{
+ "meta": {
+  "title": "Ngũ Gian Âm Trạch - bản đồ mở rộng",
+  "units": "m",
+  "axes": "x sang Đông, z về Nam (sân trước)",
+  "start": "g_gate",
+  "levels": {
+   "-1": "Tầng ngầm (-2,5 m)",
+   "0": "Mặt đất",
+   "1": "Gác và mái (+3,5 m)"
+  },
+  "current_walkable_m2": {
+   "ground": 277.7,
+   "attic": 37.0,
+   "cellar": 24.4,
+   "total": 339.1,
+   "method": "lấy mẫu hàm free() của game02/house.js, chương 5"
+  }
+ },
+ "rooms": [
+  {
+   "id": "g_gate",
+   "name": "Sân Cổng và Ngõ Gạch",
+   "level": 0,
+   "x": 20,
+   "z": 58,
+   "width": 20,
+   "depth": 7,
+   "kind": "yard",
+   "zone": "san",
+   "purpose": "Điểm vào; cổng bị xích; đích True Ending",
+   "landmark": "Cổng ngói xích sắt",
+   "blocked_m2": 14.0
+  },
+  {
+   "id": "g_yard",
+   "name": "Sân Giếng",
+   "level": 0,
+   "x": 20,
+   "z": 41,
+   "width": 22,
+   "depth": 17,
+   "kind": "yard",
+   "zone": "san",
+   "purpose": "Hub mở đầu: giếng, bàn cúng của Khải",
+   "landmark": "Giếng đá ong",
+   "blocked_m2": 37.4
+  },
+  {
+   "id": "g_tank",
+   "name": "Sân Bể Mưa",
+   "level": 0,
+   "x": 14,
+   "z": 41,
+   "width": 6,
+   "depth": 10,
+   "kind": "yard",
+   "zone": "san",
+   "purpose": "Nhặt đèn bão, diêm",
+   "landmark": "Bể vôi nắp kênh",
+   "blocked_m2": 6.0
+  },
+  {
+   "id": "g_areca",
+   "name": "Vườn Cau",
+   "level": 0,
+   "x": 6,
+   "z": 41,
+   "width": 8,
+   "depth": 10,
+   "kind": "yard",
+   "zone": "tay",
+   "purpose": "Đường vòng sân bếp ra bể mưa",
+   "landmark": "Hàng cau",
+   "blocked_m2": 8.0
+  },
+  {
+   "id": "g_pond",
+   "name": "Bờ Ao Sen",
+   "level": 0,
+   "x": 6,
+   "z": 51,
+   "width": 14,
+   "depth": 10,
+   "kind": "yard",
+   "zone": "tay",
+   "purpose": "Đường vòng ngoài, cầu ao",
+   "landmark": "Cầu ao đá",
+   "blocked_m2": 77.0
+  },
+  {
+   "id": "g_stable",
+   "name": "Chuồng Trâu",
+   "level": 0,
+   "x": 42,
+   "z": 50,
+   "width": 8,
+   "depth": 8,
+   "kind": "room",
+   "zone": "dong",
+   "purpose": "Thang lên gác rơm",
+   "landmark": "Mái rạ sập",
+   "blocked_m2": 11.5
+  },
+  {
+   "id": "g_pomelo",
+   "name": "Vườn Bưởi",
+   "level": 0,
+   "x": 42,
+   "z": 41,
+   "width": 8,
+   "depth": 9,
+   "kind": "yard",
+   "zone": "dong",
+   "purpose": "Thùng đóng đinh dưới gốc bưởi",
+   "landmark": "Cây bưởi già",
+   "blocked_m2": 7.2
+  },
+  {
+   "id": "g_bamboo",
+   "name": "Lũy Tre",
+   "level": 0,
+   "x": 50,
+   "z": 30,
+   "width": 2,
+   "depth": 28,
+   "kind": "corridor",
+   "zone": "dong",
+   "purpose": "Lối tre hẹp phía đông, tiếng mõ",
+   "landmark": "Bụi tre đổ",
+   "blocked_m2": 0.0
+  },
+  {
+   "id": "g_hien",
+   "name": "Hiên Tây",
+   "level": 0,
+   "x": 14,
+   "z": 39,
+   "width": 13,
+   "depth": 2,
+   "kind": "corridor",
+   "zone": "nha",
+   "purpose": "Hiên trước Chái Tây và Gian Tả",
+   "landmark": "Hàng cột hiên",
+   "blocked_m2": 0.0
+  },
+  {
+   "id": "g_hien_m",
+   "name": "Hiên Giữa",
+   "level": 0,
+   "x": 27,
+   "z": 39,
+   "width": 8,
+   "depth": 2,
+   "kind": "corridor",
+   "zone": "nha",
+   "purpose": "Thềm trước cửa Trung Đường",
+   "landmark": "Cửa bức bàn niêm giấy đỏ",
+   "blocked_m2": 0.0
+  },
+  {
+   "id": "g_hien_e",
+   "name": "Hiên Đông",
+   "level": 0,
+   "x": 35,
+   "z": 39,
+   "width": 13,
+   "depth": 2,
+   "kind": "corridor",
+   "zone": "nha",
+   "purpose": "Hiên trước Gian Hữu và Chái Đông; mái sập ngăn với hiên giữa",
+   "landmark": "Đống ngói sập",
+   "blocked_m2": 0.0
+  },
+  {
+   "id": "m_w",
+   "name": "Gian Chái Tây - Bếp",
+   "level": 0,
+   "x": 14,
+   "z": 30,
+   "width": 6,
+   "depth": 9,
+   "kind": "room",
+   "zone": "nha",
+   "purpose": "Ch.1: rương, ban Táo, vòng nến 1",
+   "landmark": "Bếp ba ông đầu rau",
+   "blocked_m2": 9.7
+  },
+  {
+   "id": "m_ta",
+   "name": "Gian Tả - Sắc Thuốc",
+   "level": 0,
+   "x": 20,
+   "z": 30,
+   "width": 7,
+   "depth": 9,
+   "kind": "room",
+   "zone": "nha",
+   "purpose": "Ch.3: tủ 36 ngăn, cân, vòng nến 3",
+   "landmark": "Tủ thuốc 36 ngăn",
+   "blocked_m2": 11.3
+  },
+  {
+   "id": "m_giua",
+   "name": "Gian Chính Giữa - Gian Thờ",
+   "level": 0,
+   "x": 27,
+   "z": 30,
+   "width": 8,
+   "depth": 9,
+   "kind": "room",
+   "zone": "nha",
+   "purpose": "Ch.5: hương án, Cột Trấn, vòng nến 5",
+   "landmark": "Cột Trấn đứng lệch",
+   "blocked_m2": 13.0
+  },
+  {
+   "id": "m_huu",
+   "name": "Gian Hữu - Buồng Giam",
+   "level": 0,
+   "x": 35,
+   "z": 30,
+   "width": 7,
+   "depth": 9,
+   "kind": "room",
+   "zone": "nha",
+   "purpose": "Ch.4: chõng xích, bình phong, vòng nến 4",
+   "landmark": "Ba bình phong",
+   "blocked_m2": 11.3
+  },
+  {
+   "id": "m_dong",
+   "name": "Gian Chái Đông - Buồng Thêu",
+   "level": 0,
+   "x": 42,
+   "z": 30,
+   "width": 6,
+   "depth": 9,
+   "kind": "room",
+   "zone": "nha",
+   "purpose": "Ch.2: khung cửi, gương, vòng nến 2",
+   "landmark": "Khung cửi chỉ đỏ",
+   "blocked_m2": 9.7
+  },
+  {
+   "id": "b_w",
+   "name": "Buồng Thóc Nếp",
+   "level": 0,
+   "x": 14,
+   "z": 24,
+   "width": 6,
+   "depth": 6,
+   "kind": "room",
+   "zone": "buong",
+   "purpose": "Chum gạo lớn của Mận (trâm, băng 1)",
+   "landmark": "Chum gạo đóng đinh",
+   "blocked_m2": 6.5
+  },
+  {
+   "id": "b_ta",
+   "name": "Buồng Sách Thuốc",
+   "level": 0,
+   "x": 20,
+   "z": 24,
+   "width": 7,
+   "depth": 6,
+   "kind": "room",
+   "zone": "buong",
+   "purpose": "Án thư, bắt mạch cho Lụa, toa",
+   "landmark": "Giá sách thuốc",
+   "blocked_m2": 7.6
+  },
+  {
+   "id": "b_giua",
+   "name": "Hậu Tẩm",
+   "level": 0,
+   "x": 27,
+   "z": 24,
+   "width": 8,
+   "depth": 6,
+   "kind": "room",
+   "zone": "buong",
+   "purpose": "Buồng kín sau bàn thờ; lối né phong ấn",
+   "landmark": "Ngai thờ trống",
+   "blocked_m2": 8.6
+  },
+  {
+   "id": "b_huu",
+   "name": "Buồng Xích Trong",
+   "level": 0,
+   "x": 35,
+   "z": 24,
+   "width": 7,
+   "depth": 6,
+   "kind": "room",
+   "zone": "buong",
+   "purpose": "Lối vào Gian Hữu Ch.4",
+   "landmark": "Cùm gỗ",
+   "blocked_m2": 7.6
+  },
+  {
+   "id": "b_dong",
+   "name": "Buồng Cưới Trong",
+   "level": 0,
+   "x": 42,
+   "z": 24,
+   "width": 6,
+   "depth": 6,
+   "kind": "room",
+   "zone": "buong",
+   "purpose": "Giường cưới, hộp trang điểm, băng 2",
+   "landmark": "Màn cưới đỏ",
+   "blocked_m2": 6.5
+  },
+  {
+   "id": "g_back_w",
+   "name": "Ngõ Hậu Tây",
+   "level": 0,
+   "x": 14,
+   "z": 22,
+   "width": 13,
+   "depth": 2,
+   "kind": "corridor",
+   "zone": "hau",
+   "purpose": "Ngõ sau các buồng, nửa tây",
+   "blocked_m2": 0.0
+  },
+  {
+   "id": "g_back_m",
+   "name": "Cổng Hậu",
+   "level": 0,
+   "x": 27,
+   "z": 22,
+   "width": 8,
+   "depth": 2,
+   "kind": "corridor",
+   "zone": "hau",
+   "purpose": "Then giữa ngõ hậu",
+   "landmark": "Cổng gạch cuốn",
+   "blocked_m2": 0.0
+  },
+  {
+   "id": "g_back_e",
+   "name": "Ngõ Hậu Đông",
+   "level": 0,
+   "x": 35,
+   "z": 22,
+   "width": 13,
+   "depth": 2,
+   "kind": "corridor",
+   "zone": "hau",
+   "purpose": "Ngõ sau các buồng, nửa đông",
+   "blocked_m2": 0.0
+  },
+  {
+   "id": "g_rear",
+   "name": "Sân Sau",
+   "level": 0,
+   "x": 24,
+   "z": 12,
+   "width": 14,
+   "depth": 10,
+   "kind": "yard",
+   "zone": "bac",
+   "purpose": "Hub phía bắc",
+   "landmark": "Cây đa cụt",
+   "blocked_m2": 14.0
+  },
+  {
+   "id": "g_herb",
+   "name": "Vườn Thuốc",
+   "level": 0,
+   "x": 14,
+   "z": 12,
+   "width": 10,
+   "depth": 10,
+   "kind": "yard",
+   "zone": "bac",
+   "purpose": "Ch.3: hái vị Sinh địa; vòng né Thầy Bảy",
+   "landmark": "Giàn lá ngải",
+   "blocked_m2": 10.0
+  },
+  {
+   "id": "g_dry",
+   "name": "Nhà Phơi Thuốc",
+   "level": 0,
+   "x": 14,
+   "z": 4,
+   "width": 12,
+   "depth": 8,
+   "kind": "room",
+   "zone": "bac",
+   "purpose": "Nong thuốc; gác thuốc phía trên",
+   "landmark": "Giàn nong tre",
+   "blocked_m2": 17.3
+  },
+  {
+   "id": "g_shrine",
+   "name": "Từ Đường",
+   "level": 0,
+   "x": 26,
+   "z": 2,
+   "width": 10,
+   "depth": 10,
+   "kind": "room",
+   "zone": "bac",
+   "purpose": "Mực chu sa để viết tên; miệng hầm bắc",
+   "landmark": "Hạc đá và lư hương",
+   "blocked_m2": 18.0
+  },
+  {
+   "id": "g_grave",
+   "name": "Vườn Mộ Tổ",
+   "level": 0,
+   "x": 36,
+   "z": 2,
+   "width": 12,
+   "depth": 10,
+   "kind": "yard",
+   "zone": "bac",
+   "purpose": "Ba mộ không tên (1936, 1966, 1996)",
+   "landmark": "Ba bia trơn",
+   "blocked_m2": 12.0
+  },
+  {
+   "id": "g_dye",
+   "name": "Nhà Nhuộm",
+   "level": 0,
+   "x": 38,
+   "z": 14,
+   "width": 8,
+   "depth": 8,
+   "kind": "room",
+   "zone": "dong",
+   "purpose": "Chum nhuộm huyết dụ; thang gác phơi",
+   "landmark": "Vải đỏ treo",
+   "blocked_m2": 11.5
+  },
+  {
+   "id": "g_alleyE",
+   "name": "Ngõ Đông",
+   "level": 0,
+   "x": 48,
+   "z": 6,
+   "width": 2,
+   "depth": 35,
+   "kind": "corridor",
+   "zone": "dong",
+   "purpose": "Trục bắc nam phía đông",
+   "blocked_m2": 0.0
+  },
+  {
+   "id": "g_ecourt",
+   "name": "Sân Đông",
+   "level": 0,
+   "x": 50,
+   "z": 6,
+   "width": 8,
+   "depth": 8,
+   "kind": "yard",
+   "zone": "dong",
+   "purpose": "Cổng vào khu gia nhân",
+   "landmark": "Cối xay đá vỡ",
+   "blocked_m2": 6.4
+  },
+  {
+   "id": "g_servant",
+   "name": "Nhà Ngang Gia Nhân",
+   "level": 0,
+   "x": 50,
+   "z": 14,
+   "width": 7,
+   "depth": 8,
+   "kind": "room",
+   "zone": "dong",
+   "purpose": "Phản ngủ; nhiều chỗ nấp",
+   "landmark": "Phản gỗ xếp tầng",
+   "blocked_m2": 10.1
+  },
+  {
+   "id": "g_punish",
+   "name": "Buồng Phạt",
+   "level": 0,
+   "x": 50,
+   "z": 22,
+   "width": 7,
+   "depth": 8,
+   "kind": "room",
+   "zone": "dong",
+   "purpose": "Năm chân nến đồng cho câu đố bóng",
+   "landmark": "Cột trói",
+   "blocked_m2": 10.1
+  },
+  {
+   "id": "g_alleyW",
+   "name": "Ngõ Tây",
+   "level": 0,
+   "x": 12,
+   "z": 6,
+   "width": 2,
+   "depth": 24,
+   "kind": "corridor",
+   "zone": "tay",
+   "purpose": "Trục bắc nam phía tây",
+   "blocked_m2": 0.0
+  },
+  {
+   "id": "g_kyard",
+   "name": "Sân Bếp",
+   "level": 0,
+   "x": 6,
+   "z": 30,
+   "width": 8,
+   "depth": 11,
+   "kind": "yard",
+   "zone": "tay",
+   "purpose": "Hub phía tây, khu lão quản gia tuần",
+   "landmark": "Giàn củi",
+   "blocked_m2": 8.8
+  },
+  {
+   "id": "g_feast",
+   "name": "Bếp Cỗ",
+   "level": 0,
+   "x": 6,
+   "z": 22,
+   "width": 6,
+   "depth": 8,
+   "kind": "room",
+   "zone": "tay",
+   "purpose": "Bếp làm cỗ; khe nhìn của Mận",
+   "landmark": "Nồi đồng ba chân",
+   "blocked_m2": 8.6
+  },
+  {
+   "id": "g_jars",
+   "name": "Sân Vại Tương",
+   "level": 0,
+   "x": 0,
+   "z": 22,
+   "width": 6,
+   "depth": 8,
+   "kind": "yard",
+   "zone": "tay",
+   "purpose": "Lối ngoi lên từ hầm vại",
+   "landmark": "Dãy vại úp nón",
+   "blocked_m2": 4.8
+  },
+  {
+   "id": "g_granary",
+   "name": "Kho Thóc",
+   "level": 0,
+   "x": 0,
+   "z": 30,
+   "width": 6,
+   "depth": 9,
+   "kind": "room",
+   "zone": "tay",
+   "purpose": "Thang lên gác kho",
+   "landmark": "Bồ thóc cao",
+   "blocked_m2": 9.7
+  },
+  {
+   "id": "g_mill",
+   "name": "Nhà Xay Giã",
+   "level": 0,
+   "x": 0,
+   "z": 39,
+   "width": 6,
+   "depth": 8,
+   "kind": "room",
+   "zone": "tay",
+   "purpose": "Điểm rơi một chiều từ gác kho",
+   "landmark": "Cối giã chày tay",
+   "blocked_m2": 8.6
+  },
+  {
+   "id": "g_pig",
+   "name": "Chuồng Lợn Cũ",
+   "level": 0,
+   "x": 0,
+   "z": 47,
+   "width": 6,
+   "depth": 8,
+   "kind": "room",
+   "zone": "tay",
+   "purpose": "Vòng sau ra bờ ao",
+   "landmark": "Máng đá",
+   "blocked_m2": 8.6
+  },
+  {
+   "id": "a_straw",
+   "name": "Gác Rơm",
+   "level": 1,
+   "x": 42,
+   "z": 50,
+   "width": 8,
+   "depth": 8,
+   "kind": "loft",
+   "zone": "dong",
+   "purpose": "Dầu và kìm; nhảy xuống vườn bưởi",
+   "landmark": "Đống rạ",
+   "blocked_m2": 12.8
+  },
+  {
+   "id": "a_granary",
+   "name": "Gác Kho Thóc",
+   "level": 1,
+   "x": 0,
+   "z": 30,
+   "width": 6,
+   "depth": 9,
+   "kind": "loft",
+   "zone": "tay",
+   "purpose": "Cuộn thừng treo trên xà",
+   "landmark": "Ròng rọc gỗ",
+   "blocked_m2": 10.8
+  },
+  {
+   "id": "a_loft",
+   "name": "Gác Xép Hồi Môn",
+   "level": 1,
+   "x": 42,
+   "z": 30,
+   "width": 6,
+   "depth": 9,
+   "kind": "loft",
+   "zone": "gac",
+   "purpose": "Hòm hồi môn, chìa con bướm",
+   "landmark": "Hòm sơn son",
+   "blocked_m2": 10.8
+  },
+  {
+   "id": "a_dowry",
+   "name": "Gác Buồng Cưới",
+   "level": 1,
+   "x": 42,
+   "z": 24,
+   "width": 6,
+   "depth": 6,
+   "kind": "loft",
+   "zone": "gac",
+   "purpose": "Nối gác xép với cầu gác",
+   "landmark": "Nón quai thao mục",
+   "blocked_m2": 7.2
+  },
+  {
+   "id": "a_bridge",
+   "name": "Cầu Gác Nối",
+   "level": 1,
+   "x": 44,
+   "z": 22,
+   "width": 2,
+   "depth": 2,
+   "kind": "corridor",
+   "zone": "gac",
+   "purpose": "Cầu ván sang gác phơi",
+   "blocked_m2": 0.0
+  },
+  {
+   "id": "a_dye",
+   "name": "Gác Phơi Vải",
+   "level": 1,
+   "x": 38,
+   "z": 14,
+   "width": 8,
+   "depth": 8,
+   "kind": "loft",
+   "zone": "dong",
+   "purpose": "Vải phơi che tầm nhìn",
+   "landmark": "Sào vải chàm",
+   "blocked_m2": 12.8
+  },
+  {
+   "id": "a_herb",
+   "name": "Gác Thuốc",
+   "level": 1,
+   "x": 14,
+   "z": 4,
+   "width": 12,
+   "depth": 8,
+   "kind": "loft",
+   "zone": "bac",
+   "purpose": "Sách vẽ vị thuốc; nhảy xuống vườn thuốc",
+   "landmark": "Bó thuốc treo",
+   "blocked_m2": 19.2
+  },
+  {
+   "id": "a_back",
+   "name": "Sàn Xà Hậu",
+   "level": 1,
+   "x": 14,
+   "z": 28,
+   "width": 28,
+   "depth": 2,
+   "kind": "corridor",
+   "zone": "mai",
+   "purpose": "Xà sau nối bốn gian mái",
+   "blocked_m2": 0.0
+  },
+  {
+   "id": "a_r_w",
+   "name": "Gác Mái Trên Bếp",
+   "level": 1,
+   "x": 14,
+   "z": 30,
+   "width": 6,
+   "depth": 9,
+   "kind": "loft",
+   "zone": "mai",
+   "purpose": "Trang sổ 2 trên nhánh xà phụ",
+   "landmark": "Vạch đếm của Hưng",
+   "blocked_m2": 29.7
+  },
+  {
+   "id": "a_r_ta",
+   "name": "Gác Mái Trên Gian Tả",
+   "level": 1,
+   "x": 20,
+   "z": 30,
+   "width": 7,
+   "depth": 9,
+   "kind": "loft",
+   "zone": "mai",
+   "purpose": "Khe nhìn xuống; lỗ thả thang dây",
+   "landmark": "Khe ván sáng",
+   "blocked_m2": 34.7
+  },
+  {
+   "id": "a_r_giua",
+   "name": "Gác Mái Trên Gian Thờ",
+   "level": 1,
+   "x": 27,
+   "z": 30,
+   "width": 8,
+   "depth": 9,
+   "kind": "loft",
+   "zone": "mai",
+   "purpose": "Chìa Trung Đường, thư ông nội",
+   "landmark": "Chuông gió đồng",
+   "blocked_m2": 39.6
+  },
+  {
+   "id": "a_r_huu",
+   "name": "Gác Mái Trên Gian Hữu",
+   "level": 1,
+   "x": 35,
+   "z": 30,
+   "width": 7,
+   "depth": 9,
+   "kind": "loft",
+   "zone": "mai",
+   "purpose": "Đầu thang từ Gian Hữu",
+   "landmark": "Manh áo Hưng",
+   "blocked_m2": 34.7
+  },
+  {
+   "id": "u_kcellar",
+   "name": "Hầm Bếp",
+   "level": -1,
+   "x": 14,
+   "z": 30,
+   "width": 6,
+   "depth": 9,
+   "kind": "room",
+   "zone": "ham",
+   "purpose": "Hốc sau giá tre (trang sổ 1)",
+   "landmark": "Giá vại mắm",
+   "blocked_m2": 9.7
+  },
+  {
+   "id": "u_rice",
+   "name": "Hầm Thóc",
+   "level": -1,
+   "x": 6,
+   "z": 30,
+   "width": 8,
+   "depth": 8,
+   "kind": "room",
+   "zone": "ham",
+   "purpose": "Cuộn chỉ ngâm chu sa",
+   "landmark": "Bát chu sa đỏ",
+   "blocked_m2": 11.5
+  },
+  {
+   "id": "u_jar",
+   "name": "Hầm Vại",
+   "level": -1,
+   "x": 0,
+   "z": 22,
+   "width": 8,
+   "depth": 8,
+   "kind": "room",
+   "zone": "ham",
+   "purpose": "Thang ngoi lên sân vại",
+   "landmark": "Vại chôn nửa",
+   "blocked_m2": 11.5
+  },
+  {
+   "id": "u_drain_a",
+   "name": "Cống Ngầm Tây",
+   "level": -1,
+   "x": 8,
+   "z": 24,
+   "width": 6,
+   "depth": 2,
+   "kind": "corridor",
+   "zone": "ham",
+   "purpose": "Cống nối hầm vại",
+   "blocked_m2": 0.0
+  },
+  {
+   "id": "u_drain_b",
+   "name": "Cống Ngầm Rẽ",
+   "level": -1,
+   "x": 14,
+   "z": 24,
+   "width": 2,
+   "depth": 6,
+   "kind": "corridor",
+   "zone": "ham",
+   "purpose": "Khúc ngoặt về hầm bếp",
+   "blocked_m2": 0.0
+  },
+  {
+   "id": "u_rootw",
+   "name": "Hầm Rễ Tây",
+   "level": -1,
+   "x": 20,
+   "z": 30,
+   "width": 7,
+   "depth": 9,
+   "kind": "room",
+   "zone": "ham",
+   "purpose": "Đường tắt hầm bếp - Huyết Huyệt",
+   "landmark": "Rễ như mạch máu",
+   "blocked_m2": 11.3
+  },
+  {
+   "id": "u_tomb",
+   "name": "Huyết Huyệt",
+   "level": -1,
+   "x": 27,
+   "z": 30,
+   "width": 8,
+   "depth": 9,
+   "kind": "room",
+   "zone": "ham",
+   "purpose": "Quan tài, bài vị trống, trang sổ 3",
+   "landmark": "Quan tài lim bị cạy",
+   "blocked_m2": 13.0
+  },
+  {
+   "id": "u_roote",
+   "name": "Hầm Rễ Đông",
+   "level": -1,
+   "x": 35,
+   "z": 30,
+   "width": 7,
+   "depth": 9,
+   "kind": "room",
+   "zone": "ham",
+   "purpose": "Ổ Quỷ Trùng; lối leo lên Gian Hữu",
+   "landmark": "Năm đinh sắt",
+   "blocked_m2": 11.3
+  },
+  {
+   "id": "u_north",
+   "name": "Đường Hầm Bắc",
+   "level": -1,
+   "x": 30,
+   "z": 12,
+   "width": 2,
+   "depth": 18,
+   "kind": "corridor",
+   "zone": "ham",
+   "purpose": "Đường từ Huyệt lên Từ Đường",
+   "blocked_m2": 0.0
+  },
+  {
+   "id": "u_crypt",
+   "name": "Hầm Từ Đường",
+   "level": -1,
+   "x": 26,
+   "z": 2,
+   "width": 10,
+   "depth": 10,
+   "kind": "room",
+   "zone": "ham",
+   "purpose": "Ngăn cốt; thang lên Từ Đường",
+   "landmark": "Kệ tiểu sành",
+   "blocked_m2": 18.0
+  },
+  {
+   "id": "u_well",
+   "name": "Cống Giếng Cạn",
+   "level": -1,
+   "x": 29,
+   "z": 39,
+   "width": 4,
+   "depth": 14,
+   "kind": "corridor",
+   "zone": "ham",
+   "purpose": "Lối thoát thứ hai của Huyệt ra sân",
+   "landmark": "Ánh trăng đáy giếng",
+   "blocked_m2": 0.0
+  }
+ ],
+ "links": [
+  {
+   "from": "g_gate",
+   "to": "g_yard",
+   "type": "gate",
+   "chapter_opens": 0,
+   "id": "L01"
+  },
+  {
+   "from": "g_yard",
+   "to": "g_tank",
+   "type": "arch",
+   "chapter_opens": 0,
+   "id": "L02"
+  },
+  {
+   "from": "g_tank",
+   "to": "g_areca",
+   "type": "arch",
+   "chapter_opens": 0,
+   "id": "L03"
+  },
+  {
+   "from": "g_areca",
+   "to": "g_pond",
+   "type": "arch",
+   "chapter_opens": 0,
+   "id": "L04"
+  },
+  {
+   "from": "g_gate",
+   "to": "g_pond",
+   "type": "arch",
+   "chapter_opens": 0,
+   "id": "L05"
+  },
+  {
+   "from": "g_yard",
+   "to": "g_stable",
+   "type": "door",
+   "chapter_opens": 0,
+   "id": "L06"
+  },
+  {
+   "from": "g_pomelo",
+   "to": "g_stable",
+   "type": "arch",
+   "chapter_opens": 0,
+   "id": "L07"
+  },
+  {
+   "from": "g_yard",
+   "to": "g_pomelo",
+   "type": "arch",
+   "chapter_opens": 0,
+   "id": "L08"
+  },
+  {
+   "from": "g_pomelo",
+   "to": "g_bamboo",
+   "type": "arch",
+   "chapter_opens": 0,
+   "id": "L09"
+  },
+  {
+   "from": "g_yard",
+   "to": "g_hien",
+   "type": "arch",
+   "chapter_opens": 0,
+   "at": 0.1,
+   "id": "L10"
+  },
+  {
+   "from": "g_hien",
+   "to": "g_hien_m",
+   "type": "arch",
+   "chapter_opens": 0,
+   "id": "L11"
+  },
+  {
+   "from": "g_hien_m",
+   "to": "g_hien_e",
+   "type": "gate",
+   "chapter_opens": 5,
+   "lock": "Đống ngói sập và cổng hiên, mở bằng chìa Trung Đường",
+   "requires": [
+    "Chìa Trung Đường"
+   ],
+   "id": "L12"
+  },
+  {
+   "from": "g_areca",
+   "to": "g_kyard",
+   "type": "gate",
+   "chapter_opens": 1,
+   "note": "Then tre mở khi thắp vòng 1",
+   "requires": [
+    "ring1"
+   ],
+   "id": "L13"
+  },
+  {
+   "from": "g_pond",
+   "to": "g_pig",
+   "type": "arch",
+   "chapter_opens": 0,
+   "id": "L14"
+  },
+  {
+   "from": "g_pig",
+   "to": "g_mill",
+   "type": "arch",
+   "chapter_opens": 0,
+   "id": "L15"
+  },
+  {
+   "from": "g_mill",
+   "to": "g_areca",
+   "type": "door",
+   "chapter_opens": 0,
+   "id": "L16"
+  },
+  {
+   "from": "g_kyard",
+   "to": "g_granary",
+   "type": "door",
+   "chapter_opens": 0,
+   "id": "L17"
+  },
+  {
+   "from": "g_kyard",
+   "to": "g_feast",
+   "type": "door",
+   "chapter_opens": 0,
+   "id": "L18"
+  },
+  {
+   "from": "g_feast",
+   "to": "g_jars",
+   "type": "door",
+   "chapter_opens": 0,
+   "at": 0.8,
+   "id": "L19"
+  },
+  {
+   "from": "g_kyard",
+   "to": "g_alleyW",
+   "type": "gate",
+   "chapter_opens": 1,
+   "lock": "Then ngõ, mở khi thắp vòng 1",
+   "requires": [
+    "ring1"
+   ],
+   "id": "L20"
+  },
+  {
+   "from": "g_alleyW",
+   "to": "g_dry",
+   "type": "door",
+   "chapter_opens": 0,
+   "at": 0.1,
+   "id": "L21"
+  },
+  {
+   "from": "g_alleyW",
+   "to": "g_herb",
+   "type": "gate",
+   "chapter_opens": 0,
+   "at": 0.8,
+   "id": "L22"
+  },
+  {
+   "from": "g_alleyW",
+   "to": "g_back_w",
+   "type": "gate",
+   "chapter_opens": 1,
+   "requires": [
+    "ring1"
+   ],
+   "id": "L23"
+  },
+  {
+   "from": "g_feast",
+   "to": "g_alleyW",
+   "type": "door",
+   "chapter_opens": 1,
+   "requires": [
+    "ring1"
+   ],
+   "id": "L24"
+  },
+  {
+   "from": "g_hien",
+   "to": "m_w",
+   "type": "lock",
+   "chapter_opens": 0,
+   "lock": "Khóa Thiên Can",
+   "sealed_by": "ring5",
+   "unsealed_by": "powder_done",
+   "requires": [
+    "thiencan"
+   ],
+   "id": "L25"
+  },
+  {
+   "from": "g_hien_e",
+   "to": "m_dong",
+   "type": "bolt",
+   "chapter_opens": 2,
+   "bolt_from": "m_dong",
+   "lock": "Then trong",
+   "sealed_by": "ring5",
+   "unsealed_by": "powder_done",
+   "id": "L26"
+  },
+  {
+   "from": "g_hien",
+   "to": "m_ta",
+   "type": "bolt",
+   "chapter_opens": 3,
+   "bolt_from": "m_ta",
+   "lock": "Then trong",
+   "sealed_by": "ring5",
+   "unsealed_by": "powder_done",
+   "id": "L27"
+  },
+  {
+   "from": "g_hien_e",
+   "to": "m_huu",
+   "type": "bolt",
+   "chapter_opens": 4,
+   "bolt_from": "m_huu",
+   "lock": "Then trong",
+   "sealed_by": "ring5",
+   "unsealed_by": "powder_done",
+   "id": "L28"
+  },
+  {
+   "from": "g_hien_m",
+   "to": "m_giua",
+   "type": "lock",
+   "chapter_opens": 5,
+   "lock": "Chìa Trung Đường",
+   "sealed_by": "ring5",
+   "unsealed_by": "powder_done",
+   "requires": [
+    "Chìa Trung Đường"
+   ],
+   "id": "L29"
+  },
+  {
+   "from": "m_w",
+   "to": "m_ta",
+   "type": "bolt",
+   "chapter_opens": 3,
+   "bolt_from": "m_ta",
+   "lock": "Then vách",
+   "at": 0.8,
+   "sealed_by": "ring5",
+   "unsealed_by": "powder_done",
+   "id": "L30"
+  },
+  {
+   "from": "m_ta",
+   "to": "m_giua",
+   "type": "lock",
+   "chapter_opens": 5,
+   "lock": "Bùa + then",
+   "at": 0.2,
+   "sealed_by": "ring5",
+   "unsealed_by": "powder_done",
+   "requires": [
+    "ring3",
+    "Chìa Trung Đường"
+   ],
+   "id": "L31"
+  },
+  {
+   "from": "m_giua",
+   "to": "m_huu",
+   "type": "lock",
+   "chapter_opens": 5,
+   "lock": "Then phía Hữu",
+   "at": 0.8,
+   "sealed_by": "ring5",
+   "unsealed_by": "powder_done",
+   "requires": [
+    "ring4",
+    "Chìa Trung Đường"
+   ],
+   "id": "L32"
+  },
+  {
+   "from": "m_huu",
+   "to": "m_dong",
+   "type": "bolt",
+   "chapter_opens": 4,
+   "bolt_from": "m_huu",
+   "lock": "Then vách",
+   "at": 0.2,
+   "sealed_by": "ring5",
+   "unsealed_by": "powder_done",
+   "id": "L33"
+  },
+  {
+   "from": "g_kyard",
+   "to": "m_w",
+   "type": "door",
+   "chapter_opens": 1,
+   "at": 0.85,
+   "requires": [
+    "thiencan"
+   ],
+   "id": "L34"
+  },
+  {
+   "from": "m_w",
+   "to": "b_w",
+   "type": "door",
+   "chapter_opens": 1,
+   "at": 0.15,
+   "requires": [
+    "thiencan"
+   ],
+   "id": "L35"
+  },
+  {
+   "from": "m_ta",
+   "to": "b_ta",
+   "type": "door",
+   "chapter_opens": 0,
+   "at": 0.8,
+   "id": "L36"
+  },
+  {
+   "from": "m_giua",
+   "to": "b_giua",
+   "type": "lock",
+   "chapter_opens": 5,
+   "at": 0.15,
+   "lock": "Cửa niêm, chìa Trung Đường",
+   "requires": [
+    "Chìa Trung Đường"
+   ],
+   "id": "L37"
+  },
+  {
+   "from": "m_huu",
+   "to": "b_huu",
+   "type": "door",
+   "chapter_opens": 0,
+   "at": 0.8,
+   "id": "L38"
+  },
+  {
+   "from": "m_dong",
+   "to": "b_dong",
+   "type": "door",
+   "chapter_opens": 0,
+   "at": 0.2,
+   "id": "L39"
+  },
+  {
+   "from": "b_w",
+   "to": "g_back_w",
+   "type": "door",
+   "chapter_opens": 1,
+   "at": 0.8,
+   "requires": [
+    "ring1"
+   ],
+   "id": "L40"
+  },
+  {
+   "from": "b_ta",
+   "to": "g_back_w",
+   "type": "door",
+   "chapter_opens": 3,
+   "at": 0.2,
+   "lock": "Then gỗ mục, nhả khi thắp vòng 2",
+   "requires": [
+    "ring2"
+   ],
+   "id": "L41"
+  },
+  {
+   "from": "b_giua",
+   "to": "g_back_m",
+   "type": "door",
+   "chapter_opens": 4,
+   "at": 0.8,
+   "requires": [
+    "ring3"
+   ],
+   "id": "L42"
+  },
+  {
+   "from": "b_huu",
+   "to": "g_back_e",
+   "type": "door",
+   "chapter_opens": 4,
+   "at": 0.2,
+   "requires": [
+    "ring3"
+   ],
+   "id": "L43"
+  },
+  {
+   "from": "b_dong",
+   "to": "g_back_e",
+   "type": "bolt",
+   "chapter_opens": 2,
+   "bolt_from": "b_dong",
+   "at": 0.8,
+   "lock": "Then trong",
+   "id": "L44"
+  },
+  {
+   "from": "b_dong",
+   "to": "g_alleyE",
+   "type": "door",
+   "chapter_opens": 3,
+   "requires": [
+    "ring2"
+   ],
+   "id": "L45"
+  },
+  {
+   "from": "b_ta",
+   "to": "b_giua",
+   "type": "hatch",
+   "chapter_opens": 5,
+   "lock": "Vách xoay",
+   "at": 0.8,
+   "requires": [
+    "ring4"
+   ],
+   "id": "L46"
+  },
+  {
+   "from": "g_back_w",
+   "to": "g_rear",
+   "type": "arch",
+   "chapter_opens": 0,
+   "at": 0.5,
+   "id": "L47"
+  },
+  {
+   "from": "g_back_e",
+   "to": "g_rear",
+   "type": "gate",
+   "chapter_opens": 1,
+   "requires": [
+    "ring1"
+   ],
+   "id": "L48"
+  },
+  {
+   "from": "g_back_w",
+   "to": "g_herb",
+   "type": "arch",
+   "chapter_opens": 0,
+   "at": 0.2,
+   "id": "L49"
+  },
+  {
+   "from": "g_back_m",
+   "to": "g_back_e",
+   "type": "gate",
+   "chapter_opens": 3,
+   "lock": "Then cổng hậu",
+   "requires": [
+    "ring3"
+   ],
+   "id": "L50"
+  },
+  {
+   "from": "g_rear",
+   "to": "g_herb",
+   "type": "arch",
+   "chapter_opens": 0,
+   "at": 0.8,
+   "id": "L51"
+  },
+  {
+   "from": "g_rear",
+   "to": "g_shrine",
+   "type": "door",
+   "chapter_opens": 5,
+   "at": 0.8,
+   "lock": "Then Từ Đường, nhả khi mở Huyệt",
+   "requires": [
+    "hatch_open"
+   ],
+   "id": "L52"
+  },
+  {
+   "from": "g_herb",
+   "to": "g_dry",
+   "type": "door",
+   "chapter_opens": 0,
+   "at": 0.8,
+   "id": "L53"
+  },
+  {
+   "from": "g_dry",
+   "to": "g_shrine",
+   "type": "door",
+   "chapter_opens": 5,
+   "at": 0.2,
+   "lock": "Then Từ Đường, nhả khi mở Huyệt",
+   "requires": [
+    "hatch_open"
+   ],
+   "id": "L54"
+  },
+  {
+   "from": "g_shrine",
+   "to": "g_grave",
+   "type": "door",
+   "chapter_opens": 5,
+   "at": 0.8,
+   "lock": "Then Từ Đường, nhả khi mở Huyệt",
+   "requires": [
+    "hatch_open"
+   ],
+   "id": "L55"
+  },
+  {
+   "from": "g_rear",
+   "to": "g_grave",
+   "type": "gate",
+   "chapter_opens": 3,
+   "at": 0.5,
+   "requires": [
+    "ring3"
+   ],
+   "id": "L56"
+  },
+  {
+   "from": "g_rear",
+   "to": "g_dye",
+   "type": "door",
+   "chapter_opens": 0,
+   "at": 0.2,
+   "id": "L57"
+  },
+  {
+   "from": "g_dye",
+   "to": "g_back_e",
+   "type": "door",
+   "chapter_opens": 0,
+   "at": 0.8,
+   "id": "L58"
+  },
+  {
+   "from": "g_grave",
+   "to": "g_alleyE",
+   "type": "arch",
+   "chapter_opens": 0,
+   "at": 0.8,
+   "id": "L59"
+  },
+  {
+   "from": "g_alleyE",
+   "to": "g_back_e",
+   "type": "gate",
+   "chapter_opens": 2,
+   "requires": [
+    "ring2"
+   ],
+   "id": "L60"
+  },
+  {
+   "from": "g_alleyE",
+   "to": "g_hien_e",
+   "type": "gate",
+   "chapter_opens": 4,
+   "requires": [
+    "ring3"
+   ],
+   "id": "L61"
+  },
+  {
+   "from": "g_alleyE",
+   "to": "g_ecourt",
+   "type": "gate",
+   "chapter_opens": 4,
+   "requires": [
+    "ring3"
+   ],
+   "id": "L62"
+  },
+  {
+   "from": "g_alleyE",
+   "to": "g_servant",
+   "type": "door",
+   "chapter_opens": 4,
+   "at": 0.8,
+   "requires": [
+    "ring3"
+   ],
+   "id": "L63"
+  },
+  {
+   "from": "g_ecourt",
+   "to": "g_servant",
+   "type": "arch",
+   "chapter_opens": 0,
+   "at": 0.2,
+   "id": "L64"
+  },
+  {
+   "from": "g_servant",
+   "to": "g_punish",
+   "type": "door",
+   "chapter_opens": 0,
+   "at": 0.8,
+   "id": "L65"
+  },
+  {
+   "from": "g_punish",
+   "to": "g_alleyE",
+   "type": "door",
+   "chapter_opens": 4,
+   "at": 0.8,
+   "requires": [
+    "ring3"
+   ],
+   "id": "L66"
+  },
+  {
+   "from": "g_bamboo",
+   "to": "g_punish",
+   "type": "arch",
+   "chapter_opens": 4,
+   "note": "Rào tre sập sau vòng 3",
+   "requires": [
+    "ring3"
+   ],
+   "id": "L67"
+  },
+  {
+   "from": "g_stable",
+   "to": "a_straw",
+   "type": "ladder",
+   "chapter_opens": 0,
+   "id": "L68"
+  },
+  {
+   "from": "a_straw",
+   "to": "g_pomelo",
+   "type": "drop",
+   "chapter_opens": 0,
+   "oneway": true,
+   "id": "L69"
+  },
+  {
+   "from": "g_granary",
+   "to": "a_granary",
+   "type": "ladder",
+   "chapter_opens": 0,
+   "id": "L70"
+  },
+  {
+   "from": "a_granary",
+   "to": "g_mill",
+   "type": "drop",
+   "chapter_opens": 0,
+   "oneway": true,
+   "id": "L71"
+  },
+  {
+   "from": "m_dong",
+   "to": "a_loft",
+   "type": "ladder",
+   "chapter_opens": 0,
+   "id": "L72"
+  },
+  {
+   "from": "a_loft",
+   "to": "a_dowry",
+   "type": "arch",
+   "chapter_opens": 0,
+   "at": 0.8,
+   "id": "L73"
+  },
+  {
+   "from": "a_dowry",
+   "to": "a_bridge",
+   "type": "arch",
+   "chapter_opens": 0,
+   "id": "L74"
+  },
+  {
+   "from": "a_bridge",
+   "to": "a_dye",
+   "type": "arch",
+   "chapter_opens": 0,
+   "id": "L75"
+  },
+  {
+   "from": "g_dye",
+   "to": "a_dye",
+   "type": "ladder",
+   "chapter_opens": 0,
+   "id": "L76"
+  },
+  {
+   "from": "g_dry",
+   "to": "a_herb",
+   "type": "ladder",
+   "chapter_opens": 0,
+   "id": "L77"
+  },
+  {
+   "from": "a_herb",
+   "to": "g_herb",
+   "type": "drop",
+   "chapter_opens": 0,
+   "oneway": true,
+   "id": "L78"
+  },
+  {
+   "from": "m_huu",
+   "to": "a_r_huu",
+   "type": "ladder",
+   "chapter_opens": 4,
+   "lock": "Thang hạ khi thắp vòng 4",
+   "requires": [
+    "ring4"
+   ],
+   "id": "L79"
+  },
+  {
+   "from": "a_r_huu",
+   "to": "a_r_giua",
+   "type": "beam",
+   "chapter_opens": 0,
+   "at": 0.8,
+   "id": "L80"
+  },
+  {
+   "from": "a_r_giua",
+   "to": "a_r_ta",
+   "type": "beam",
+   "chapter_opens": 0,
+   "at": 0.2,
+   "id": "L81"
+  },
+  {
+   "from": "a_r_ta",
+   "to": "a_r_w",
+   "type": "beam",
+   "chapter_opens": 0,
+   "at": 0.8,
+   "id": "L82"
+  },
+  {
+   "from": "a_back",
+   "to": "a_r_huu",
+   "type": "beam",
+   "chapter_opens": 0,
+   "id": "L83"
+  },
+  {
+   "from": "a_back",
+   "to": "a_r_giua",
+   "type": "beam",
+   "chapter_opens": 0,
+   "id": "L84"
+  },
+  {
+   "from": "a_back",
+   "to": "a_r_ta",
+   "type": "beam",
+   "chapter_opens": 0,
+   "id": "L85"
+  },
+  {
+   "from": "a_back",
+   "to": "a_r_w",
+   "type": "beam",
+   "chapter_opens": 0,
+   "id": "L86"
+  },
+  {
+   "from": "a_r_ta",
+   "to": "m_ta",
+   "type": "rope",
+   "chapter_opens": 4,
+   "note": "Thả thang dây từ trên; sau đó đi hai chiều",
+   "requires": [
+    "rope_down"
+   ],
+   "id": "L87"
+  },
+  {
+   "from": "a_r_w",
+   "to": "g_kyard",
+   "type": "drop",
+   "chapter_opens": 0,
+   "oneway": true,
+   "id": "L88"
+  },
+  {
+   "from": "a_r_huu",
+   "to": "a_loft",
+   "type": "hatch",
+   "chapter_opens": 4,
+   "lock": "Ván đầu hồi",
+   "requires": [
+    "ring4"
+   ],
+   "id": "L89"
+  },
+  {
+   "from": "m_w",
+   "to": "u_kcellar",
+   "type": "trapdoor",
+   "chapter_opens": 2,
+   "lock": "Chìa Hầm Bếp",
+   "requires": [
+    "Chìa Hầm Bếp"
+   ],
+   "id": "L90"
+  },
+  {
+   "from": "u_kcellar",
+   "to": "u_rice",
+   "type": "door",
+   "chapter_opens": 0,
+   "at": 0.2,
+   "id": "L91"
+  },
+  {
+   "from": "u_rice",
+   "to": "u_jar",
+   "type": "door",
+   "chapter_opens": 0,
+   "at": 0.8,
+   "id": "L92"
+  },
+  {
+   "from": "u_jar",
+   "to": "u_drain_a",
+   "type": "arch",
+   "chapter_opens": 0,
+   "id": "L93"
+  },
+  {
+   "from": "u_drain_a",
+   "to": "u_drain_b",
+   "type": "arch",
+   "chapter_opens": 0,
+   "id": "L94"
+  },
+  {
+   "from": "u_drain_b",
+   "to": "u_kcellar",
+   "type": "arch",
+   "chapter_opens": 0,
+   "id": "L95"
+  },
+  {
+   "from": "u_jar",
+   "to": "g_jars",
+   "type": "ladder",
+   "chapter_opens": 0,
+   "oneway": true,
+   "note": "Nắp chỉ đẩy được từ dưới lên",
+   "id": "L96"
+  },
+  {
+   "from": "u_kcellar",
+   "to": "u_rootw",
+   "type": "door",
+   "chapter_opens": 5,
+   "lock": "Rễ chắn, rút khi mở Huyệt",
+   "requires": [
+    "hatch_open"
+   ],
+   "id": "L97"
+  },
+  {
+   "from": "u_rootw",
+   "to": "u_tomb",
+   "type": "door",
+   "chapter_opens": 0,
+   "at": 0.8,
+   "id": "L98"
+  },
+  {
+   "from": "m_giua",
+   "to": "u_tomb",
+   "type": "trapdoor",
+   "chapter_opens": 5,
+   "lock": "Bốn chốt âm dương",
+   "requires": [
+    "hatch_open"
+   ],
+   "id": "L99"
+  },
+  {
+   "from": "u_tomb",
+   "to": "u_roote",
+   "type": "door",
+   "chapter_opens": 0,
+   "at": 0.2,
+   "id": "L100"
+  },
+  {
+   "from": "u_roote",
+   "to": "m_huu",
+   "type": "ladder",
+   "chapter_opens": 5,
+   "lock": "Ván sàn lỏng",
+   "requires": [
+    "hatch_open"
+   ],
+   "id": "L101"
+  },
+  {
+   "from": "u_tomb",
+   "to": "u_north",
+   "type": "arch",
+   "chapter_opens": 0,
+   "id": "L102"
+  },
+  {
+   "from": "u_north",
+   "to": "u_crypt",
+   "type": "door",
+   "chapter_opens": 0,
+   "id": "L103"
+  },
+  {
+   "from": "u_crypt",
+   "to": "g_shrine",
+   "type": "ladder",
+   "chapter_opens": 5,
+   "lock": "Phiến đá, bật khi mở Huyệt",
+   "requires": [
+    "hatch_open"
+   ],
+   "id": "L104"
+  },
+  {
+   "from": "u_tomb",
+   "to": "u_well",
+   "type": "arch",
+   "chapter_opens": 0,
+   "id": "L105"
+  },
+  {
+   "from": "u_well",
+   "to": "g_yard",
+   "type": "ladder",
+   "chapter_opens": 5,
+   "lock": "Lưới sắt đáy giếng, bung khi mở Huyệt",
+   "requires": [
+    "hatch_open"
+   ],
+   "id": "L106"
+  }
+ ],
+ "steps": [
+  {
+   "id": "letter",
+   "chapter": 0,
+   "room": "g_yard",
+   "action": "Mở thư chú Khải trên bàn cúng",
+   "reason": "Đặt giếng và bàn cúng làm mốc đầu tiên",
+   "gives": [
+    "Thư chú Khải",
+    "Ảnh cha",
+    "Bảng Thiên Can"
+   ]
+  },
+  {
+   "id": "lantern",
+   "chapter": 0,
+   "room": "g_tank",
+   "action": "Nhặt đèn bão và diêm cạnh bể mưa",
+   "reason": "Rời hub một nhánh ngắn để học đi và soi đèn",
+   "gives": [
+    "Đèn bão"
+   ]
+  },
+  {
+   "id": "fuel",
+   "chapter": 0,
+   "room": "a_straw",
+   "action": "Leo gác rơm lấy dầu và kìm",
+   "reason": "Lần đổi tầng đầu tiên; nhìn xuống thấy thùng dưới gốc bưởi",
+   "needs": [
+    "Đèn bão"
+   ],
+   "gives": [
+    "Dầu",
+    "Kìm"
+   ]
+  },
+  {
+   "id": "bamboo_listen",
+   "chapter": 0,
+   "room": "g_bamboo",
+   "action": "Nhảy xuống vườn bưởi, lần theo tiếng mõ vào lũy tre",
+   "reason": "Dạy định hướng bằng âm thanh; thấy lối đông bị rào"
+  },
+  {
+   "id": "bamboo",
+   "chapter": 0,
+   "room": "g_pomelo",
+   "action": "Cạy thùng gỗ đinh lấy thanh tre",
+   "reason": "Manh mối 1 của khóa Thiên Can",
+   "needs": [
+    "Kìm"
+   ],
+   "gives": [
+    "Thanh tre"
+   ]
+  },
+  {
+   "id": "lock",
+   "chapter": 0,
+   "room": "g_hien",
+   "action": "Mở khóa Thiên Can ở cửa Chái Tây",
+   "reason": "Vào nhà; cổng bị xích",
+   "needs": [
+    "Thanh tre",
+    "Bảng Thiên Can"
+   ],
+   "sets": [
+    "thiencan"
+   ]
+  },
+  {
+   "id": "jars",
+   "chapter": 1,
+   "room": "m_w",
+   "action": "Đếm nút lạt ba vại cà và vạch cào",
+   "reason": "Làm quen gian bếp - hub phía tây"
+  },
+  {
+   "id": "chest",
+   "chapter": 1,
+   "room": "m_w",
+   "action": "Mở rương mây 3-5-2 lấy xà beng gãy",
+   "reason": "Thấy đòn không đủ dài, phải đi tìm quai",
+   "gives": [
+    "Xà beng gãy"
+   ]
+  },
+  {
+   "id": "cord",
+   "chapter": 1,
+   "room": "a_granary",
+   "action": "Qua sân bếp vào kho thóc, leo gác gỡ cuộn thừng",
+   "reason": "Đổi tầng; đường ra là nhảy xuống nhà xay, không quay lại được",
+   "gives": [
+    "Cuộn thừng"
+   ]
+  },
+  {
+   "id": "loop_back",
+   "chapter": 1,
+   "room": "g_pig",
+   "action": "Từ nhà xay vòng qua chuồng lợn, bờ ao, bể mưa về nhà",
+   "reason": "Lộ toàn bộ rìa tây; học rằng có đường vòng"
+  },
+  {
+   "id": "pry",
+   "chapter": 1,
+   "room": "b_w",
+   "action": "Cạy 5 đinh mới trên chum ở Buồng Thóc Nếp",
+   "reason": "Lấy trâm và băng 1",
+   "needs": [
+    "Xà beng gãy",
+    "Cuộn thừng"
+   ],
+   "gives": [
+    "Trâm gỗ của Mận",
+    "Băng 1"
+   ]
+  },
+  {
+   "id": "man",
+   "chapter": 1,
+   "room": "b_w",
+   "action": "Thắp hương trước trâm, nhập hồn Mận",
+   "reason": "Ký ức bắt đầu cạnh chum",
+   "needs": [
+    "Trâm gỗ của Mận"
+   ]
+  },
+  {
+   "id": "sneak",
+   "chapter": 1,
+   "room": "g_feast",
+   "action": "Mận lách lão quản gia qua gian bếp và sân bếp vào Bếp Cỗ",
+   "reason": "Đoạn đuổi có hai lối: gian bếp hoặc kho thóc"
+  },
+  {
+   "id": "slit",
+   "chapter": 1,
+   "room": "g_feast",
+   "action": "Nhìn qua khe vách thấy tay áo Mợ Hai; xem sơ đồ ngũ hành",
+   "reason": "Manh mối 2 cho năm bát gạo"
+  },
+  {
+   "id": "rice",
+   "chapter": 1,
+   "room": "m_w",
+   "action": "Rải gạo lên ban Táo theo thứ tự",
+   "reason": "Trở lại gian bếp sau ký ức"
+  },
+  {
+   "id": "ring1",
+   "chapter": 1,
+   "room": "m_w",
+   "action": "Thắp vòng nến 1",
+   "reason": "Mở then Ngõ Hậu, cổng vườn cau",
+   "needs": [
+    "Băng 1"
+   ],
+   "sets": [
+    "ring1"
+   ]
+  },
+  {
+   "id": "attic_way",
+   "chapter": 2,
+   "room": "a_dye",
+   "action": "Qua Buồng Thóc, Ngõ Hậu, Sân Sau vào Nhà Nhuộm, leo gác phơi",
+   "reason": "Đường vòng bắc dẫn sang phía đông bằng tầng gác",
+   "needs": [
+    "Đèn bão"
+   ]
+  },
+  {
+   "id": "mirror",
+   "chapter": 2,
+   "room": "m_dong",
+   "action": "Qua cầu gác, xuống Gian Chái Đông nhặt gương đồng",
+   "reason": "Lần đầu gặp oán hồn Lụa",
+   "gives": [
+    "Gương đồng"
+   ]
+  },
+  {
+   "id": "secret",
+   "chapter": 2,
+   "room": "m_dong",
+   "action": "Tách lưng gương lấy mật thư",
+   "reason": "Nhánh tùy chọn",
+   "needs": [
+    "Gương đồng"
+   ],
+   "gives": [
+    "Mật thư"
+   ],
+   "optional": true
+  },
+  {
+   "id": "butterfly",
+   "chapter": 2,
+   "room": "a_loft",
+   "action": "Soi hòm hồi môn, gỡ chìa con bướm",
+   "reason": "Leo lại lên gác xép",
+   "needs": [
+    "Gương đồng"
+   ],
+   "gives": [
+    "Chìa con bướm"
+   ]
+  },
+  {
+   "id": "portrait",
+   "chapter": 2,
+   "room": "m_dong",
+   "action": "Vén tranh tố nữ xem bài vị Lụa",
+   "reason": "Manh mối ngày sinh"
+  },
+  {
+   "id": "box",
+   "chapter": 2,
+   "room": "b_dong",
+   "action": "Mở hộp trang điểm trong Buồng Cưới Trong",
+   "reason": "Lấy chìa hầm và băng 2; mở then ra Ngõ Hậu Đông",
+   "needs": [
+    "Chìa con bướm"
+   ],
+   "gives": [
+    "Chìa Hầm Bếp",
+    "Băng 2"
+   ]
+  },
+  {
+   "id": "visitor",
+   "chapter": 2,
+   "room": "m_dong",
+   "action": "Khải nói qua cửa Hiên Đông",
+   "reason": "Hiên Đông bị mái sập cắt rời, không phải đường về"
+  },
+  {
+   "id": "trap",
+   "chapter": 2,
+   "room": "u_kcellar",
+   "action": "Vòng về tây, mở cửa sập dưới Gian Bếp",
+   "reason": "Hiên đứt nên phải đi ngõ sau và sân sau, rồi xuống hầm",
+   "needs": [
+    "Chìa Hầm Bếp"
+   ]
+  },
+  {
+   "id": "page1",
+   "chapter": 2,
+   "room": "u_kcellar",
+   "action": "Mở hốc sau giá tre lấy trang sổ 1",
+   "reason": "Tùy chọn",
+   "gives": [
+    "Trang sổ 1"
+   ],
+   "optional": true
+  },
+  {
+   "id": "red",
+   "chapter": 2,
+   "room": "u_rice",
+   "action": "Vớt cuộn chỉ chu sa trong Hầm Thóc",
+   "reason": "Đi sâu vào mạng hầm",
+   "gives": [
+    "Chỉ đỏ"
+   ]
+  },
+  {
+   "id": "climb",
+   "chapter": 2,
+   "room": "g_jars",
+   "action": "Ngoi lên Sân Vại Tương",
+   "reason": "Lối ra khác lối vào; thoát đôi chân Lụa"
+  },
+  {
+   "id": "weave",
+   "chapter": 2,
+   "room": "m_dong",
+   "action": "Về Chái Đông, luồn chỉ dệt chữ Oan",
+   "reason": "Quãng về qua Bếp Cỗ, Ngõ Tây, Sân Sau, Ngõ Hậu",
+   "needs": [
+    "Chỉ đỏ",
+    "Gương đồng"
+   ]
+  },
+  {
+   "id": "ring2",
+   "chapter": 2,
+   "room": "m_dong",
+   "action": "Thắp vòng nến 2",
+   "reason": "Mở cửa Buồng Sách Thuốc và Ngõ Đông",
+   "needs": [
+    "Băng 2"
+   ],
+   "sets": [
+    "ring2"
+   ]
+  },
+  {
+   "id": "cabinet",
+   "chapter": 3,
+   "room": "m_ta",
+   "action": "Qua Buồng Sách Thuốc vào Gian Tả, mở tủ chè",
+   "reason": "Then trong mở: lối tắt ra hiên và sang bếp",
+   "gives": [
+    "Thư ông nội dở"
+   ]
+  },
+  {
+   "id": "can",
+   "chapter": 3,
+   "room": "m_ta",
+   "action": "Dâng hương trước cân tiểu ly, nhập hồn Đồ Cẩn",
+   "reason": "Bắt đầu ký ức"
+  },
+  {
+   "id": "pulse",
+   "chapter": 3,
+   "room": "b_ta",
+   "action": "Bắt mạch cho Lụa",
+   "reason": "Nhận ra bị đầu độc"
+  },
+  {
+   "id": "ink",
+   "chapter": 3,
+   "room": "b_ta",
+   "action": "Giấu toa dưới nghiên",
+   "reason": "Để hiện tại có toa"
+  },
+  {
+   "id": "recipe",
+   "chapter": 3,
+   "room": "b_ta",
+   "action": "Nâng nghiên lấy toa Ngũ Vị",
+   "reason": "Đơn thuốc 5 vị",
+   "gives": [
+    "Toa thuốc"
+   ]
+  },
+  {
+   "id": "herbbook",
+   "chapter": 3,
+   "room": "a_herb",
+   "action": "Sang Nhà Phơi, leo Gác Thuốc xem sách vẽ vị",
+   "reason": "Đổi tầng; nhảy xuống vườn thuốc",
+   "needs": [
+    "Toa thuốc"
+   ],
+   "gives": [
+    "Sách vẽ vị"
+   ]
+  },
+  {
+   "id": "herb",
+   "chapter": 3,
+   "room": "g_herb",
+   "action": "Hái Sinh địa trong Vườn Thuốc",
+   "reason": "Vị thứ năm; vườn có hai lối thoát",
+   "needs": [
+    "Sách vẽ vị"
+   ],
+   "gives": [
+    "Sinh địa"
+   ]
+  },
+  {
+   "id": "drawers",
+   "chapter": 3,
+   "room": "m_ta",
+   "action": "Mở năm ngăn thuốc đúng",
+   "reason": "Về gian thuốc",
+   "needs": [
+    "Toa thuốc"
+   ]
+  },
+  {
+   "id": "weigh",
+   "chapter": 3,
+   "room": "m_ta",
+   "action": "Cân Ngũ Vị",
+   "reason": "Đố chính",
+   "needs": [
+    "Sinh địa"
+   ]
+  },
+  {
+   "id": "extra",
+   "chapter": 3,
+   "room": "m_ta",
+   "action": "Cân dư một gói",
+   "reason": "Tùy chọn",
+   "gives": [
+    "Gói thuốc dư"
+   ],
+   "optional": true
+  },
+  {
+   "id": "mix",
+   "chapter": 3,
+   "room": "m_ta",
+   "action": "Giã thuốc; tiếng chày kéo Minh về ký ức Đồ Cẩn (1906)",
+   "reason": "Trong ký ức, Thầy Bảy đến: đuổi vòng sập gụ, buồng sách, vườn thuốc; hết ký ức thì tỉnh lại bên cối"
+  },
+  {
+   "id": "ring3",
+   "chapter": 3,
+   "room": "m_ta",
+   "action": "Xin keo, thắp vòng nến 3; nghe băng 3",
+   "reason": "Bùa cháy: mở Cổng Hậu, Ngõ Đông, Vườn Mộ",
+   "gives": [
+    "Băng 3"
+   ],
+   "sets": [
+    "ring3"
+   ]
+  },
+  {
+   "id": "stands",
+   "chapter": 4,
+   "room": "g_punish",
+   "action": "Qua Sân Sau, Ngõ Hậu Đông, Ngõ Đông tới Buồng Phạt lấy 5 chân nến",
+   "reason": "Khu gia nhân mới mở; nhiều chỗ nấp",
+   "gives": [
+    "Chân nến"
+   ]
+  },
+  {
+   "id": "tape4",
+   "chapter": 4,
+   "room": "m_huu",
+   "action": "Vào Gian Hữu qua Buồng Xích, lấy băng 4 trong ống tre",
+   "reason": "Gian giam chỉ vào được từ phía sau",
+   "gives": [
+    "Băng 4"
+   ]
+  },
+  {
+   "id": "carving",
+   "chapter": 4,
+   "room": "m_huu",
+   "action": "Nhặt mảnh gỗ khắc cạnh chân chõng",
+   "reason": "Tùy chọn",
+   "gives": [
+    "Mảnh khắc"
+   ],
+   "optional": true
+  },
+  {
+   "id": "chain",
+   "chapter": 4,
+   "room": "m_huu",
+   "action": "Thắp hương bên xích, nghiêng mảnh gương thấy bớt",
+   "reason": "Ký ức người bị xích"
+  },
+  {
+   "id": "screens",
+   "chapter": 4,
+   "room": "m_huu",
+   "action": "Đặt 5 nến, xoay 3 bình phong thành Hào và Tín",
+   "reason": "Đố bóng",
+   "needs": [
+    "Chân nến"
+   ]
+  },
+  {
+   "id": "ring4",
+   "chapter": 4,
+   "room": "m_huu",
+   "action": "Thắp vòng nến 4; thang hạ",
+   "reason": "Quỷ Trùng thoát",
+   "needs": [
+    "Băng 4"
+   ],
+   "sets": [
+    "ring4"
+   ]
+  },
+  {
+   "id": "rope",
+   "chapter": 4,
+   "room": "a_r_ta",
+   "action": "Lên gác mái, đi xà sang trên Gian Tả, thả thang dây",
+   "reason": "Tạo đường tắt xuống",
+   "sets": [
+    "rope_down"
+   ]
+  },
+  {
+   "id": "page2",
+   "chapter": 4,
+   "room": "a_r_w",
+   "action": "Dò nhánh xà phụ lấy trang sổ 2",
+   "reason": "Tùy chọn",
+   "gives": [
+    "Trang sổ 2"
+   ],
+   "optional": true
+  },
+  {
+   "id": "key",
+   "chapter": 4,
+   "room": "a_r_giua",
+   "action": "Lấy chìa Trung Đường và thư ông nội",
+   "reason": "Né Quỷ Trùng bằng hai dãy xà: xà chính và Sàn Xà Hậu",
+   "gives": [
+    "Chìa Trung Đường",
+    "Thư ông nội"
+   ]
+  },
+  {
+   "id": "reflection",
+   "chapter": 5,
+   "room": "g_yard",
+   "action": "Thả thang dây xuống Gian Tả, ra hiên, soi lại giếng cũ",
+   "reason": "Quay về mốc đầu với hiểu biết mới"
+  },
+  {
+   "id": "tablets",
+   "chapter": 5,
+   "room": "m_giua",
+   "action": "Mở cửa Trung Đường; đếm bài vị, đọc gia phả",
+   "reason": "Lần đầu vào Gian Thờ",
+   "needs": [
+    "Chìa Trung Đường"
+   ]
+  },
+  {
+   "id": "tape5",
+   "chapter": 5,
+   "room": "m_giua",
+   "action": "Nghe băng 5 trong hộc kín",
+   "reason": "Sự thật về cha",
+   "gives": [
+    "Băng 5"
+   ]
+  },
+  {
+   "id": "khai",
+   "chapter": 5,
+   "room": "m_giua",
+   "action": "Đối mặt chú Khải",
+   "reason": "Đặt cái giá"
+  },
+  {
+   "id": "hatch",
+   "chapter": 5,
+   "room": "m_giua",
+   "action": "Mở bốn chốt cửa sập Huyết Huyệt",
+   "reason": "Điểm không quay lại với vật tùy chọn",
+   "needs": [
+    "Băng 5"
+   ],
+   "sets": [
+    "hatch_open"
+   ]
+  },
+  {
+   "id": "page3",
+   "chapter": 5,
+   "room": "u_tomb",
+   "action": "Sờ hốc vách lấy trang sổ 3",
+   "reason": "Tùy chọn",
+   "gives": [
+    "Trang sổ 3"
+   ],
+   "optional": true
+  },
+  {
+   "id": "tablet",
+   "chapter": 5,
+   "room": "u_tomb",
+   "action": "Lấy bài vị trống, gõ trả lời trong quan tài",
+   "reason": "Ký ức Hào",
+   "gives": [
+    "Bài vị trống"
+   ]
+  },
+  {
+   "id": "chusa",
+   "chapter": 5,
+   "room": "g_shrine",
+   "action": "Theo Đường Hầm Bắc lên Từ Đường lấy mực chu sa",
+   "reason": "Đi tới rìa bắc; lối về qua mộ tổ hoặc nhà phơi",
+   "gives": [
+    "Mực chu sa"
+   ]
+  },
+  {
+   "id": "choice",
+   "chapter": 5,
+   "room": "m_giua",
+   "action": "Về hương án: viết tên Hào, đặt bài vị (hoặc chọn kết thúc khác)",
+   "reason": "Nơi chọn 1 trong 4",
+   "needs": [
+    "Bài vị trống",
+    "Mực chu sa"
+   ],
+   "sets": [
+    "tablet_placed"
+   ]
+  },
+  {
+   "id": "ring5",
+   "chapter": 5,
+   "room": "m_giua",
+   "action": "Thắp vòng nến 5: nhà khép cửa",
+   "reason": "Mọi cửa hiên và cửa vách gian đóng sập; mở màn Nghịch Trận",
+   "needs": [
+    "tablet_placed"
+   ],
+   "sets": [
+    "ring5"
+   ]
+  },
+  {
+   "id": "out5",
+   "chapter": 5,
+   "room": "m_giua",
+   "action": "Dập vòng 5",
+   "reason": "Bắt đầu chạy ngược"
+  },
+  {
+   "id": "out4",
+   "chapter": 5,
+   "room": "m_huu",
+   "action": "Dập vòng 4",
+   "reason": "Chui cửa sập xuống Huyệt, qua Hầm Rễ Đông, đội ván sàn lên Gian Hữu"
+  },
+  {
+   "id": "out3",
+   "chapter": 5,
+   "room": "m_ta",
+   "action": "Dập vòng 3",
+   "reason": "Lên mái đi xà, tụt thang dây xuống Gian Tả"
+  },
+  {
+   "id": "out2",
+   "chapter": 5,
+   "room": "m_dong",
+   "action": "Dập vòng 2",
+   "reason": "Leo lại thang dây, đi mái sang Gác Xép rồi xuống Chái Đông"
+  },
+  {
+   "id": "out1",
+   "chapter": 5,
+   "room": "m_w",
+   "action": "Dập vòng 1",
+   "reason": "Ngược mái về Gian Hữu, xuống hầm rễ băng ngang Huyệt, lên Gian Bếp"
+  },
+  {
+   "id": "powder",
+   "chapter": 5,
+   "room": "m_giua",
+   "action": "Rải thuốc quanh Cột Trấn",
+   "reason": "Phong ấn đảo, cửa mở lại",
+   "needs": [
+    "Đèn bão"
+   ],
+   "sets": [
+    "powder_done"
+   ]
+  },
+  {
+   "id": "dawn",
+   "chapter": 5,
+   "room": "g_gate",
+   "action": "Bước qua cổng lúc rạng đông",
+   "reason": "True Ending"
+  }
+ ],
+ "items": [
+  {
+   "id": "Thư chú Khải",
+   "room": "g_yard",
+   "chapter": 0,
+   "step": "letter",
+   "optional": false
+  },
+  {
+   "id": "Ảnh cha",
+   "room": "g_yard",
+   "chapter": 0,
+   "step": "letter",
+   "optional": false
+  },
+  {
+   "id": "Bảng Thiên Can",
+   "room": "g_yard",
+   "chapter": 0,
+   "step": "letter",
+   "optional": false
+  },
+  {
+   "id": "Đèn bão",
+   "room": "g_tank",
+   "chapter": 0,
+   "step": "lantern",
+   "optional": false
+  },
+  {
+   "id": "Dầu",
+   "room": "a_straw",
+   "chapter": 0,
+   "step": "fuel",
+   "optional": false
+  },
+  {
+   "id": "Kìm",
+   "room": "a_straw",
+   "chapter": 0,
+   "step": "fuel",
+   "optional": false
+  },
+  {
+   "id": "Thanh tre",
+   "room": "g_pomelo",
+   "chapter": 0,
+   "step": "bamboo",
+   "optional": false
+  },
+  {
+   "id": "Xà beng gãy",
+   "room": "m_w",
+   "chapter": 1,
+   "step": "chest",
+   "optional": false
+  },
+  {
+   "id": "Cuộn thừng",
+   "room": "a_granary",
+   "chapter": 1,
+   "step": "cord",
+   "optional": false
+  },
+  {
+   "id": "Trâm gỗ của Mận",
+   "room": "b_w",
+   "chapter": 1,
+   "step": "pry",
+   "optional": false
+  },
+  {
+   "id": "Băng 1",
+   "room": "b_w",
+   "chapter": 1,
+   "step": "pry",
+   "optional": false
+  },
+  {
+   "id": "Gương đồng",
+   "room": "m_dong",
+   "chapter": 2,
+   "step": "mirror",
+   "optional": false
+  },
+  {
+   "id": "Mật thư",
+   "room": "m_dong",
+   "chapter": 2,
+   "step": "secret",
+   "optional": true
+  },
+  {
+   "id": "Chìa con bướm",
+   "room": "a_loft",
+   "chapter": 2,
+   "step": "butterfly",
+   "optional": false
+  },
+  {
+   "id": "Chìa Hầm Bếp",
+   "room": "b_dong",
+   "chapter": 2,
+   "step": "box",
+   "optional": false
+  },
+  {
+   "id": "Băng 2",
+   "room": "b_dong",
+   "chapter": 2,
+   "step": "box",
+   "optional": false
+  },
+  {
+   "id": "Trang sổ 1",
+   "room": "u_kcellar",
+   "chapter": 2,
+   "step": "page1",
+   "optional": true
+  },
+  {
+   "id": "Chỉ đỏ",
+   "room": "u_rice",
+   "chapter": 2,
+   "step": "red",
+   "optional": false
+  },
+  {
+   "id": "Thư ông nội dở",
+   "room": "m_ta",
+   "chapter": 3,
+   "step": "cabinet",
+   "optional": false
+  },
+  {
+   "id": "Toa thuốc",
+   "room": "b_ta",
+   "chapter": 3,
+   "step": "recipe",
+   "optional": false
+  },
+  {
+   "id": "Sách vẽ vị",
+   "room": "a_herb",
+   "chapter": 3,
+   "step": "herbbook",
+   "optional": false
+  },
+  {
+   "id": "Sinh địa",
+   "room": "g_herb",
+   "chapter": 3,
+   "step": "herb",
+   "optional": false
+  },
+  {
+   "id": "Gói thuốc dư",
+   "room": "m_ta",
+   "chapter": 3,
+   "step": "extra",
+   "optional": true
+  },
+  {
+   "id": "Băng 3",
+   "room": "m_ta",
+   "chapter": 3,
+   "step": "ring3",
+   "optional": false
+  },
+  {
+   "id": "Chân nến",
+   "room": "g_punish",
+   "chapter": 4,
+   "step": "stands",
+   "optional": false
+  },
+  {
+   "id": "Băng 4",
+   "room": "m_huu",
+   "chapter": 4,
+   "step": "tape4",
+   "optional": false
+  },
+  {
+   "id": "Mảnh khắc",
+   "room": "m_huu",
+   "chapter": 4,
+   "step": "carving",
+   "optional": true
+  },
+  {
+   "id": "Trang sổ 2",
+   "room": "a_r_w",
+   "chapter": 4,
+   "step": "page2",
+   "optional": true
+  },
+  {
+   "id": "Chìa Trung Đường",
+   "room": "a_r_giua",
+   "chapter": 4,
+   "step": "key",
+   "optional": false
+  },
+  {
+   "id": "Thư ông nội",
+   "room": "a_r_giua",
+   "chapter": 4,
+   "step": "key",
+   "optional": false
+  },
+  {
+   "id": "Băng 5",
+   "room": "m_giua",
+   "chapter": 5,
+   "step": "tape5",
+   "optional": false
+  },
+  {
+   "id": "Trang sổ 3",
+   "room": "u_tomb",
+   "chapter": 5,
+   "step": "page3",
+   "optional": true
+  },
+  {
+   "id": "Bài vị trống",
+   "room": "u_tomb",
+   "chapter": 5,
+   "step": "tablet",
+   "optional": false
+  },
+  {
+   "id": "Mực chu sa",
+   "room": "g_shrine",
+   "chapter": 5,
+   "step": "chusa",
+   "optional": false
+  }
+ ],
+ "endings": [
+  {
+   "id": "menh_noi_menh",
+   "name": "Mệnh Nối Mệnh (thắp vòng 5 khi chưa đặt bài vị)",
+   "at_step": "choice",
+   "room": "m_giua",
+   "requires": []
+  },
+  {
+   "id": "hoa_thieu",
+   "name": "Hỏa Thiêu Âm Trạch (hất đèn)",
+   "at_step": "choice",
+   "room": "m_giua",
+   "requires": [
+    "Đèn bão"
+   ]
+  },
+  {
+   "id": "nghich_tran",
+   "name": "Nghịch Trận (True)",
+   "at_step": "choice",
+   "room": "m_giua",
+   "requires": [
+    "Trâm gỗ của Mận",
+    "Mật thư",
+    "Toa thuốc",
+    "Gói thuốc dư",
+    "Mảnh khắc",
+    "Bài vị trống",
+    "Mực chu sa",
+    "Băng 1",
+    "Băng 2",
+    "Băng 3",
+    "Băng 4",
+    "Băng 5"
+   ]
+  },
+  {
+   "id": "khe_uoc",
+   "name": "Ký Khế Ước Huyết Nhập (Mượn Xác)",
+   "at_step": "choice",
+   "room": "m_giua",
+   "requires": [
+    "Trang sổ 1",
+    "Trang sổ 2",
+    "Trang sổ 3"
+   ]
+  }
+ ],
+ "chases": [
+  {
+   "name": "Lão Quản Gia",
+   "step": "sneak",
+   "rooms": [
+    "m_w",
+    "g_kyard",
+    "g_feast"
+   ]
+  },
+  {
+   "name": "Oán hồn Lụa",
+   "step": "weave",
+   "rooms": [
+    "m_dong",
+    "b_dong",
+    "a_loft"
+   ]
+  },
+  {
+   "name": "Thầy Bảy (ký ức Đồ Cẩn 1906)",
+   "step": "mix",
+   "rooms": [
+    "m_ta",
+    "b_ta",
+    "g_herb"
+   ]
+  },
+  {
+   "name": "Quỷ Trùng trên mái",
+   "step": "key",
+   "rooms": [
+    "a_r_huu",
+    "a_r_giua",
+    "a_r_ta",
+    "a_r_w",
+    "a_back"
+   ]
+  },
+  {
+   "name": "Quỷ Trùng - dập 5",
+   "step": "out5",
+   "rooms": [
+    "m_giua",
+    "b_giua"
+   ]
+  },
+  {
+   "name": "Quỷ Trùng - dập 4",
+   "step": "out4",
+   "rooms": [
+    "m_huu",
+    "b_huu"
+   ]
+  },
+  {
+   "name": "Quỷ Trùng - dập 3",
+   "step": "out3",
+   "rooms": [
+    "m_ta",
+    "b_ta"
+   ]
+  },
+  {
+   "name": "Quỷ Trùng - dập 2",
+   "step": "out2",
+   "rooms": [
+    "m_dong",
+    "b_dong"
+   ]
+  },
+  {
+   "name": "Quỷ Trùng - dập 1",
+   "step": "out1",
+   "rooms": [
+    "m_w",
+    "b_w"
+   ]
+  }
+ ],
+ "hiding_spots": [
+  {
+   "room": "g_tank",
+   "spot": "sau bể vôi"
+  },
+  {
+   "room": "g_areca",
+   "spot": "gốc cau rậm"
+  },
+  {
+   "room": "g_pond",
+   "spot": "dưới cầu ao"
+  },
+  {
+   "room": "g_stable",
+   "spot": "máng cỏ"
+  },
+  {
+   "room": "g_pomelo",
+   "spot": "sau thùng gỗ"
+  },
+  {
+   "room": "g_bamboo",
+   "spot": "bụi tre đổ"
+  },
+  {
+   "room": "m_w",
+   "spot": "chum rỗng"
+  },
+  {
+   "room": "m_w",
+   "spot": "gầm chạn"
+  },
+  {
+   "room": "m_ta",
+   "spot": "gầm sập gụ"
+  },
+  {
+   "room": "m_ta",
+   "spot": "sau tủ chè"
+  },
+  {
+   "room": "m_giua",
+   "spot": "gầm hương án"
+  },
+  {
+   "room": "m_giua",
+   "spot": "sau hạc đồng"
+  },
+  {
+   "room": "m_huu",
+   "spot": "sau bình phong"
+  },
+  {
+   "room": "m_huu",
+   "spot": "gầm chõng"
+  },
+  {
+   "room": "m_dong",
+   "spot": "gầm giường"
+  },
+  {
+   "room": "m_dong",
+   "spot": "sau màn"
+  },
+  {
+   "room": "b_w",
+   "spot": "sau bồ nếp"
+  },
+  {
+   "room": "b_ta",
+   "spot": "sau giá sách"
+  },
+  {
+   "room": "b_giua",
+   "spot": "sau ngai thờ"
+  },
+  {
+   "room": "b_huu",
+   "spot": "dưới cùm gỗ"
+  },
+  {
+   "room": "b_dong",
+   "spot": "tủ áo cưới"
+  },
+  {
+   "room": "g_rear",
+   "spot": "gốc đa rỗng"
+  },
+  {
+   "room": "g_herb",
+   "spot": "giàn lá ngải"
+  },
+  {
+   "room": "g_dry",
+   "spot": "dưới giàn nong"
+  },
+  {
+   "room": "g_shrine",
+   "spot": "sau long đình"
+  },
+  {
+   "room": "g_grave",
+   "spot": "sau bia mộ"
+  },
+  {
+   "room": "g_dye",
+   "spot": "trong chum nhuộm cạn"
+  },
+  {
+   "room": "g_ecourt",
+   "spot": "sau cối đá"
+  },
+  {
+   "room": "g_servant",
+   "spot": "gầm phản"
+  },
+  {
+   "room": "g_servant",
+   "spot": "hòm quần áo"
+  },
+  {
+   "room": "g_punish",
+   "spot": "buồng củi"
+  },
+  {
+   "room": "g_kyard",
+   "spot": "sau giàn củi"
+  },
+  {
+   "room": "g_feast",
+   "spot": "gầm chõng bếp"
+  },
+  {
+   "room": "g_jars",
+   "spot": "giữa hàng vại"
+  },
+  {
+   "room": "g_granary",
+   "spot": "trong bồ thóc"
+  },
+  {
+   "room": "g_mill",
+   "spot": "sau cối xay"
+  },
+  {
+   "room": "g_pig",
+   "spot": "chuồng tối"
+  },
+  {
+   "room": "g_alleyW",
+   "spot": "hốc tường ngõ"
+  },
+  {
+   "room": "g_alleyE",
+   "spot": "cửa ngách bịt"
+  },
+  {
+   "room": "u_north",
+   "spot": "hốc đất sụt"
+  },
+  {
+   "room": "g_hien_e",
+   "spot": "sau đống ngói sập"
+  },
+  {
+   "room": "a_straw",
+   "spot": "trong đống rạ"
+  },
+  {
+   "room": "a_granary",
+   "spot": "sau bao thóc"
+  },
+  {
+   "room": "a_loft",
+   "spot": "trong hòm rỗng"
+  },
+  {
+   "room": "a_dye",
+   "spot": "sau vải phơi"
+  },
+  {
+   "room": "a_herb",
+   "spot": "sau bó thuốc"
+  },
+  {
+   "room": "a_r_w",
+   "spot": "góc rui tối"
+  },
+  {
+   "room": "a_r_giua",
+   "spot": "sau vì kèo"
+  },
+  {
+   "room": "u_kcellar",
+   "spot": "sau giá tre"
+  },
+  {
+   "room": "u_rice",
+   "spot": "sau chum gạo"
+  },
+  {
+   "room": "u_jar",
+   "spot": "trong vại vỡ"
+  },
+  {
+   "room": "u_tomb",
+   "spot": "sau quan tài"
+  },
+  {
+   "room": "u_roote",
+   "spot": "hốc rễ"
+  },
+  {
+   "room": "u_crypt",
+   "spot": "ngách tiểu sành"
+  }
+ ]
+}
