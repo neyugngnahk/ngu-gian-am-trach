@@ -113,7 +113,7 @@ Ba tầng: tầng ngầm (hầm, huyệt), mặt đất (sân, năm gian, buồn
 | Lõi năm gian (năm gian, hiên, buồng trong) | Mái nhà nhiều cột | Nóc mái Gian Thờ | Cột gõ ba tiếng |
 | Sau (ngõ hậu, sân sau, vườn thuốc, mộ) | Cây đa | Cây đa cụt | Chuông nhỏ trên cây |
 | Tây (sân bếp, sân vại, nhà xay, Ngõ Tây) | Cái kho | Mái Gác Kho Thóc | Cối xay tự quay |
-| Đông (Nhà Nhuộm, khu gia nhân, Ngõ Đông) | Sào vải | Sào vải chàm trên Gác Phơi | Mõ vọng từ lũy tre |
+| Đông (Nhà Nhuộm, khu gia nhân, Ngõ Đông) | Sào vải | Sào vải chàm trên Gác Phơi | Sào tre va nhau lách cách |
 
 **Trong game:** Minh có một cuốn sổ tay, đi qua phòng nào thì cậu tự vẽ phòng ấy vào, kèm hình nhớ của khu. Không có bản đồ cho sẵn. Ngõ Đông và Ngõ Tây rộng 3 m, có rào hoặc đống gạch xếp so le che tầm nhìn; hai ngõ hậu có máng xối đổ, chum vỡ, giàn củi sập.
 
@@ -260,7 +260,7 @@ Ba tầng: tầng ngầm (hầm, huyệt), mặt đất (sân, năm gian, buồn
 
 - **Phải làm:** hắt ánh đèn qua gương đồng vào hòm hồi môn, gỡ chìa con bướm; cầm theo túi kim chỉ.
 - **Chuyện:** của hồi môn còn nguyên dây buộc. Trên cùng là đôi áo trẻ sơ sinh may dở, kèm mảnh giấy “cho thằng cu, mẹ nó không còn”, và một túi kim chỉ thêu chữ “Tín”. Minh bỏ túi vào túi áo, chưa hiểu để làm gì.
-- **Gieo trước:** mũi khâu trên túi đi từ trái sang phải, ngược tay người thường: túi do người thuận tay trái tự khâu, và đường nào cũng kết mũi cuối từ bên trái. Đôi áo là may cho con của Tín, đứa bé mất mẹ.
+- **Gieo trước:** mũi khâu trên túi đi từ trái sang phải, ngược tay người thường: túi do người thuận tay trái tự khâu, và đường nào mũi kim cuối cũng đâm tới từ bên trái. Đôi áo là may cho con của Tín, đứa bé mất mẹ.
 - **Thoại:** MINH: “Cô ấy may áo cho con người khác. Con của ai?”
 
 ### m_dong — Gian Chái Đông, Buồng Thêu
@@ -317,7 +317,7 @@ Ba tầng: tầng ngầm (hầm, huyệt), mặt đất (sân, năm gian, buồn
 - **Cản trở:** Lụa đi giữa Buồng Thêu và buồng cưới; cô chỉ tiến khi không bị nhìn. Người chơi vừa phải giữ cô trong gương, vừa phải rời mắt để thao tác khung cửi.
 - **Chuyện:** chữ hiện đủ, thoi tự đưa thêm một nhịp, tiếng hát vọng rồi đứt: “Gương đồng soi bóng người ta / Áo ai nhuộm đỏ, hồn ai lìa cành.” Lụa đứng yên lần đầu tiên, được nhìn mà không lao tới. Cô cúi xuống tấm vải vừa dệt, đặt tay lên chữ “Oan”, và lần đầu người chơi thấy mặt cô: trẻ hơn Minh.
 
-**Câu đố: Khung cửi.** Trên khung có năm con thoi đã mắc chỉ đỏ, mỗi con ứng một hàng, người chơi bấm chọn kéo nó **từ trái** hoặc **từ phải**. Manh mối 1: gương đồng soi vào khung hiện năm dấu thoi của mẫu dệt cũ, nhưng hàng thứ năm đã sờn mất; mà gương thì lật ngược trái phải, nên thấy “phải” nghĩa là kéo từ trái. Manh mối 2: túi kim chỉ mang từ gác xép. Trên túi kim chỉ, mọi đường khâu đều kết mũi cuối từ bên trái. Vậy hàng cuối (hàng 5) kéo từ trái. **Lời giải:** trong gương thấy Phải, Trái, Trái, Phải, nên kéo Trái, Phải, Phải, Trái; hàng cuối kéo Trái. Mỗi hàng đúng thì một phần chữ hiện ra; sai một hàng thì sợi bung hết và Lụa đứng gần thêm một bước. Sổ tay ghi nghĩa chữ, không cần biết chữ Hán.
+**Câu đố: Khung cửi.** Trên khung có năm con thoi đã mắc chỉ đỏ, mỗi con ứng một hàng, người chơi bấm chọn kéo nó **từ trái** hoặc **từ phải**. Manh mối 1: gương đồng soi vào khung hiện năm dấu thoi của mẫu dệt cũ, nhưng hàng thứ năm đã sờn mất; mà gương thì lật ngược trái phải, nên thấy “phải” nghĩa là kéo từ trái. Manh mối 2: túi kim chỉ mang từ gác xép. Trên túi kim chỉ, đường khâu nào mũi kim cuối cũng đâm tới từ bên trái. Vậy con thoi cuối (hàng 5) cũng đưa từ bên trái, tức là kéo từ trái. **Lời giải:** trong gương thấy Phải, Trái, Trái, Phải, nên kéo Trái, Phải, Phải, Trái; hàng cuối kéo Trái. Mỗi hàng đúng thì một phần chữ hiện ra; sai một hàng thì sợi bung hết và Lụa đứng gần thêm một bước. Sổ tay ghi nghĩa chữ, không cần biết chữ Hán.
 
 **CẢNH LỚN, “Đúng câu trong băng”.** Ngay khi Lụa được minh oan, ba tiếng gõ ở cửa Hiên Đông.
 
@@ -465,7 +465,7 @@ Người chơi biết là bẫy mà chỉ còn một việc làm được: thắ
 - **Phải làm:** vượt xà khi Quỷ Trùng săn; trên đường quay về gỡ chìa Trung Đường và thư ông nội.
 - **CẢNH LỚN, “Trên đầu cả nhà”:** đi từ đông sang tây qua hai gác mái rồi quay lại, người chơi thấy các gian từ trên xuống. Ở gác này là dây xích Gian Hữu và bàn thờ Gian Thờ có bài vị “Đặng Công Tín” mà giờ cậu biết là đề cho một người sống. Quỷ Trùng bò dưới trần, đi theo đèn của cậu, áo huyết dụ lướt qua từng kẽ. Nó gõ móng trước khi phóng lên: ba nhanh, một chậm. Người chơi đã học luật này từ Chương 3 mà không biết. Tắt đèn thì nó mất dấu, nhưng cậu cũng không thấy xà.
 - **Cách dựng:** khe sàn đặt đúng trên các vật đã có; con quỷ chỉ cần thấy qua khe.
-- **CÚ LẬT 2, thư ông nội đặt cạnh chìa:** “Bố đã đứng dưới đó. Nó gọi bố. Bố đi. Ba mươi năm bố không ngủ được trọn một đêm. Bố đóng năm cây đinh để không ai khác nghe trước cháu. Năm cuộn này bố không nghe nổi. Cháu nghe hộ bố.” Thư dừng ở đó. Người chơi nhận ra nét chữ: nhãn dầu, nhãn băng.
+- **CÚ LẬT 2, thư ông nội đặt cạnh chìa:** “Ông đã đứng dưới đó. Nó gọi “Bố”. Ông đi. Ba mươi năm ông không ngủ được trọn một đêm. Ông đóng năm cây đinh để không ai khác nghe trước cháu. Năm cuộn này ông không nghe nổi. Cháu nghe hộ ông.” Thư dừng ở đó. Người chơi nhận ra nét chữ: nhãn dầu, nhãn băng.
 - **Tờ chép riêng, kẹp sau thư:** giấy dó ố vàng, mực cũ hơn thư nhiều, ông chép lại từ mảnh khắc, viết kiểu câu đố: “Muốn trả cho trọn: mắt người đã thấy, lời người đổi bát, tay người bốc thuốc, một thang để dành, gỗ cạnh xích.” Không ghi tên đồ vật nào. Sổ tay chỉ khoanh từng câu khi người chơi đã cầm món tương ứng; câu chưa khoanh là việc người chơi tự suy ra.
 - **Thoại:** MINH: “Ông đóng năm cây đinh để cháu phải tự cạy ra mà nghe.”
 
@@ -598,7 +598,7 @@ Vật tùy chọn còn nhặt lại được cho tới khi mở cửa sập.
 | Khóa Thiên Can | Hiên Tây | Thanh tre | Hình khắc và bảng Can | Nhâm – Giáp – Bính – Mậu |
 | Nắp chum | Buồng Thóc Nếp | Hai quai sắt | Rãnh dây trên xà | Làm tời bằng thừng |
 | Năm bát gạo | Gian Chái Tây - Bếp | Năm cử chỉ trong ký ức | Sơ đồ màu và vị | Đắng, ngọt, cay, mặn, chua |
-| Khung cửi | Gian Chái Đông - Buồng Thêu | Gương (lật ngược, mất hàng cuối) | Đường khâu trên túi kim chỉ kết mũi cuối từ bên trái | Trái, Phải, Phải, Trái, Trái |
+| Khung cửi | Gian Chái Đông - Buồng Thêu | Gương (lật ngược, mất hàng cuối) | Trên túi kim chỉ, mũi kim cuối đâm tới từ bên trái | Trái, Phải, Phải, Trái, Trái |
 | Sinh địa | Gác Thuốc | Sách vẽ | Trang lá ngón | Luống lá hoa thị, nhìn từ trên |
 | Toa Ngũ Vị | Gian Tả - Sắc Thuốc | Lời dặn liều | Tên lóng trong sách | 1, 2, 4, 3, 5 đồng cân |
 | Bình phong | Gian Hữu - Buồng Giam | Vệt sáp | Tên trong gia phả nháp | Bóng “HÀO”, “TÍN” |
