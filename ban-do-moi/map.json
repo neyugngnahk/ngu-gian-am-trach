@@ -432,7 +432,7 @@
    "depth": 8,
    "kind": "room",
    "zone": "dong",
-   "purpose": "Chum nhuộm huyết dụ; thang gác phơi",
+   "purpose": "Chum nhuộm nước đen thẫm; thang gác phơi",
    "landmark": "Vải đỏ treo",
    "blocked_m2": 11.5
   },
@@ -919,7 +919,10 @@
    "to": "g_tank",
    "type": "arch",
    "chapter_opens": 0,
-   "id": "L02"
+   "id": "L02",
+   "sealed_by": "Đèn bão",
+   "unsealed_by": "Kìm",
+   "note": "Giàn mướp đổ khi nhặt đèn; cắt dây bằng kìm thì thông lại"
   },
   {
    "from": "g_tank",
@@ -1114,9 +1117,9 @@
    "from": "g_hien_e",
    "to": "m_dong",
    "type": "bolt",
-   "chapter_opens": 2,
-   "bolt_from": "m_dong",
-   "lock": "Then trong",
+   "chapter_opens": 4,
+   "bolt_from": "g_hien_e",
+   "lock": "Chốt ngoài của chú Khải",
    "sealed_by": "ring5",
    "unsealed_by": "powder_done",
    "id": "L26"
@@ -1383,6 +1386,15 @@
    "id": "L50"
   },
   {
+   "from": "g_back_m",
+   "to": "g_back_w",
+   "type": "bolt",
+   "chapter_opens": 3,
+   "bolt_from": "g_back_m",
+   "lock": "Then giữa ngõ hậu",
+   "id": "L107"
+  },
+  {
    "from": "g_rear",
    "to": "g_herb",
    "type": "arch",
@@ -1553,7 +1565,9 @@
    "to": "a_straw",
    "type": "ladder",
    "chapter_opens": 0,
-   "id": "L68"
+   "id": "L68",
+   "sealed_by": "Dầu",
+   "note": "Sàn gác sụt sau khi lấy dầu; không lên lại được"
   },
   {
    "from": "a_straw",
@@ -1568,7 +1582,9 @@
    "to": "a_granary",
    "type": "ladder",
    "chapter_opens": 0,
-   "id": "L70"
+   "id": "L70",
+   "sealed_by": "Cuộn thừng",
+   "note": "Thang đổ khi lấy được thừng; không lên lại được"
   },
   {
    "from": "a_granary",
@@ -1807,7 +1823,10 @@
    "requires": [
     "hatch_open"
    ],
-   "id": "L99"
+   "id": "L99",
+   "up_sealed_by": "hatch_open",
+   "up_unsealed_by": "ring5",
+   "note": "Thang gãy: chỉ xuống được; sau vòng 5 rễ đội thành bậc, leo lên được"
   },
   {
    "from": "u_tomb",
@@ -2836,7 +2855,7 @@
  ],
  "chases": [
   {
-   "name": "Lão Quản Gia",
+   "name": "Lão Quản Gia (ký ức Mận 1906)",
    "step": "sneak",
    "rooms": [
     "m_w",

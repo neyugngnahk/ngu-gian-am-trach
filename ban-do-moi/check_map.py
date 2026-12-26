@@ -55,6 +55,8 @@ if errors:
 def passable(l, src, flags, here):
     if l.get('oneway') and src != l['from']: return False
     if l.get('sealed_by') in flags and l.get('unsealed_by') not in flags: return False
+    # đóng một chiều: chỉ chặn hướng ngược (to -> from), ví dụ thang huyệt gãy
+    if src == l['to'] and l.get('up_sealed_by') in flags and l.get('up_unsealed_by') not in flags: return False
     if any(q not in flags for q in l.get('requires', [])): return False
     if l['type'] == 'bolt' and 'bolt:' + l['id'] not in flags and here != l['bolt_from']: return False
     return True
@@ -193,7 +195,8 @@ for r in R:
 # mọi phòng tới được ở trạng thái cuối trước khi niêm
 _, fl, _ = snap_all['choice']
 fl = set(fl); open_bolts(R, fl)
-unreached = set(R) - reach('m_giua', fl)
+# chỗ sập hẳn sau lưng (gác rơm, gác kho) được tính là đã tới nếu nằm trên lộ trình
+unreached = set(R) - reach('m_giua', fl) - {r for rt in route_all.values() for r in rt}
 if unreached: err(f'phòng không bao giờ tới được: {sorted(unreached)}')
 
 if errors:

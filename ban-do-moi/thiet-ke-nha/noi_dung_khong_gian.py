@@ -30,7 +30,7 @@ ROOMS = {
   ("Bàn cúng của Khải phủ vải đỏ, bát hương còn ấm", "Trước hiên, hơi lệch trục", "Đọc bảng Thiên Can; thư Khải và ảnh cha kẹp dưới mâm."),
   ("Hàng chậu cây cảnh chết khô", "Hai bên lối giữa", "Chia sân thành các luồng đi, che bớt giếng.")],
  "Không cần: khu dạy điều khiển.",
- {0: "Dạy đi, soi, nhặt.", 1: "Gầu treo đầy nước đỏ, trước đó còn khô.", 5: "Mặt giếng phản chiếu bóng áo của Hào; bàn cúng vỡ tung (True Ending)."}),
+ {0: "Dạy đi, soi, nhặt.", 1: "Gầu treo đầy nước đục màu gạch cua (không dùng mã huyết dụ), trước đó còn khô.", 5: "Mặt giếng phản chiếu bóng áo của Hào; bàn cúng vỡ tung (True Ending)."}),
 "g_tank": R(
  "Góc sân kín, mùi nước mưa tù, lá rụng ngập mắt cá.",
  "Trăng phản trên mặt bể; sau khi nhặt đèn thì có đèn bão.",
@@ -39,7 +39,7 @@ ROOMS = {
   ("Ba chum sành hứng nước", "Dọc tường Nam", "Vật che; một chum rỗng chui được."),
   ("Giá phơi nón mê", "Cửa sang Vườn Cau", "Mốc nhận đường bằng hình bóng.")],
  "Chum rỗng.",
- {0: "Nhặt đèn và diêm.", 1: "Đi ngang trên đường vòng về gian bếp."}),
+ {0: "Nhặt đèn và diêm; giàn mướp đổ chắn lối về Sân Giếng.", 1: "Đi ngang trên đường vòng về gian bếp."}),
 "g_areca": R(
  "Thân cau thẳng đều như song sắt, nhìn đâu cũng giống nhau.",
  "Trăng sọc qua tàu cau.",
@@ -107,7 +107,8 @@ ROOMS = {
  "Đoạn hiên bị cô lập vì mái sập: thấy được gian giữa mà không sang được.",
  "Trăng lọt chỗ mái thủng.",
  "Ngói vụn rơi lẻ.",
- [("Cửa bức bàn Gian Hữu và Chái Đông cài then trong", "Cạnh Bắc", "Gỡ từ trong để làm đường tắt."),
+ [("Cửa bức bàn Gian Hữu cài then trong", "Cạnh Bắc, nửa Tây", "Gỡ từ trong để làm đường tắt."),
+  ("Cửa Chái Đông, chốt ngoài do chú Khải cài", "Cạnh Bắc, nửa Đông", "Tháo từ ngoài hiên sau vòng 3."),
   ("Đống ngói sập", "Đầu Tây", "Chặn lối sang Hiên Giữa."),
   ("Mành trúc rách", "Cạnh Nam", "Che người đứng ngoài: chỗ Khải nói qua cửa.")],
  "Sau mành trúc.",
@@ -235,6 +236,7 @@ ROOMS = {
  "Đèn lồng chết treo trên cổng.",
  "Then gỗ tự nhích.",
  [("Cổng then ngang", "Đầu Đông, giáp Ngõ Hậu Đông", "Mở khi thắp vòng 3."),
+  ("Then giữa ngõ hậu", "Đầu Tây, giáp Ngõ Hậu Tây", "Chỉ gỡ được từ phía Cổng Hậu; mở đường tắt về tây."),
   ("Bùa giấy rách dán trên cổng", "Mặt Đông", "Cho thấy có người từng cố chặn thứ gì."),
   ("Cửa vào Hậu Tẩm", "Cạnh Nam, gần đầu Đông", "Lối né phong ấn.")],
  "Không có: đoạn thắt, phải đi nhanh.",
@@ -413,7 +415,7 @@ ROOMS = {
   ("Kìm trong giỏ đồ nghề", "Sau đống rơm", "Cạy thùng ở Vườn Bưởi."),
   ("Cửa gác mở xuống vườn", "Mép Bắc", "Nhảy xuống một chiều.")],
  "Vùi trong rơm.",
- {0: "Lấy dầu và kìm."}),
+ {0: "Lấy dầu và kìm; sàn sụt sau lưng, không lên lại được."}),
 "a_granary": R(
  "Sàn gác thưa, nhìn xuyên xuống kho.",
  "Một khe mái.",
@@ -422,7 +424,7 @@ ROOMS = {
   ("Hòm sổ thóc", "Vách Bắc", "Ghi chú."),
   ("Lỗ sàn xuống Nhà Xay", "Góc Nam", "Đường thoát một chiều.")],
  "Sau hòm sổ.",
- {1: "Lấy thừng; trong bếp vọng tiếng móng cào.", 4: "Vài tấm ván sụt."}),
+ {1: "Lấy thừng; thang đổ, nhảy xuống Nhà Xay, không lên lại được."}),
 "a_loft": R(
  "Gác đồ hồi môn: bụi dày, mạng nhện; chỉ đứng thẳng ở giữa nóc.",
  "Gương từ phòng thêu hắt đúng một hòm.",
@@ -575,7 +577,7 @@ ROOMS = {
   ("Trang sổ 3", "Hốc vách Đông", "Tùy chọn."),
   ("Áo mục phủ nửa quan (đỏ huyết dụ)", "Đầu quan", "Màu độc quyền của Hào.")],
  "Sau kè lim.",
- {5: "Mở từ cửa sập Gian Thờ; không quay lại chương trước."}),
+ {5: "Mở từ cửa sập Gian Thờ; thang gãy, chỉ xuống được cho tới khi thắp vòng 5 (rễ đội thành bậc)."}),
 "u_roote": R(
  "Ổ của Quỷ Trùng: rễ đan thành tổ, mùi đất mới đào.",
  "Hai đốm đỏ xa rồi tắt.",
@@ -617,7 +619,7 @@ ROOMS = {
 # Dấu vết kể chuyện lấy từ story/cot-truyen-v3.md (đạo cụ phải dựng thêm).
 STORY = {
 "g_gate": "Vết dép da hai chiều trên gạch ướt; đoạn xích mới còn nguyên tem giá cuộn sau trụ cổng.",
-"g_yard": "Tờ chép gia phả kẹp dưới đĩa trên bàn cúng ('Cụ Tín, mất năm Bính Ngọ...'); gầu treo đầy nước đỏ ở Chương 1.",
+"g_yard": "Tờ chép gia phả kẹp dưới đĩa trên bàn cúng ('Cụ Tín, mất năm Bính Ngọ...'); gầu treo đầy nước đục màu gạch cua ở Chương 1.",
 "g_tank": "Đèn bão khắc hai chữ 'Q.H.'; mặt bể phản chiếu người đàn ông sơ mi kẻ xanh.",
 "g_areca": "Thân cau khía vạch đếm đường, vạch mới nhất đã xám.",
 "g_pond": "Cầu ao mất hai ván; mảnh siêu đất vỡ ở bậc rửa thuốc.",

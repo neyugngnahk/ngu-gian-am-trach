@@ -9,7 +9,8 @@ Ba dòng thời gian (1906, 1996, 2026). Nhân vật và quan hệ. Ba cú lật
 ## 2. Thay đổi so với bản 2
 
 - Mỗi chương là một đường vòng qua nhiều phòng, có lối một chiều và đường tắt mở từ phía trong.
-- Cửa hiên từng gian không tự mở khi qua chương: Minh phải vào từ phía sau rồi gỡ then từ trong.
+- Cửa hiên từng gian không tự mở khi qua chương: Minh phải vào từ phía sau rồi gỡ then từ trong. Riêng Chái Đông bị chú Khải cài chốt ngoài, chỉ mở được khi ra tới Hiên Đông (sau vòng 3).
+- Cuộc đuổi của Lão Quản Gia và của Thầy Bảy đều diễn ra bên trong ký ức năm 1906; ở hiện tại (2026) không có hai người này.
 - Chum gạo của Mận chuyển vào Buồng Thóc Nếp (b_w); cuộn thừng chuyển lên Gác Kho Thóc (a_granary).
 - Hộp trang điểm và băng 2 nằm ở Buồng Cưới Trong (b_dong). Chỉ đỏ chu sa lấy ở Hầm Thóc (u_rice).
 - Toa Ngũ Vị nằm ở Buồng Sách Thuốc (b_ta). Thêm việc xem sách ở Gác Thuốc rồi hái Sinh địa.
@@ -42,7 +43,7 @@ Hiện tại, chiều tối rằm tháng Bảy 2026. Người chơi đang tin: c
 - Mục tiêu: đọc thư chú, tìm cách vào nhà.
 - Cản trở: trời sập tối, không thấy đường, phải sang bể mưa tìm đèn.
 - Biết được: ảnh cha chụp đúng trong sân này, đề rằm tháng Bảy 1996.
-- Vì sao đi vòng: vừa nhặt đèn thì giàn mướp mục đổ, chắn lối vừa đi; phải qua vườn cau, theo bờ ao về cổng rồi vào lại sân.
+- Vì sao đi vòng: vừa nhặt đèn thì giàn mướp mục đổ, chắn lối vừa đi; phải qua vườn cau, theo bờ ao về cổng rồi vào lại sân. Khi đã có kìm, Minh cắt được dây giàn và đi lại lối này.
 - Cảnh mới: soi mặt giếng, bớt sau gáy ngứa rát; bóng trong nước chậm một nhịp so với Minh. Gầu tự rơi.
 - Kể bằng đồ vật: bàn cúng của Khải, bát hương còn ấm, mõ, tờ chép gia phả kẹp dưới đĩa: “Cụ Tín, mất năm Bính Ngọ. Cụ Hào nối dõi, giữ lửa cho họ.”
 - Thoại: THƯ KHẢI: “Bố cháu để lại một thứ trong nhà thờ. Cháu về thắp cho đủ nến, chú đưa.”
@@ -73,7 +74,7 @@ Hiện tại, chiều tối rằm tháng Bảy 2026. Người chơi đang tin: c
 - Mục tiêu: đổ dầu cho đèn, tìm đồ cạy.
 - Cản trở: thang gác gãy bậc dưới, phải kê máng gỗ.
 - Biết được: ai đó từng ngủ trên rơm, để lại vỏ bao thuốc ghi nguệch “đừng ở lại qua đêm” (nét chữ giống nét trên đèn).
-- Vì sao đi vòng: sàn gác sụt sau lưng, chỉ còn cách nhảy xuống Vườn Bưởi.
+- Vì sao đi vòng: sàn gác sụt sau lưng, chỉ còn cách nhảy xuống Vườn Bưởi; không lên lại gác rơm được nữa.
 - Kể bằng đồ vật: chai dầu hỏa và kìm rỉ treo trên xà.
 
 ## Vườn Bưởi (g_pomelo) và Lũy Tre (g_bamboo)
@@ -94,7 +95,7 @@ Hiện tại, chiều tối rằm tháng Bảy 2026. Người chơi đang tin: c
 
 # Chương 1 — Bếp, kho và chum gạo
 
-Người chơi đang tin: Mợ Hai tham gia đưa Tín đi chết. Kẻ truy đuổi: Lão Quản Gia (chỉ trong ký ức).
+Người chơi đang tin: Mợ Hai tham gia đưa Tín đi chết. Kẻ truy đuổi: Lão Quản Gia. Cuộc đuổi này nằm hoàn toàn trong ký ức Mận năm 1906.
 
 Đường đi: m_w → g_kyard → g_granary → a_granary → g_mill → g_pig → g_pond → g_areca → g_tank → g_yard → g_hien → m_w → b_w
 Ký ức Mận: b_w → m_w → g_kyard → g_feast → g_jars → g_feast → g_kyard → g_granary → g_kyard → m_w → b_w
@@ -113,7 +114,7 @@ Trở về: b_w → m_w
 
 - Mục tiêu: tìm dây để nối xà beng; gỡ cuộn thừng treo trên xà.
 - Cản trở: ngõ và cổng quanh Sân Bếp còn chốt từ phía ngoài; trên gác phải đi khom; thang đổ khi Minh cầm được thừng.
-- Vì sao đi vòng: chỉ còn lỗ trút thóc nhảy xuống Nhà Xay, một chiều.
+- Vì sao đi vòng: chỉ còn lỗ trút thóc nhảy xuống Nhà Xay, một chiều; thang đã đổ nên không lên lại được.
 - Cảnh mới: trong bồ thóc mục có đôi guốc con gái xếp ngay ngắn.
 - Thoại: MINH: “Ai cất guốc trong bồ thóc?”
 
@@ -122,7 +123,7 @@ Trở về: b_w → m_w
 - Mục tiêu: trở lại gian bếp.
 - Cản trở: cối xay tự quay nửa vòng, chày giã nhịp ba nhanh một chậm: nấp sau cối đến khi ngừng.
 - Biết được: trên cối có bát cơm cúng mốc xanh: nhà này từng cúng một người làm không tên.
-- Cảnh mới: đi ngang giếng, gầu đang treo đầy nước đỏ, lúc trước còn khô.
+- Cảnh mới: đi ngang giếng, gầu đang treo đầy nước đục màu gạch cua, lúc trước còn khô.
 - Kể bằng đồ vật: ở chuồng lợn có mảnh áo cánh nâu mắc trên đinh.
 
 ## Buồng Thóc Nếp (b_w)
@@ -136,7 +137,7 @@ Trở về: b_w → m_w
 ## Nhập hồn Mận: bếp 1906 (m_w, g_kyard, g_feast, g_jars, g_granary, b_w)
 
 - Mục tiêu: mang rá gạo đi vo, nhìn thấy, rồi sống đủ lâu để về tới chum.
-- Cản trở: Lão Quản Gia điếc tai trái; có hai lối né: qua gian bếp hoặc qua kho thóc.
+- Cản trở (trong ký ức 1906): Lão Quản Gia điếc tai trái; có hai lối né: qua gian bếp hoặc qua kho thóc.
 - Biết được: qua khe vách Bếp Cỗ, Mận thấy bàn tay đàn bà khoác áo huyết dụ cho một người phủ mặt. Không thấy mặt ai. Cạnh khe có sơ đồ ngũ hành (gợi ý cho năm bát gạo).
 - Vì sao đi vòng: quản gia đứng chắn lối về; phải nép giữa vại tương rồi vòng qua kho thóc.
 - Cảnh mới: nắp một cái hầm dưới vại tương khép không kín (gieo cho Chương 2). Cuối ký ức, năm tiếng búa trên nắp chum, nghe từ bên trong.
@@ -162,7 +163,7 @@ Nhánh tùy chọn: u_jar → u_drain_a → u_drain_b → u_kcellar (trang sổ 
 - Mục tiêu: tìm lối sang Buồng Thêu.
 - Cản trở: cửa hiên và cửa vách các gian đều cài từ trong.
 - Vì sao đi vòng: chỉ có Nhà Nhuộm còn thang lên tầng gác.
-- Biết được: chum nhuộm huyết dụ ghi ngày trong tháng Sáu năm Bính Ngọ: áo được nhuộm trước hơn một tháng. Việc này đã tính từ lâu.
+- Biết được: chum nhuộm nước đen thẫm ghi ngày trong tháng Sáu năm Bính Ngọ: áo được nhuộm trước hơn một tháng. Việc này đã tính từ lâu.
 - Kể bằng đồ vật: lần đầu thấy cả khu sau: Từ Đường khóa, Cổng Hậu then trong, Vườn Thuốc um tùm.
 
 ## Gác Phơi Vải, Cầu Gác Nối, Gác Buồng Cưới (a_dye, a_bridge, a_dowry)
@@ -190,7 +191,7 @@ Nhánh tùy chọn: u_jar → u_drain_a → u_drain_b → u_kcellar (trang sổ 
 ## Chú ở ngoài Hiên Đông (m_dong, g_hien_e)
 
 - Mục tiêu: trả lời hay không.
-- Cản trở: then trong cửa hiên Chái Đông đã gỡ được nhưng ngoài có chốt của chú giữ.
+- Cản trở: then trong cửa hiên Chái Đông đã gỡ được nhưng chú Khải cài chốt ngoài, Minh không ra được lối này. Lối ra là qua Buồng Cưới Trong (b_dong). Chốt ngoài chỉ tháo được từ Hiên Đông, khi Minh ra tới đó sau vòng 3.
 - Thoại: KHẢI: “Minh à, chú đây. Gió đóng sập, chú đi tìm chìa.” — MINH: “Chú khóa cổng à?” — KHẢI (chùm chìa xoay): “Cháu thắp nến đi. Thắp xong là chú mở được.” — MINH: “...Bố cháu cũng nghe câu này.” Im lặng dài. Chìa khóa ngừng kêu.
 
 ## Băng ngang khu nhà về Hầm Bếp (b_dong, g_back_e, g_rear, g_back_w, g_alleyW, g_kyard, m_w)
@@ -218,7 +219,7 @@ Nhánh tùy chọn: u_jar → u_drain_a → u_drain_b → u_kcellar (trang sổ 
 
 # Chương 3 — Gian thuốc, vườn thuốc và gác thuốc
 
-Người chơi đang tin: Hào là kẻ ác nhưng còn sống; Tín đã chết. Kẻ săn trong ký ức: Thầy Bảy.
+Người chơi đang tin: Hào là kẻ ác nhưng còn sống; Tín đã chết. Kẻ săn: Thầy Bảy. Cuộc đuổi này nằm hoàn toàn trong ký ức Đồ Cẩn năm 1906.
 
 Đường đi: m_dong → b_dong → g_alleyE → g_grave → g_alleyE → g_back_e → g_rear → g_back_w → b_ta → m_ta
 Ký ức Đồ Cẩn (nửa đầu): m_ta → b_ta
@@ -260,7 +261,7 @@ Ký ức Đồ Cẩn (nửa sau, chạy trốn): m_ta → b_ta → g_back_w → 
 ## Gian Tả (m_ta): cân, giã, vòng nến 3 và băng 3
 
 - Mục tiêu: mở năm ngăn, cân, giã, đốt bột, xin keo phá bùa, thắp vòng 3. Cân dư một gói (tùy chọn).
-- Cản trở: ngăn dán bùa là bẫy. Tiếng cối giã kéo ký ức trở lại: Thầy Bảy dừng tụng là đang nghe; vòng sập gụ, qua Buồng Sách, ra Vườn Thuốc, rồi quay về.
+- Cản trở: ngăn dán bùa là bẫy. Tiếng cối giã kéo Minh trở lại ký ức Đồ Cẩn 1906, và cuộc đuổi diễn ra trong đó: Thầy Bảy dừng tụng là đang nghe; vòng sập gụ, qua Buồng Sách, ra Vườn Thuốc, rồi quay về.
 - Cảnh mới: đầu Thầy Bảy rủ ngược ở mép sập. Cụ Cẩn kịp giấu toa rồi mới bị khâu miệng. Sau vòng 3, cột nứt to, dịch đỏ làm bước chân kêu.
 - Biết được: băng 3: nến không giải oan, nến đang mở khóa. Cha gãy chân trên mái.
 - Thoại: BĂNG 3: “Nến này không giải cho ai cả. Nến này đang mở khóa.” — Không có ai đáp; chỉ có tiếng chìa khóa xa dần ngoài cửa. — MINH (nhìn ba vòng nến): “Mình đang mở cái gì ra?”
@@ -276,6 +277,7 @@ Người chơi vỡ niềm tin ở chương này. Kẻ săn: Quỷ Trùng từ s
 
 - Mục tiêu: sang nửa đông.
 - Cản trở: cửa hiên Gian Hữu cài từ trong.
+- Đường tắt: then giữa ngõ hậu chỉ gỡ được từ phía Cổng Hậu; gỡ xong đi thẳng về Ngõ Hậu Tây.
 - Kể bằng đồ vật: bản gia phả nháp trong Hậu Tẩm: chữ “Tín” và chữ “Hào” bị cạo đi viết lại nhiều lần. Cửa sang Gian Thờ niêm kín.
 - Thoại: MINH: “Ghi nhầm thì sửa một lần. Sao phải cạo đến thủng giấy?”
 
@@ -355,7 +357,7 @@ Xuống Huyệt và lấy mực: m_giua → u_tomb → u_north → u_crypt → g
 ## Huyết Huyệt (u_tomb)
 
 - Mục tiêu: mở cửa sập bốn chốt, lấy bài vị trống. Game báo rõ: điểm không quay lại với vật tùy chọn.
-- Cản trở: thang gỗ xuống huyệt gãy sau lưng, không leo ngược được.
+- Cản trở: thang gỗ xuống huyệt gãy sau lưng, không leo ngược lên Gian Thờ được. Về sau, khi vòng 5 đã thắp, rễ Cột Trấn đội thành bậc và leo được.
 - Biết được: quan tài bị cậy từ bên trong. Năm ô đất, năm đinh: bốn đinh đã bật.
 - Nhập hồn: nằm trong quan tài, gõ theo nhịp, nghe cha gọi nhầm tên. TƯỚC (qua nắp ván): “Tín. Nằm cho yên. Vì dòng họ.” — HÀO: “Thầy ơi... con đây. Con là Hào!” Tiếng đinh đóng tiếp.
 - Cảnh mới: từ Hầm Rễ Đông (u_roote) có tiếng gỗ vặn: ổ của Quỷ Trùng. Rễ ở Hầm Rễ Tây (u_rootw) co lại, hở ra lối về phía bếp (nhớ cho lát sau). Cống Giếng Cạn (u_well) thấy một đốm trời.
@@ -365,7 +367,7 @@ Xuống Huyệt và lấy mực: m_giua → u_tomb → u_north → u_crypt → g
 ## Đường Hầm Bắc, Hầm Từ Đường, Từ Đường (u_north, u_crypt, g_shrine)
 
 - Mục tiêu: lấy mực chu sa.
-- Vì sao đi vòng: có bài vị mà không có mực; lối ra duy nhất là đường hầm bắc.
+- Vì sao đi vòng: có bài vị mà không có mực; muốn có mực phải theo đường hầm bắc lên Từ Đường; các lối ngầm khác không dẫn tới đó.
 - Cản trở: hầm dài, thấp; Quỷ Trùng theo sau bằng tiếng móng.
 - Biết được: ngăn cốt ở Hầm Từ Đường có một ngăn trống đề sẵn “Đặng Nhật Minh”, nét mực còn mới.
 - Thoại: MINH: “Chú chuẩn bị cả chỗ cho cháu.”

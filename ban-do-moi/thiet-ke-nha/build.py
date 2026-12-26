@@ -198,6 +198,7 @@ H1('3. Nguyên tắc đường đi kiểu mê cung và định vị')
 for t in ['Năm gian không còn là một hàng đi thẳng: cửa hiên và cửa vách cài từ trong, phải vòng ra ngõ hậu, lên gác hoặc xuống hầm.',
           'Then một phía mở xong thành đường tắt; lối nhảy xuống và nắp hầm một chiều buộc đi tiếp.',
           'Mỗi lần chặn phải nhìn thấy được lý do: then sập, giàn đổ, ngói sập, giấy bùa, xích mới.',
+          'Bốn chỗ đóng sau lưng: giàn mướp đổ (cắt bằng kìm thì thông), sàn Gác Rơm sụt, thang Gác Kho Thóc đổ, thang Huyệt gãy (leo lại được sau vòng 5).',
           'Mỗi không gian có một mốc nhận diện riêng (bảng dưới). Người chơi không cần bản đồ vẫn biết mình đã qua đâu.',
           'Ánh ấm chỉ đặt ở chỗ đáng tới; hành lang để tối để mốc sáng dẫn đường.']:
     bullet(t)
@@ -339,6 +340,8 @@ P('“Mở từ đầu” chỉ nói về bản thân lối đó; người chơi
 end_section(True)
 
 H1('11. Kẻ săn và vùng đuổi')
+P('Hai cuộc đuổi của Lão Quản Gia và Thầy Bảy diễn ra bên trong ký ức năm 1906 (ký ức Mận và ký ức Đồ Cẩn): '
+  'dựng cảnh bằng ánh sáng và đồ vật 1906. Ở hiện tại 2026 không có hai nhân vật này.')
 step_ch = {s['id']: s['chapter'] for s in STEPS}
 table([['Đoạn đuổi', 'Chương', 'Phòng chính']] +
       [[c['name'], CH[step_ch[c['step']]], ', '.join(name(x) for x in c['rooms'])] for c in M['chases']],
@@ -348,11 +351,6 @@ P('Mỗi vùng đuổi cần ít nhất hai lối thoát và chỗ nấp cách n
 
 H1('12. Điểm cần xác nhận')
 for t in [
-    'Cổng Hậu (g_back_m) không có lối sang Ngõ Hậu Tây (g_back_w), dù công năng ghi “then giữa ngõ hậu”; rooms-draft.json có lối này, map.json thì không. Người thiết kế bản đồ cần xác nhận là cố ý.',
-    'Chum nhuộm ở Nhà Nhuộm: bản đồ và cốt truyện gọi là chum nhuộm huyết dụ, trong khi quy tắc hình ảnh giữ mã #5E1017 riêng cho áo Quỷ Trùng. Đề xuất: nước nhuộm sẫm ngả đen.',
-    'Gầu giếng “đầy nước đỏ” (cốt truyện bản 3) cũng không được dùng mã huyết dụ.',
-    'Cốt truyện bản 3 cho lối đóng lại sau lưng ở bốn chỗ: giàn mướp đổ (Mở đầu), sàn Gác Rơm sụt, thang Gác Kho Thóc đổ, thang xuống Huyệt gãy. map.json không mô hình các chỗ này (thang và cửa sập vẫn đi hai chiều). Cần chốt một phía.',
-    'Cốt truyện Chương 2 nói cửa hiên Chái Đông bị chú giữ chốt ngoài; map.json cho gỡ then từ trong là ra được Hiên Đông.',
     'Thời lượng, độ khó tìm đường, tầm nhìn và va chạm với đồ đặt trong phòng chưa được chơi thử.',
     'Vị trí đồ vật trong phòng chỉ mô tả theo hướng; chưa có tọa độ và chưa kiểm tra có chắn cửa trong greybox.']:
     bullet(t)

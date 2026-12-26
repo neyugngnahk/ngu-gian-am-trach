@@ -12,6 +12,9 @@ Nguồn chuẩn: `map.json`. Kiểm tra: `python check_map.py`. Vẽ lại: `pyt
 - Không đi thẳng giữa các gian: cửa vách và cửa hiên phần lớn cài then một phía. Tìm được đường vòng vào trong thì mở then, thành đường tắt.
 - Mỗi vòng nến mở thêm một cụm: vòng 1 (ngõ tây, ngõ hậu), vòng 2 (buồng sách, ngõ đông), vòng 3 (khu gia nhân, mộ tổ), vòng 4 (gác mái).
 - Lối một chiều (nhảy xuống) ở gác rơm, gác kho, gác thuốc, gác mái trên bếp. Hầm vại và cống giếng là lối thoát thứ hai dưới đất.
+- Đóng sau lưng: giàn mướp đổ (Sân Giếng - Bể Mưa, thông lại khi có kìm), sàn Gác Rơm sụt và thang Gác Kho Thóc đổ (không lên lại), thang Huyệt gãy (chỉ xuống được cho tới khi thắp vòng 5).
+- Cửa hiên Chái Đông bị chú Khải cài chốt ngoài, chỉ tháo từ Hiên Đông sau vòng 3. Then giữa ngõ hậu (Cổng Hậu - Ngõ Hậu Tây) gỡ từ phía Cổng Hậu.
+- Hai cuộc đuổi của Lão Quản Gia và Thầy Bảy diễn ra trong ký ức 1906.
 - Vòng 5: cửa hiên và cửa vách gian đóng sập. Dập 5 về 1 phải dùng cửa sập, hầm rễ và xà mái.
 - Mốc nhận đường: tây có khói bếp, chum, cối giã; bắc có giàn thuốc, cây đa cụt, hạc đá; đông có vải đỏ, tiếng mõ trong tre; trên mái có chuông gió; dưới hầm có rễ và ánh trăng đáy giếng.
 
@@ -21,7 +24,7 @@ Số mét là đường ngắn nhất qua các cửa theo đúng thứ tự mụ
 
 | Chương | Đường đi chính | Tầng | Mét |
 |---|---|---|---|
-| Mở đầu | Sân giếng, sân bể mưa, gác rơm, lũy tre, vườn bưởi, khóa Thiên Can ở Hiên Tây | 0, +1 | 109 |
+| Mở đầu | Sân giếng, sân bể mưa, gác rơm, lũy tre, vườn bưởi, khóa Thiên Can ở Hiên Tây | 0, +1 | 128 |
 | 1 - Mận | Gian bếp, sân bếp, gác kho thóc, nhảy xuống nhà xay, vòng ao về Buồng Thóc Nếp; ký ức lách sang Bếp Cỗ; vòng nến 1 | 0, +1 | 131 |
 | 2 - Lụa | Ngõ hậu, sân sau, nhà nhuộm, gác phơi, gác xép, Chái Đông, Buồng Cưới; vòng về tây xuống hầm, ngoi lên sân vại; vòng nến 2 | -1, 0, +1 | 223 |
 | 3 - Cẩn | Buồng sách, Gian Tả, gác thuốc, vườn thuốc, về Gian Tả; vòng nến 3 | 0, +1 | 120 |
@@ -37,6 +40,7 @@ Tổng khoảng 1 km, tức khoảng 12 phút đi bộ thuần ở 1,4 m/giây.
 - Án thư, toa thuốc và cảnh bắt mạch sang Buồng Sách Thuốc.
 - Năm chân nến phải lấy từ Buồng Phạt trước khi giải bóng bình phong.
 - Mục tiêu mới đề xuất: sách vẽ vị thuốc (Gác Thuốc), Sinh địa (Vườn Thuốc), mực chu sa (Từ Đường, khóa tới khi mở Huyệt).
+- Lão Quản Gia rượt ở Chương 1 nằm trong ký ức Mận 1906.
 - Thầy Bảy rượt ở Chương 3 nằm trong ký ức Đồ Cẩn 1906, do tiếng chày giã kéo Minh về.
 
 ## Việc còn phải làm khi dựng và chơi thử
