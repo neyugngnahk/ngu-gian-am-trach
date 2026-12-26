@@ -268,6 +268,66 @@ def chapter(ch):
         y += 16
     img.save(os.path.join(HERE, f'lo-trinh-chuong-{ch}.png'))
 
+# ---------- trang "bản đồ trong đầu": 5 khu, mỗi khu một hình, một mốc cao, một âm thanh ----------
+KHU = [
+    ('Khu trước', (246, 222, 160), 'cổng', 'Hàng cau cao bên bể nước', 'xích cổng va nhau', ['g_yard', 'g_tank', 'g_pond', 'g_pomelo']),
+    ('Lõi năm gian', (240, 188, 160), 'mái', 'Nóc mái Gian Thờ, cao nhất nhà', 'cột gõ ba tiếng', ['g_hien', 'g_hien_e', 'm_w', 'm_ta', 'm_giua', 'm_huu', 'm_dong', 'b_w', 'b_ta', 'b_giua', 'b_dong']),
+    ('Khu sau', (184, 214, 160), 'đa', 'Cây đa cụt', 'chuông nhỏ trên cây đa', ['g_back_w', 'g_back_e', 'g_rear', 'g_herb', 'g_shrine', 'g_grave']),
+    ('Khu tây', (172, 204, 232), 'kho', 'Mái Gác Kho Thóc', 'cối xay tự quay', ['g_alleyW', 'g_kyard', 'g_feast', 'g_mill']),
+    ('Khu đông', (210, 190, 228), 'vải', 'Sào vải chàm trên Gác Phơi', 'mõ vọng từ lũy tre', ['g_alleyE', 'g_dye', 'g_servant', 'g_punish'])]
+
+def hinh(d, kind, x, y, s=1.0):
+    """hình vẽ nhỏ của một khu, tâm (x, y), cỡ 80x80 khi s=1"""
+    q = lambda *a: [(x + a[i] * s, y + a[i + 1] * s) for i in range(0, len(a), 2)]
+    def line(*a, w=6): d.line(q(*a), fill=INK, width=max(2, int(w * s)))
+    if kind == 'cổng':
+        line(-28, 36, -28, -14); line(28, 36, 28, -14); d.polygon(q(-40, -14, 0, -36, 40, -14), outline=INK, fill=(150, 90, 60)); line(-28, 10, 28, 10, w=3)
+    elif kind == 'mái':
+        d.polygon(q(-40, -2, -22, -26, 22, -26, 40, -2), fill=(150, 90, 60), outline=INK); line(-40, -2, -46, -14, w=4); line(40, -2, 46, -14, w=4)
+        for i in (-32, -19, -6, 7, 20, 32): line(i, -2, i, 30, w=4)
+        line(-40, 32, 40, 32)
+    elif kind == 'đa':
+        line(0, 36, 0, -4, w=14)
+        for cx, cy in ((-20, -10), (20, -10), (0, -24)): d.ellipse((*q(cx - 20, cy - 16)[0], *q(cx + 20, cy + 16)[0]), fill=(90, 130, 70), outline=INK)
+    elif kind == 'kho':
+        d.rectangle((*q(-28, -12)[0], *q(28, 36)[0]), fill=(200, 165, 110), outline=INK, width=3)
+        d.polygon(q(-38, -12, 0, -36, 38, -12), fill=(150, 90, 60), outline=INK); d.ellipse((*q(-8, -10)[0], *q(8, 6)[0]), outline=INK, width=3); line(0, 6, 0, 24, w=3)
+    else:
+        line(-40, -30, 40, -30)
+        for i, h in ((-32, 28), (-8, 36), (16, 22)): d.rectangle((*q(i, -28)[0], *q(i + 17, h)[0]), fill=(60, 80, 140), outline=INK)
+
+def mental():
+    k = 17
+    rs = [r for r in M['rooms'] if r['level'] == 0]
+    minx, minz = min(r['x'] for r in rs), min(r['z'] for r in rs)
+    pw = int((max(r['x'] + r['width'] for r in rs) - minx) * k)
+    ph = int((max(r['z'] + r['depth'] for r in rs) - minz) * k)
+    img = Image.new('RGB', (pw + 640, max(ph + 140, 1190)), (250, 248, 243))
+    d = ImageDraw.Draw(img)
+    d.text((30, 18), 'Bản đồ trong đầu: chỉ cần nhớ 5 khu', font=bold(34), fill=INK)
+    d.text((30, 64), 'Bắc ở trên. Lạc thì ngẩng lên tìm mốc cao, đứng yên nghe tiếng.', font=font(20), fill=INK)
+    p = Panel(0, k, 30 - minx * k, 110 - minz * k)
+    khu_of = {i: z for z in KHU for i in z[5]}
+    assert set(khu_of) == {r['id'] for r in rs}, 'khu thiếu hoặc thừa phòng'
+    for r in rs: d.rectangle(p.rect(r), fill=khu_of[r['id']][1], outline=(120, 105, 90), width=1)
+    spot = {'Khu trước': (31, 53), 'Lõi năm gian': (31, 33), 'Khu sau': (32, 17), 'Khu tây': (7, 35), 'Khu đông': (54, 20)}
+    y = 110
+    for n, (ten, col, kind, moc, am, ids) in enumerate(KHU, 1):
+        cx, cy = p.pt(*spot[ten])
+        d.ellipse((cx - 48, cy - 48, cx + 48, cy + 48), fill=(255, 253, 245), outline=INK, width=3)
+        hinh(d, kind, cx, cy)
+        d.text((cx, cy + 64), f'{n}. {ten}', font=bold(20), fill=INK, anchor='mm', stroke_width=4, stroke_fill=(255, 253, 245))
+        x = pw + 60
+        d.rounded_rectangle((x, y, x + 560, y + 196), 14, fill=col, outline=INK, width=2)
+        hinh(d, kind, x + 70, y + 100, 1.2)
+        d.text((x + 140, y + 16), f'{n}. {ten}', font=bold(26), fill=INK)
+        for j, (dau, chu) in enumerate((('Nhìn thấy:', moc), ('Nghe thấy:', am))):
+            d.text((x + 140, y + 60 + j * 64), dau, font=bold(19), fill=INK)
+            d.text((x + 140, y + 86 + j * 64), chu, font=font(21), fill=INK)
+        y += 212
+    img.save(os.path.join(HERE, 'ban-do-trong-dau.png'))
+
+mental()
 floor(0, 'mat-bang-tang-0.png'); floor(1, 'mat-bang-tang-gac.png'); floor(-1, 'mat-bang-tang-ham.png')
 for ch in range(6): chapter(ch)
 print('xong')
