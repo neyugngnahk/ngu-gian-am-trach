@@ -306,13 +306,13 @@ ROOMS = {
  "Bản lề hòm tự mở.",
  [("Hòm sơn son", "Giữa", "Gỡ chìa con bướm; nấp trong hòm rỗng."),
   ("Đôi áo sơ sinh may dở và mảnh giấy", "Trên cùng", "Gieo đứa bé Phúc."),
-  ("Cặp tóc và vở học trò ghi “Sen, 1966”", "Đè lên đồ 1906", "Cô Sen đã từng lục hòm này; trang cuối bỏ dở."),
+  ("Cặp tóc và giáo án ghi “Cô Sen, lớp Một, 1966”", "Đè lên đồ 1906", "Cô giáo Sen đã từng lục hòm này; giáo án bỏ dở."),
   ("Túi kim chỉ thêu chữ “Tín”, khâu tay trái", "Cạnh áo", "Kèm giấy của Lụa: “Hàng cuối chị dệt theo tay chú Tín”. Manh mối hàng thoi thứ năm.")],
  {2: "Lấy chìa; nắp xuống Chái Đông sập khi mở hộp.", 4: "Ván đầu hồi từ gác mái mở sau vòng 4.", 5: "Đi qua để dập vòng 2; ván sập sau lưng."}),
 "a_dye": R(
  "Rừng vải ngoằn ngoèo, có bóng thứ hai đi song song.",
  "Đèn hắt bóng lên vải; khi bị săn chỉ còn một đốm.",
- "Vải quật như có người chạy.",
+ "Sào tre va nhau lách cách; vải quật như có người chạy.",
  [("Sào vải chàm, vải mộc, vải tang, áo cũ", "Bốn hàng so le", "Mê cung; dưới gấu thấy hai bàn chân trần."),
   ("Ba dây sào", "Đầu hàng", "Kéo xa trước gần sau để mở lối."),
   ("Lối sang Gác Xép", "Cuối gác", "Phải lách qua Lụa.")],
@@ -385,3 +385,19 @@ ROOMS = {
   ("Hốc đất sụt", "Vách", "Chỗ nấp.")],
  {5: "Cảnh Chỗ của cháu."}),
 }
+
+# vật nhìn thấy được, đổi theo chương (bảng "Dấu vết đổi theo chương" trong kịch bản)
+_TRACE = {
+    "g_hien": ("Giấy niêm đỏ trên năm cửa", "Năm cánh cửa", "Ch.1 in vết tay; Ch.5 rách toạc từ trong ra."),
+    "g_hien_e": ("Lớp bụi ngói", "Nền hiên", "Ch.5 có dấu dép đi ra cổng rồi quay lại."),
+    "g_back_w": ("Dấu guốc nhỏ trên rêu", "Cụt ở chân tường Buồng Thóc", "Ch.3 thêm dấu giày vải; Ch.5 đi tiếp ra gốc đa."),
+    "g_back_e": ("Chum vỡ", "Cạnh trụ", "Ch.4 vết dép ướt; Ch.5 sợi chỉ đỏ trong mảnh chum."),
+    "g_alleyE": ("Dải vải tang và hai cổng cuốn so le", "Trên rào, chia ngõ làm ba khúc", "Ch.4 vải bị giật xuống; Ch.5 thắt nút ở cổng gần mộ."),
+    "g_alleyW": ("Tường và gạch ngõ", "Dọc ngõ", "Ch.2 vệt gạo; Ch.3 gạch đổ in vết móng."),
+    "g_tank": ("Nắp bể và gàu", "Góc bể", "Ch.1 nắp mở, gàu ướt; Ch.5 mặt nước chỉ còn mặt Minh."),
+    "g_pond": ("Sen tàn", "Mặt ao", "Ch.3 xác vàng mã nổi; Ch.5 một bông nở."),
+    "g_rear": ("Đất mới trong hốc đa", "Gốc đa", "Nơi ông nội chôn Mận; Ch.5 đôi guốc đặt trên đất."),
+    "g_servant": ("Chiếu phản", "Trên phản", "Ch.5 chiếu cuộn gọn, chén trà nguội của Khải."),
+}
+for _k, _v in _TRACE.items():
+    ROOMS[_k]["objs"].append(_v)

@@ -395,7 +395,7 @@
    "blocked_m2": 10,
    "story": "Oán hồn Lụa; dệt chữ Oan",
    "required": [
-    "Xuống Chái Đông nhặt gương đồng; gặp oán hồn Lụa",
+    "Xuống Chái Đông nhặt gương đồng; lần đầu nhìn thấy oán hồn Lụa qua gương",
     "Vén tranh tố nữ xem bài vị Lụa",
     "Luồn chỉ theo mẫu trong gương, dệt chữ Oan",
     "Chú Khải nói qua cửa Hiên Đông (cài chốt ngoài)",
@@ -755,7 +755,7 @@
    "purpose": "Trục bắc nam phía đông, ba khúc bị rào so le",
    "landmark": "Dải vải tang trắng vắt tường",
    "sound": "sào tre va nhau lách cách",
-   "blocked_m2": 3,
+   "blocked_m2": 6.4,
    "story": "Người đứng cuối ngõ rồi biến mất",
    "role": "Mở sau vòng 2 (lên mộ tổ), sau vòng 3 (xuống khu gia nhân)",
    "landmark_at": [
@@ -783,6 +783,20 @@
      "w": 2,
      "d": 0.5,
      "label": "Rào tre"
+    },
+    {
+     "x": 0,
+     "z": 11,
+     "w": 1.7,
+     "d": 1.0,
+     "label": "Cổng cuốn so le"
+    },
+    {
+     "x": 1.3,
+     "z": 23.5,
+     "w": 1.7,
+     "d": 1.0,
+     "label": "Cổng cuốn so le"
     }
    ]
   },
@@ -2135,7 +2149,7 @@
    "id": "mirror",
    "chapter": 2,
    "room": "m_dong",
-   "action": "Xuống Chái Đông nhặt gương đồng; gặp oán hồn Lụa",
+   "action": "Xuống Chái Đông nhặt gương đồng; lần đầu nhìn thấy oán hồn Lụa qua gương",
    "gives": [
     "Gương đồng"
    ],
@@ -3121,6 +3135,8 @@
    "name": "Quỷ Trùng - dập 4",
    "step": "out4",
    "rooms": [
+    "m_giua",
+    "u_tomb",
     "m_huu"
    ]
   },
@@ -3128,6 +3144,9 @@
    "name": "Quỷ Trùng - dập 3",
    "step": "out3",
    "rooms": [
+    "m_huu",
+    "a_mai_giua",
+    "a_mai_tay",
     "m_ta",
     "b_ta"
    ]
@@ -3136,6 +3155,10 @@
    "name": "Quỷ Trùng - dập 2",
    "step": "out2",
    "rooms": [
+    "m_ta",
+    "a_mai_tay",
+    "a_mai_giua",
+    "a_loft",
     "m_dong",
     "b_dong"
    ]
@@ -3144,8 +3167,12 @@
    "name": "Quỷ Trùng - dập 1",
    "step": "out1",
    "rooms": [
-    "m_w",
-    "b_w"
+    "m_dong",
+    "b_dong",
+    "g_back_e",
+    "g_back_w",
+    "b_w",
+    "m_w"
    ]
   }
  ],

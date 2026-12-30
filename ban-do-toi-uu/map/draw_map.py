@@ -28,7 +28,7 @@ def wrap(d, text, f, width):
             if d.textlength(cur, font=f) > width: return None
     return lines + [cur]
 
-def label(img, d, r, x0, y0, x1, y1, size, small=False):
+def label(img, d, r, x0, y0, x1, y1, size, avoid=()):
     """tên phòng vừa trong ô; ô hẹp thì xoay dọc hoặc chỉ ghi số"""
     n = NUM[r['id']]
     text = f"{n}. {r['name']}"
@@ -40,14 +40,29 @@ def label(img, d, r, x0, y0, x1, y1, size, small=False):
                 t = Image.new('RGBA', (int(d.textlength(text, font=f)) + 4, s + 6), (0, 0, 0, 0))
                 ImageDraw.Draw(t).text((2, 0), text, font=f, fill=INK)
                 t = t.rotate(90, expand=True)
-                img.paste(t, (int(x0 + (w - t.width) / 2), int(y0 + h * 0.38 - t.height / 2)), t)
+                px = x0 + (w - t.width) / 2
+                def hit(yy):
+                    return sum(max(0, min(px + t.width, c) - max(px, a)) * max(0, min(yy + t.height, e) - max(yy, b)) for a, b, c, e in avoid)
+                mid = y0 + h * 0.38 - t.height / 2
+                py = min([mid] + [y0 + 8 + (h - t.height - 16) * i / 20 for i in range(21)], key=lambda v: (hit(v), abs(v - mid)))
+                img.paste(t, (int(px), int(py)), t)
                 return True
             continue
         lines = wrap(d, text, f, w - 12)
         if lines and len(lines) * (s + 3) <= h - 8:
-            y = y0 + (h - len(lines) * (s + 3)) / 2
+            th = len(lines) * (s + 3)
+            tw = max(d.textlength(t, font=f) for t in lines)
+            mid = y0 + (h - th) / 2
+            bx0, bx1 = x0 + (w - tw) / 2, x0 + (w + tw) / 2
+            # chọn chỗ đặt tên đè ít vật cản nhất: giữa, trên, dưới, rồi các nấc ở giữa
+            def hit(xx, yy):
+                return sum(max(0, min(xx + tw, c) - max(xx, a)) * max(0, min(yy + th, e) - max(yy, b)) for a, b, c, e in avoid)
+            xs = [bx0] + [x0 + 6 + (w - tw - 12) * i / 8 for i in range(9)]
+            m = max(4, min(34, (h - th) / 3))
+            ys = [mid] + [y0 + m + (h - th - 2 * m) * i / 8 for i in range(9)]
+            bx, y = min(((xx, yy) for xx in xs for yy in ys), key=lambda v: (hit(*v), abs(v[1] - mid) + abs(v[0] - bx0)))
             for line in lines:
-                d.text((x0 + (w - d.textlength(line, font=f)) / 2, y), line, font=f, fill=INK); y += s + 3
+                d.text((bx + (tw - d.textlength(line, font=f)) / 2, y), line, font=f, fill=INK); y += s + 3
             return True
     d.text(((x0 + x1) / 2, (y0 + y1) / 2), str(n), font=bold(14), fill=INK, anchor='mm')
     return False
@@ -67,13 +82,14 @@ def rooms(img, d, p, size, highlight=None):
         d.rectangle(box, fill=fill, outline=INK, width=3 if r['kind'] != 'yard' else 2)
         for o in r.get('blockers', []):
             d.rectangle((*p.pt(r['x'] + o['x'], r['z'] + o['z']), *p.pt(r['x'] + o['x'] + o['w'], r['z'] + o['z'] + o['d'])), fill=(150, 138, 122), outline=INK)
-        label(img, d, r, *box, size)
+        avoid = [(*p.pt(r['x'] + o['x'] - 0.2, r['z'] + o['z'] - 0.2), *p.pt(r['x'] + o['x'] + o['w'] + 0.2, r['z'] + o['z'] + o['d'] + 0.2))
+                 for o in r.get('blockers', [])]
         if p.k >= 30:                        # mặt bằng tầng: tên vật cản và mốc nhìn
             named = set()
             for o in sorted(r.get('blockers', []), key=lambda o: -max(o['w'], o['d'])):
                 if o['label'] in named: continue
-                f = font(13)
-                t = Image.new('RGBA', (int(d.textlength(o['label'], font=f)) + 6, 17), (255, 253, 245, 225))
+                f = font(15)
+                t = Image.new('RGBA', (int(d.textlength(o['label'], font=f)) + 6, 19), (255, 253, 245, 225))
                 ImageDraw.Draw(t).text((3, 1), o['label'], font=f, fill=INK)
                 if o['d'] > o['w']: t = t.rotate(90, expand=True)
                 cx, cy = p.pt(r['x'] + o['x'] + o['w'] / 2, r['z'] + o['z'] + o['d'] / 2)
@@ -82,6 +98,10 @@ def rooms(img, d, p, size, highlight=None):
             mx, my = p.pt(r['x'] + r['landmark_at'][0], r['z'] + r['landmark_at'][1])
             star = [(mx + (11 if i % 2 == 0 else 4.5) * math.sin(i * math.pi / 5), my - (11 if i % 2 == 0 else 4.5) * math.cos(i * math.pi / 5)) for i in range(10)]
             d.polygon(star, fill=(215, 150, 0), outline=INK)
+        if p.k >= 30:
+            sx, sy = p.pt(r['x'] + r['landmark_at'][0], r['z'] + r['landmark_at'][1])
+            avoid.append((sx - 13, sy - 13, sx + 13, sy + 13))
+        label(img, d, r, *box, size, avoid)
 
 def door(d, p, l, src):
     """src: phòng nằm trên tầng đang vẽ"""
@@ -174,7 +194,7 @@ def floor(level, name):
         d.line((*p.pt(gx, minz), *p.pt(gx, maxz)), fill=(225, 222, 215))
     for gz in range(math.ceil(minz / 5) * 5, int(maxz) + 1, 5):
         d.line((*p.pt(minx, gz), *p.pt(maxx, gz)), fill=(225, 222, 215))
-    rooms(img, d, p, 19)
+    rooms(img, d, p, 23)
     links(d, p)
     sx = plan_w + 80
     height_extra = 0

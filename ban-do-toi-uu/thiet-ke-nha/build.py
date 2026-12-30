@@ -41,7 +41,7 @@ def n(v):
 
 
 # ------------------------------------------------------------------ OOXML
-body, media = [], []
+body, media, SRC = [], [], []
 WIDTH = [9900]
 
 
@@ -85,8 +85,8 @@ def table(rows, widths, header=True, size=18, fills=None, first_bold=False):
     body.append('<w:p><w:pPr><w:spacing w:after="0"/></w:pPr></w:p>')
 
 
-def image(fname, caption, max_w_cm, max_h_cm):
-    path = os.path.join(MAP, fname)
+def image(fname, caption, max_w_cm, max_h_cm, folder=MAP):
+    path = os.path.join(folder, fname)
     data = open(path, 'rb').read()
     if data[:8] != b'\x89PNG\r\n\x1a\n':
         sys.exit('Không phải PNG: ' + fname)
@@ -94,6 +94,7 @@ def image(fname, caption, max_w_cm, max_h_cm):
     k = min(max_w_cm * 360000 / w, max_h_cm * 360000 / h)
     cx, cy = int(w * k), int(h * k)
     media.append((fname, data))
+    SRC.append(path)
     i = len(media)
     body.append(
         f'<w:p><w:pPr><w:keepNext/><w:jc w:val="center"/><w:spacing w:after="0"/></w:pPr><w:r><w:drawing>'
@@ -276,7 +277,8 @@ for t in ['Mục 1 đến 3: nhìn tổng thể, cách không bị lạc, giải
           'Mục 4 và 5: mặt bằng ba tầng và đường đi từng chương (hình khổ lớn).',
           'Mục 6 đến 9: vật liệu, màu, ánh sáng, nhân vật.',
           'Mục 10: từng không gian một. Mục 11 và 12: cửa mở theo chương, kẻ săn.',
-          'Mục 13 đến 16: điểm lưu, hiệu năng, phòng lỗi, việc còn bỏ ngỏ.']:
+          'Mục 13 và 14: điểm lưu, việc còn bỏ ngỏ.',
+          'Phụ lục cuối (dành cho người dựng game, có từ kỹ thuật): bảng cửa, hiệu năng, phòng lỗi. Đọc truyện thì bỏ qua được.']:
     bullet(t)
 
 H1('1. Căn nhà là gì')
@@ -307,7 +309,7 @@ table([['Khu', 'Hình nhớ', 'Mốc cao nhìn từ xa', 'Âm thanh'],
        ['Lõi năm gian (gian, hiên, buồng)', 'Mái nhà nhiều cột', 'Nóc mái Gian Thờ', 'Cột gõ ba tiếng'],
        ['Sau (ngõ hậu, sân sau, vườn thuốc, mộ)', 'Cây đa', 'Cây đa cụt', 'Chuông nhỏ trên cây'],
        ['Tây (sân bếp, vại, nhà xay, Ngõ Tây)', 'Cái kho', 'Mái Gác Kho Thóc', 'Cối xay tự quay'],
-       ['Đông (Nhà Nhuộm, gia nhân, Ngõ Đông)', 'Sào vải', 'Sào vải chàm trên Gác Phơi', 'Mõ vọng từ lũy tre']],
+       ['Đông (Nhà Nhuộm, gia nhân, Ngõ Đông)', 'Sào vải', 'Sào vải chàm trên Gác Phơi', 'Sào tre va nhau lách cách']],
       [3300, 1700, 2600, 2300], first_bold=True)
 for t in ['Sân Giếng: lúc rạng đông, dưới đống ngói đã dạt lộ bậc cổng khắc ba năm 1936, 1966, 1996.',
           'Không có bản đồ cho sẵn: Minh có sổ tay, đi qua phòng nào tự vẽ phòng đó kèm hình nhớ của khu.',
@@ -418,6 +420,11 @@ table([['Khung hình mẫu', 'Đứng ở đâu, thấy gì', 'Màu chủ'],
        ['Khu Tây', 'Giữa hai dãy vại nhìn khe vách: một vệt đèn ngang mặt', 'Rêu và một vệt ấm'],
        ['Khu Đông', 'Gác Phơi: bốn lớp vải chàm, bóng hai người, đèn thấp', 'Chàm']],
       [1900, 5900, 2100], first_bold=True)
+H2('Khung hình phác')
+P('Tranh phác bố cục, mảng sáng tối và màu chủ; không phải hình cuối.')
+import ve_khung_hinh
+for k, (fname, cap) in enumerate(ve_khung_hinh.ve(), 1):
+    image(fname, f'Khung {k}. {cap}', 16, 11, folder=ve_khung_hinh.OUT)
 P('Luật màu: không đèn ấm nào được làm sơn son trông giống huyết dụ. Đồ sơn son để thô ráp, lộ vệt cam và thếp vàng; '
   'huyết dụ luôn ngả tím, hơi bóng ướt và tự sáng rất nhẹ để giữ sắc tím dưới ánh cam. Kiểm: chụp cạnh nhau dưới đèn '
   'bão ở 2 m và 6 m, 5 người đều phải chỉ đúng.')
@@ -429,7 +436,7 @@ P('Chiều cao và hình khối theo hồ sơ concept đã có; mã màu, chuy�
 CHARS = [
  ('Minh (người chơi)', '1,72 m', 'Chữ nhật đứng, vai khum, túi lệch hông', 'Gió xanh rêu, thun xám, kaki', '4F5B45', 'Chỉ thấy tay, bóng, phản chiếu; chạm đồ dè dặt', 'Tay luôn trong khung'),
  ('Chú Khải', '1,70 m', 'Khối vuông, lưng còng, cổ cài kín', 'Sơ mi trắng, áo the đen, dép da', '17161A', 'Đứng quá thẳng, đi chậm, xoay chùm chìa', 'Đèn pin thấy từ 15 m, mặt từ 4 m'),
- ('Bóng bố (Hưng)', '1,73 m', 'Khung giống Minh, nghiêng vì chân trái', 'Sơ mi kẻ xanh nhạt, kaki', '8FA9BF', 'Lết chân, chống tay; không nhìn thẳng', 'Nhòe từ xa; mặt chỉ rõ ở True Ending'),
+ ('Bóng bố (Hưng)', '1,73 m', 'Khung giống Minh, nghiêng vì chân trái', 'Sơ mi kẻ xanh nhạt, kaki', '8FA9BF', 'Lết chân, chống tay; không nhìn thẳng', 'Nhòe từ xa; mặt chỉ rõ ở kết thật'),
  ('Thảo', '1,22 m', 'Tròn, nhỏ, ngồi co chân', 'Áo vàng nhạt, khăn thêu che gáy, vòng chuông', 'D9C27A', 'Ngồi, ngủ; không cảnh nguy hiểm', 'Qua ảnh và điện thoại'),
  ('Cụ Tước', '1,68 m', 'Tam giác đáy rộng, râu ba chòm', 'Áo the thâm, khăn xếp, gậy mun', '2B2430', 'Chậm, gõ gậy; một lần cúi đầu', '2 đến 5 m trong ký ức'),
  ('Lụa (oán hồn)', '1,58 m', 'Giọt dài: tóc và váy đổ xuống đất', 'Yếm ngà, quần lĩnh đen, chân trần', 'CFC6B4', 'Chỉ nhích khi không bị nhìn; treo lơ lửng', 'Chân thấy trước; mặt chỉ trong 1 m'),
@@ -445,13 +452,21 @@ table([['Nhân vật', 'Cao', 'Dáng bóng', 'Trang phục', 'Màu', 'Chuyển �
       [1400, 650, 1850, 1800, 950, 1800, 1450], size=15, first_bold=True,
       fills={(i + 1, 4): c[4] for i, c in enumerate(CHARS) if c[4] in ('CFC6B4', 'D9C27A', '8FA9BF', 'A89F8C')})
 table([['Chương', 'Quỷ Trùng được thấy đến đâu'],
-       ['Mở đầu, 1', 'Không thấy; chỉ tiếng gõ'],
-       ['2', 'Vạt huyết dụ lướt qua khe'],
-       ['3', 'Bàn tay móng dài thò qua rễ cột'],
-       ['4', 'Lưng, tay, xích qua khe ván; chưa thấy mặt trọn'],
-       ['5', 'Trước vòng 5 chỉ báo hiệu; khi Nghịch Trận thấy toàn thân và mặt trong dưới 2 giây mỗi lần']],
+       ['Mở đầu, 2', 'Không thấy; chỉ tiếng gõ'],
+       ['1', 'Chỉ một vạt áo trong ký ức'],
+       ['3', 'Móng tay phải của Hào khi còn sống'],
+       ['4', 'Trước vòng 4 chỉ rễ có móng qua kẽ; sau vòng 4 thấy lưng áo và các khớp bò dưới trần'],
+       ['5', 'Trước vòng 5 chỉ báo hiệu; sau vòng 5 đứng thẳng, thấy trọn thân và mặt một lần, lúc nghe tên mình']],
       [1900, 8000], first_bold=True)
 from_story('làm được gì', 'Minh làm được gì và không làm được gì')
+
+H2('Sổ tay, phụ đề, menu')
+P('Sổ tay: trang giấy dó ngả vàng, nét bút chì tự vẽ phòng và vật phụ của vòng nến; bốn thẻ: bản đồ, đồ vật, chữ đã đọc, gợi ý. '
+  'Phụ đề: chữ trắng ngà trên nền đen mờ, cỡ chỉnh được, có tên người nói và hướng tiếng. Menu: chữ trên nền sân giếng tối, '
+  'không nhạc; có Gỡ kẹt, hai mức chơi, mức đồ họa, giữ phím hoặc bấm một lần. Lý trí không có thanh số: Lung lay thì mép '
+  'màn hình tối và hạt phim dày lên; Sắp vỡ thì màu nhạt đi, mép hình thở theo nhịp tim, chữ trong sổ tay run.')
+import ve_khung_hinh
+image(*ve_khung_hinh.ui(), 16, 10, folder=ve_khung_hinh.OUT)
 
 H1('10. Từng không gian')
 ZONES = [('san', 'Khu Trước'), ('nha', 'Năm gian và hiên'), ('buong', 'Buồng trong'), ('hau', 'Ngõ hậu'),
@@ -505,7 +520,7 @@ table([['Chương', 'Cửa nào mở, cửa nào đóng (nói thường)'],
        ['3', 'Giàn đổ bít lối Vườn Thuốc; then ra Ngõ Đông sập; vòng 3 mở khu gia nhân, Hậu Tẩm, Hiên Đông.'],
        ['4', 'Cửa sau Gian Hữu sập khi lấy băng 4; vòng 4 hạ thang lên mái; thang dây thành đường tắt.'],
        ['5', 'Mở Trung Đường và Huyệt; vòng 5 sập mọi cửa gian; rải thuốc thì mở lại.']], [1300, 8600], first_bold=True)
-P('Bảng từng cửa theo mã nằm ở Phụ lục cuối tài liệu.')
+P('Bảng từng cửa (kèm mã) nằm ở Phụ lục A cuối tài liệu, dành cho người dựng game.')
 body_before_appendix = len(body)
 rows = [['Mã', 'Từ', 'Đến', 'Loại', 'Điều kiện'] + CH]
 for l in sorted(changing, key=lambda l: l['id']):
@@ -521,8 +536,8 @@ del body[body_before_appendix:]
 end_section(True)
 
 H1('12. Kẻ săn và chỗ rượt đuổi')
-P('Lão Quản Gia và Thầy Bảy chỉ có trong ký ức 1906. Bốn kẻ đuổi dùng chung một cách hoạt động: đi theo đường vẽ sẵn, '
-  'nghe tiếng, thấy thì đuổi, mất dấu thì quay về, bắt được thì tải lại.')
+P('Lão Quản Gia và Thầy Bảy chỉ có trong ký ức 1906. Cả năm kẻ đuổi dùng chung một nền: tự tìm đường, '
+  'nghe tiếng, thấy thì đuổi, mất dấu thì quay về, bắt được thì tải lại; mỗi kẻ có cách nghĩ riêng (xem kịch bản).')
 table([['Kẻ đuổi', 'Điểm riêng'], ['Lão Quản Gia', 'Điếc tai trái; gõ gậy báo trước'],
        ['Thầy Bảy', 'Đang tụng là đang đi, ngừng tụng là đang nghe'],
        ['Quỷ Trùng', 'Theo ánh đèn; gõ móng ba nhanh một chậm trước khi vồ'],
@@ -531,14 +546,6 @@ table([['Kẻ đuổi', 'Điểm riêng'], ['Lão Quản Gia', 'Điếc tai trá
 table([['Đoạn đuổi', 'Chương', 'Phòng chính']] +
       [[c['name'], CH[step_ch[c['step']]], ', '.join(name(x) for x in c['rooms'])] for c in M['chases']],
       [3000, 1100, 5800])
-
-H1('16. Việc còn bỏ ngỏ')
-for t in ['Chưa chơi thử: độ khó tìm đường, thời lượng, va chạm với đồ trong phòng.',
-          'Đồ vật mới ghi theo hướng, chưa có tọa độ.',
-          'Bước đầu tiên nên làm: dựng khối thô Mở đầu và Chương 1 (11 trong 39 chỗ) rồi cho 5 người chơi thử.',
-          'Còn chờ bạn quyết (xem cuối kịch bản): người đã khuất có giúp khi dập nến không; cảnh khâu miệng cho thấy hay không; '
-          'Thảo có lên hình không; chú Khải đầu thú hay biến mất; Hào siêu thoát hay bị giữ.']:
-    bullet(t)
 
 H1('13. Điểm lưu và độ khó')
 if not from_story('Điểm lưu', 'Điểm lưu (theo kịch bản)'):
@@ -552,7 +559,19 @@ if not from_story('Điểm lưu', 'Điểm lưu (theo kịch bản)'):
            ['4', '85%', '10 m', '12 m'], ['5', '90%', '12 m', '12 m']], [1500, 4400, 2000, 2000], first_bold=True)
     P('Bị bắt ba lần liền ở một đoạn thì kẻ đuổi chậm đi 10% và nghe gần hơn 2 m, không báo cho người chơi.')
 
-H1('14. Hiệu năng')
+H1('14. Việc còn bỏ ngỏ')
+for t in ['Chưa chơi thử: độ khó tìm đường, thời lượng, va chạm với đồ trong phòng.',
+          'Đồ vật mới ghi theo hướng, chưa có tọa độ.',
+          'Bước đầu tiên nên làm: dựng khối thô Mở đầu và Chương 1 (11 trong 39 chỗ) rồi cho 5 người chơi thử.',
+          'Còn chờ bạn quyết (xem cuối kịch bản): người đã khuất có giúp khi dập nến không; cảnh khâu miệng cho thấy hay không; '
+          'Thảo có lên hình không; chú Khải đầu thú hay biến mất; Hào siêu thoát hay bị giữ.']:
+    bullet(t)
+
+end_section(False)
+H1('Phụ lục A: từng cửa theo mã (dành cho người dựng game)')
+body.extend(appendix)
+body.append(f'<w:p><w:pPr>{sect(True)}</w:pPr></w:p>')
+H1('Phụ lục B: hiệu năng (dành cho người dựng game)')
 P('GIẢ ĐỊNH, chờ bạn quyết: game chạy trong trình duyệt trên máy tính, dựng bằng three.js (WebGL) như bản game02 '
   'trong kho. Máy đích: PC tầm trung (card cỡ GTX 1660 hoặc RX 6600, RAM 16 GB), Chrome hoặc Edge, màn 1920 × 1080. '
   'Mọi con số dưới đây là ngân sách để làm và đo, chưa phải kết quả đo.')
@@ -588,16 +607,24 @@ table([['Chỗ nặng', 'Vì sao', 'Cách xử lý'],
        ['Bóng bình phong', 'Năm nến cùng đổ bóng', 'Nến không đổ bóng; chữ là ảnh bóng dựng sẵn theo từng nấc'],
        ['Sân Giếng 22 × 18 m, vườn bưởi, vườn thuốc', 'Nhiều cây lá, mưa', 'Vẽ gộp bản sao (instancing); cây xa dùng ảnh phẳng; mưa chỉ quanh người chơi'],
        ['Đường Hầm và Hầm Cốt', 'Hàng trăm hũ', 'Ba mẫu hũ vẽ gộp; kệ che khuất nhau'],
-       ['Năm gian khi dập nến', 'Nhiều ngọn nến', 'Ngọn lửa là ảnh động; một đèn gộp cho mỗi mâm']],
+       ['Năm gian khi dập nến', 'Nhiều ngọn nến', 'Ngọn lửa là ảnh động; một đèn gộp cho mỗi mâm'],
+       ['Vòng 2: cả buồng giăng sợi đỏ', 'Hàng nghìn sợi mảnh', 'Gộp thành vài lưới phẳng có hoa văn sợi; chỉ sợi gần người chơi là hình thật; không đổ bóng'],
+       ['Vòng 3: 36 ngăn đóng mở và khói', 'Nhiều vật động, khói chồng lớp', '36 ngăn vẽ gộp một lần, chuyển động tính trên card đồ họa; va chạm chỉ bật cho ngăn gần; khói tối đa 3 lớp'],
+       ['Vòng 5: sàn nghiêng, cột và rễ đổ', 'Vật lý và đổ bóng cùng lúc', 'Chuyển động dựng sẵn, không mô phỏng; đổi sang bản gãy tại một thời điểm che bằng bụi']],
       [2500, 2300, 5100], first_bold=True)
+H2('Chia 16,7 mili giây của một khung')
+table([['Phần', 'Ngân sách'], ['Vẽ (kể cả bóng)', '10 ms'], ['Logic, hành vi, tìm đường (tìm đường chạy 4 lần mỗi giây)', '2,5 ms'],
+       ['Va chạm', '1,5 ms'], ['Âm thanh trên luồng chính', '1 ms'], ['Dự phòng', '1,7 ms']], [6600, 3300], first_bold=True)
+P('Tiếng: tối đa 24 cùng lúc, chỉ 8 tiếng quan trọng nhất dùng định vị HRTF, còn lại chia trái phải.')
+P('Mức đồ họa Thấp cho máy yếu: bề ngang vẽ 1280, một đèn đổ bóng 512, bỏ sương và hạt phim, khung đích 45 khung/giây; bóng đổ dùng để giải đố (bình phong) giữ nguyên.')
 H2('Cách đo')
 for t in ['Bật bảng số trong bản thử: thời gian khung hình, renderer.info (lệnh vẽ, tam giác, số ảnh).',
           'Đi một lộ trình cố định của từng chương trên máy đích; ghi khung chậm nhất và chỗ xảy ra; soi bằng tab Performance của trình duyệt.',
-          'Đo riêng 6 chỗ nặng ở trên; chơi liền 30 phút để xem bộ nhớ có tăng mãi không (quên giải phóng khi đổi vùng).',
+          'Đo riêng 9 chỗ nặng ở trên; chơi liền 30 phút để xem bộ nhớ có tăng mãi không (quên giải phóng khi đổi vùng).',
           'Chưa đạt thì chưa qua mốc. Giảm theo thứ tự: độ phân giải vẽ, cỡ bóng, số đèn, rồi mới tới hình khối.']:
     bullet(t)
 
-H1('15. Phòng lỗi')
+H1('Phụ lục C: phòng lỗi (dành cho người dựng game)')
 table([['Lỗi', 'Cách chặn', 'Cách thử'],
        ['Kẻ đuổi đứng im hoặc kẹt', '3 giây không tiến thì tính lại đường; 8 giây thì về điểm tuần gần nhất ngoài tầm nhìn', 'Đặt ghế chắn đường; dụ vào từng góc'],
        ['Kẻ đuổi chặn lối duy nhất', 'Không đứng ở cửa độc đạo quá 10 giây; không đi qua cửa đã sập', 'Nấp trong phòng một cửa 2 phút'],
@@ -608,10 +635,16 @@ table([['Lỗi', 'Cách chặn', 'Cách thử'],
        ['Cửa đè lên người', 'Cửa sập chỉ đóng khi ngưỡng trống (người và kẻ đuổi); đang đứng trong ngưỡng thì đẩy nhẹ sang phía đúng', 'Đứng giữa ngưỡng ở mọi cửa đổi trạng thái (mục 11)'],
        ['Kẹt tiến trình (softlock)', 'Mọi thay đổi cửa lấy từ map.json; lưu trọn trạng thái cửa, đồ, việc đã xong', 'Chạy check_map.py; làm sai thứ tự; tải lại giữa chừng'],
        ['Tải lại giữa cảnh dàn dựng', 'Cảnh chạy lại từ đầu hoặc coi như xong, không dở dang', 'Tắt trang giữa mỗi cảnh lớn rồi mở lại'],
-       ['Đóng tab, mất tập trung', 'Tự tạm dừng; lưu trong trình duyệt, có nút xuất tệp lưu', 'Đổi tab khi đang bị đuổi']],
+       ['Đóng tab, mất tập trung', 'Tự tạm dừng; lưu trong trình duyệt, có nút xuất tệp lưu', 'Đổi tab khi đang bị đuổi'],
+       ['Khải không tới được chỗ ôm giữ (vòng 5)', 'Sau 4 giây không tới thì đặt Khải ở cột gần Quỷ Trùng nhất, ngoài tầm nhìn; nhịp ôm không phụ thuộc đường đi', 'Kéo Quỷ Trùng vào từng góc rồi chờ nhịp 3'],
+       ['Người dẫn đường bị kẹt (bóng Tín, cụ Cẩn, Lụa, bóng bố)', 'Họ không có va chạm; đi theo điểm vẽ sẵn; người chơi ở xa quá 8 m thì đứng đợi', 'Đứng chắn, quay lui, đi đường khác'],
+       ['Cối, sào, ngăn tủ động kẹp người', 'Vật động gặp người thì dừng và đẩy về phía an toàn; không gây chết', 'Đứng trong đường đi của từng vật'],
+       ['Câu đố làm dở khi bị bắt (gạo đã rải, bình phong đã xoay, thoi đã kéo)', 'Câu đố chưa xong thì trả về trạng thái đầu; câu đã xong giữ nguyên', 'Để bị bắt giữa từng câu đố'],
+       ['Tệp lưu cũ sau khi bản đồ đổi', 'Ghi số phiên bản bản đồ; khác phiên bản thì đưa về điểm đầu chương, giữ đồ đã nhặt', 'Tải tệp lưu của bản trước']],
       [2500, 4600, 2800], first_bold=True)
 P(f'check_map.py đã kiểm, nói bằng lời thường: phòng không chồng nhau; đồ vật không bịt cửa; thử mọi thứ tự làm việc '
   f'mà không kẹt; đủ bốn kết thúc. Nó KHÔNG kiểm va chạm, kẻ đuổi hay hình ảnh. Phải ĐẠT sau mỗi lần đổi bản đồ.')
+P('Thử tự động: một bot đi đúng lộ trình từng chương (danh sách bước trong map.json), tương tác theo thứ tự, mỗi đêm chạy một lần; bot đứng yên quá 30 giây hoặc rơi khỏi sàn là lỗi. Bot bị tắt kẻ đuổi cho lượt kiểm đường và bật cho lượt kiểm tải lại.')
 H2('Danh sách thử tay')
 table([['Chương', 'Phải thử', 'Đạt'],
        ['Mở đầu', 'Bốn góc Sân Giếng; giàn mướp đổ khi đang đứng dưới; xoay khóa sai', '☐'],
@@ -622,10 +655,6 @@ table([['Chương', 'Phải thử', 'Đạt'],
        ['5', 'Dập năm vòng, bị bắt ở mỗi vòng; rễ đội thành bậc; cả bốn kết thúc từ ô lưu riêng', '☐']],
       [1200, 7900, 800], first_bold=True)
 
-end_section(False)
-H1('Phụ lục: từng cửa theo mã')
-body.extend(appendix)
-body.append(f'<w:p><w:pPr>{sect(True)}</w:pPr></w:p>')
 
 # ------------------------------------------------------------------ đóng gói
 NS = ('xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" '
@@ -670,7 +699,7 @@ with zipfile.ZipFile(out) as z:
         if part.endswith(('.xml', '.rels')):
             ET.fromstring(z.read(part))
     for i, (f, data) in enumerate(media, 1):
-        assert z.read(f'word/media/img{i}.png') == open(os.path.join(MAP, f), 'rb').read(), f
+        assert z.read(f'word/media/img{i}.png') == open(SRC[i - 1], 'rb').read(), f
     blips = document.count('<a:blip ')
     assert blips == len(media)
 print(f'OK {out}: {os.path.getsize(out)} bytes, {len(R)} không gian, {len(media)} ảnh, '
